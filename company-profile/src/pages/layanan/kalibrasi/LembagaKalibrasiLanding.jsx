@@ -1,9 +1,9 @@
 import { Link } from "react-router-dom";
-import PageHeader from "../../components/PageHeader";
-import SeoHead from "../../components/SeoHead";
-import BalancedGrid from "../../components/BalancedGrid";
-import { useLanguage } from "../../context/useLanguage";
-import "./ServiceLanding.css";
+import PageHeader from "../../../components/PageHeader";
+import SeoHead from "../../../components/SeoHead";
+import BalancedGrid from "../../../components/BalancedGrid";
+import { useLanguage } from "../../../context/useLanguage";
+import "../ServiceLanding.css";
 
 const SUBMENUS = [
   {
@@ -48,7 +48,7 @@ const SUBMENUS = [
 ];
 
 export default function LembagaKalibrasiLanding() {
-  const { lang } = useLanguage();
+  const { lang, t } = useLanguage();
 
   const title =
     lang === "en" ? "Calibration Laboratory" : "Lembaga Kalibrasi";
@@ -169,4 +169,3 @@ export default function LembagaKalibrasiLanding() {
     </>
   );
 }
-

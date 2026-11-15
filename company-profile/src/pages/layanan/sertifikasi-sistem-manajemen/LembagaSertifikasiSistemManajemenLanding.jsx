@@ -1,9 +1,9 @@
 import { Link } from "react-router-dom";
-import PageHeader from "../../components/PageHeader";
-import SeoHead from "../../components/SeoHead";
-import BalancedGrid from "../../components/BalancedGrid";
-import { useLanguage } from "../../context/useLanguage";
-import "./ServiceLanding.css";
+import PageHeader from "../../../components/PageHeader";
+import SeoHead from "../../../components/SeoHead";
+import BalancedGrid from "../../../components/BalancedGrid";
+import { useLanguage } from "../../../context/useLanguage";
+import "../ServiceLanding.css";
 
 const SUBMENUS = [
   {
@@ -212,4 +212,3 @@ export default function LembagaSertifikasiSistemManajemenLanding() {
     </>
   );
 }
-

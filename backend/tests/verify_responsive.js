@@ -245,7 +245,11 @@ runTest('6.5 WaFloat widget scales to 44px (WCAG touch minimum) on small mobile 
 // ----------------------------------------------------------------------------
 console.log('\n--- [SUITE 7] Content Immutability Verification ---');
 
-const lembagaPelatihanPath = path.join(rootDir, 'company-profile', 'src', 'pages', 'layanan', 'LembagaPelatihanLanding.jsx');
+const candidatePelatihanPaths = [
+  path.join(rootDir, 'company-profile', 'src', 'pages', 'layanan', 'pelatihan', 'LembagaPelatihanLanding.jsx'),
+  path.join(rootDir, 'company-profile', 'src', 'pages', 'layanan', 'LembagaPelatihanLanding.jsx')
+];
+const lembagaPelatihanPath = candidatePelatihanPaths.find(p => fs.existsSync(p)) || candidatePelatihanPaths[0];
 const lembagaPelatihanContent = fs.readFileSync(lembagaPelatihanPath, 'utf8');
 
 runTest('7.1 LembagaPelatihanLanding.jsx retains all original titles, descriptions, and badges', () => {

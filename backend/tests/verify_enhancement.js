@@ -401,16 +401,20 @@ async function main() {
   console.log("============================================================================");
 
   const landingFiles = [
-    "LembagaSertifikasiProdukLanding.jsx",
-    "LembagaPengujianLanding.jsx",
-    "LembagaKalibrasiLanding.jsx",
-    "LembagaSertifikasiSistemManajemenLanding.jsx",
-    "LembagaPelatihanLanding.jsx",
+    { file: "LembagaSertifikasiProdukLanding.jsx", sub: "sertifikasi-produk" },
+    { file: "LembagaPengujianLanding.jsx", sub: "pengujian" },
+    { file: "LembagaKalibrasiLanding.jsx", sub: "kalibrasi" },
+    { file: "LembagaSertifikasiSistemManajemenLanding.jsx", sub: "sertifikasi-sistem-manajemen" },
+    { file: "LembagaPelatihanLanding.jsx", sub: "pelatihan" },
   ];
 
-  landingFiles.forEach((f) => {
+  landingFiles.forEach(({ file: f, sub }) => {
     runTest(`7.1 Landing page component ${f} exists`, () => {
-      const p = path.resolve(__dirname, `../../company-profile/src/pages/layanan/${f}`);
+      const candidates = [
+        path.resolve(__dirname, `../../company-profile/src/pages/layanan/${sub}/${f}`),
+        path.resolve(__dirname, `../../company-profile/src/pages/layanan/${f}`),
+      ];
+      const p = candidates.find(c => fs.existsSync(c)) || candidates[0];
       assert.ok(fs.existsSync(p), `${f} must exist`);
       const src = fs.readFileSync(p, "utf8");
       assert.ok(src.includes("<SeoHead"), `${f} must include SeoHead`);
@@ -580,8 +584,12 @@ async function main() {
   });
 
   runTest("10.2 All 5 service landing pages import and adopt BalancedGrid", () => {
-    landingFiles.forEach((file) => {
-      const p = path.resolve(__dirname, `../../company-profile/src/pages/layanan/${file}`);
+    landingFiles.forEach(({ file, sub }) => {
+      const candidates = [
+        path.resolve(__dirname, `../../company-profile/src/pages/layanan/${sub}/${file}`),
+        path.resolve(__dirname, `../../company-profile/src/pages/layanan/${file}`),
+      ];
+      const p = candidates.find(c => fs.existsSync(c)) || candidates[0];
       const src = fs.readFileSync(p, "utf8");
       assert.ok(src.includes("BalancedGrid"), `${file} must import and use BalancedGrid`);
       assert.ok(src.includes("<BalancedGrid"), `${file} must render <BalancedGrid`);

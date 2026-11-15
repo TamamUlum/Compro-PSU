@@ -44,11 +44,11 @@ import ManagementFees from "./pages/layanan/sertifikasi-sistem-manajemen/Biaya_p
 import GeneralTraining from "./pages/layanan/pelatihan/General_training";
 import InhouseTraining from "./pages/layanan/pelatihan/Inhouse_training";
 import ExhouseTraining from "./pages/layanan/pelatihan/Exhouse_training";
-import LembagaSertifikasiProdukLanding from "./pages/layanan/LembagaSertifikasiProdukLanding";
-import LembagaPengujianLanding from "./pages/layanan/LembagaPengujianLanding";
-import LembagaKalibrasiLanding from "./pages/layanan/LembagaKalibrasiLanding";
-import LembagaSertifikasiSistemManajemenLanding from "./pages/layanan/LembagaSertifikasiSistemManajemenLanding";
-import LembagaPelatihanLanding from "./pages/layanan/LembagaPelatihanLanding";
+import LembagaSertifikasiProdukLanding from "./pages/layanan/sertifikasi-produk/LembagaSertifikasiProdukLanding";
+import LembagaPengujianLanding from "./pages/layanan/pengujian/LembagaPengujianLanding";
+import LembagaKalibrasiLanding from "./pages/layanan/kalibrasi/LembagaKalibrasiLanding";
+import LembagaSertifikasiSistemManajemenLanding from "./pages/layanan/sertifikasi-sistem-manajemen/LembagaSertifikasiSistemManajemenLanding";
+import LembagaPelatihanLanding from "./pages/layanan/pelatihan/LembagaPelatihanLanding";
 import Pertanian from "./pages/sectors/Pertanian";
 import Tanaman from "./pages/sectors/Tanaman";
 import Pangan from "./pages/sectors/Pangan";

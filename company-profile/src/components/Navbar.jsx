@@ -218,16 +218,8 @@ const menuLinks = [
 const SUBMENU_GAP = 10;
 const VIEWPORT_MARGIN = 8;
 
-function determineFlyoutSide(li) {
-  if (!li || typeof window === "undefined" || window.innerWidth <= 1024) return "right";
-  const sub = li.querySelector(":scope > .navbar__subsub");
-  if (!sub) return "right";
-  const subWidth = sub.scrollWidth || sub.offsetWidth || 280;
-  const rect = li.getBoundingClientRect();
-  const spaceRight = window.innerWidth - rect.right - SUBMENU_GAP - VIEWPORT_MARGIN;
-  if (spaceRight >= subWidth) return "right";
-  const spaceLeft = rect.left - SUBMENU_GAP - VIEWPORT_MARGIN;
-  return spaceLeft > spaceRight ? "left" : "right";
+function determineFlyoutSide() {
+  return "left";
 }
 
 const canHover = () =>
@@ -431,9 +423,7 @@ export default function Navbar() {
                   ? openSubs.has(item.id)
                     ? "rotate(180deg)"
                     : "none"
-                  : subFlyoutSide[item.id] === "left"
-                    ? "rotate(90deg)"
-                    : "rotate(-90deg)",
+                  : "rotate(90deg)",
               }}
             >
               <path
@@ -451,8 +441,8 @@ export default function Navbar() {
         <ul
           className={[
             "navbar__subsub",
+            "is-flyout-left",
             openSubs.has(item.id) && "is-open",
-            subFlyoutSide[item.id] === "left" && "is-flyout-left",
           ]
             .filter(Boolean)
             .join(" ")}
