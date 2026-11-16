@@ -672,6 +672,7 @@
 
 .navbar__subheading svg {
   flex: none;
+  margin-left: auto;
   color: var(--nav-muted);
   transition: transform 0.2s;
 }
@@ -913,15 +914,24 @@
   }
 
   .navbar__subheading {
-    flex: none;
+    flex: 1 1 auto;
     display: flex;
     align-items: center;
-    justify-content: center;
-    width: auto;
-    padding: 10px 12px 10px 4px;
+    justify-content: space-between;
+    width: 100%;
+    padding: 10px 14px;
     gap: 8px;
     border-radius: 6px;
     transition: all 0.15s ease;
+  }
+
+  .navbar__subrow > .navbar__subheading:only-child {
+    flex: 1 1 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 14px;
   }
 
   .navbar__subheading:hover {
@@ -931,6 +941,8 @@
 
   .navbar__subheading svg {
     order: 1;
+    margin-left: auto;
+    flex-shrink: 0;
     transform: rotate(90deg) !important;
     transition: transform 0.2s;
   }
@@ -940,9 +952,13 @@
   }
 
   .navbar__subheading-link+.navbar__subheading {
-    flex: none;
+    flex: 0 0 auto;
     width: auto;
-    padding: 0 10px 0 4px;
+    margin-left: auto;
+    padding: 10px 14px 10px 8px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
   }
 
   .navbar__submenu .navbar__arrow {

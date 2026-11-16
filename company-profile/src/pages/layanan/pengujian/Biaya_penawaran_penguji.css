@@ -52,11 +52,21 @@
 }
 
 .testing-fees__consultation {
+  box-sizing: border-box;
   margin-top: 28px;
-  padding: clamp(20px, 3vw, 30px);
+  padding: clamp(24px, 4vw, 36px);
   background: #f7f8fa;
   border: 1px solid #e6e8eb;
   border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.testing-fees__consultation-text {
+  flex: 3 1 0;
+  min-width: 0;
 }
 
 .testing-fees__consultation-heading {
@@ -80,40 +90,97 @@
   line-height: 1.4;
 }
 
-.testing-fees__consultation p {
-  margin-bottom: 18px;
+.testing-fees__consultation-text p {
+  margin-bottom: 0;
+  text-align: justify;
+}
+
+.testing-fees__cta-actions {
+  flex: 1 1 0;
+  min-width: 210px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 }
 
 .testing-fees__whatsapp-button {
   box-sizing: border-box;
-  display: flex;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 10px;
   width: 100%;
-  min-height: 48px;
-  padding: 12px 20px;
+  padding: 13px 20px;
   color: #fff;
   font-size: 0.95rem;
-  font-weight: 650;
+  font-weight: 700;
   text-align: center;
   text-decoration: none;
-  background: #11336a;
-  border-radius: 999px;
-  transition: background-color 160ms ease, transform 160ms ease;
+  background: #25d366;
+  border-radius: 8px;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
 }
 
-.testing-fees__whatsapp-button:hover {
-  background: #09224a;
-}
-
+.testing-fees__whatsapp-button:hover,
 .testing-fees__whatsapp-button:focus-visible {
-  outline: 3px solid #1769aa;
-  outline-offset: 3px;
+  background: #1eb956;
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(37, 211, 102, 0.45);
 }
 
-.testing-fees__whatsapp-button:active {
-  transform: translateY(1px);
+.testing-fees__btn-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.testing-fees__contact-button {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 13px 20px;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  background: #c98a12;
+  border-radius: 8px;
+  border: none;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 4px 12px rgba(201, 138, 18, 0.3);
+}
+
+.testing-fees__contact-button:hover,
+.testing-fees__contact-button:focus-visible {
+  background: #df9e18;
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(201, 138, 18, 0.45);
+}
+
+@media (max-width: 860px) {
+  .testing-fees__consultation {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+  }
+
+  .testing-fees__consultation-text {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+
+  .testing-fees__cta-actions {
+    flex: 1 1 100%;
+    width: 100%;
+    min-width: 0;
+  }
 }
 
 @media (max-width: 720px) {

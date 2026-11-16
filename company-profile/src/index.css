@@ -153,6 +153,15 @@ body {
   width: 100%;
   background: #fff;
   overflow-x: clip;
+  overflow-wrap: break-word;
+}
+
+img, picture, video, canvas {
+  max-width: 100%;
+}
+
+button, input, select, textarea {
+  max-width: 100%;
 }
 
 #root {

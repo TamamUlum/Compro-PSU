@@ -155,7 +155,7 @@
   position: relative;
   flex: 1 1 min(100%, 320px);
   min-width: 0;
-  max-width: 480px;
+  max-width: 580px;
 }
 
 .cert-tracker__search-icon {
@@ -502,9 +502,11 @@
   .cert-tracker {
     padding: 20px 12px 40px;
   }
+
   .cert-tracker__information {
     padding: 20px 14px;
   }
+
   .cert-tracker__toolbar {
     padding: 14px 12px;
   }
@@ -540,9 +542,11 @@
   0% {
     box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
   }
+
   70% {
     box-shadow: 0 0 0 8px rgba(16, 185, 129, 0);
   }
+
   100% {
     box-shadow: 0 0 0 0 rgba(16, 185, 129, 0);
   }
@@ -672,7 +676,7 @@
 
 .cert-tracker__status-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
   gap: 12px;
 }
 
@@ -819,4 +823,3 @@
 .cert-tracker__btn--secondary:hover {
   background: #e2e8f0;
 }
-

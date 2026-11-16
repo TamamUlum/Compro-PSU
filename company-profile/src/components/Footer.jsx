@@ -123,26 +123,26 @@ export default function Footer() {
   const alamatStyle = isMobile
     ? { justifySelf: "start", textAlign: "left" }
     : {
-        gridColumn: 2,
-        gridRow: 2,
-        alignSelf: "baseline",
-        justifySelf: "center",
+      gridColumn: 2,
+      gridRow: 2,
+      alignSelf: "baseline",
+      justifySelf: "center",
       textAlign: "left",
-        maxWidth: 340,
-        paddingTop: 0,
-      };
+      maxWidth: 340,
+      paddingTop: 0,
+    };
 
   const kontakStyle = isMobile
     ? { justifySelf: "start", textAlign: "left" }
     : {
-        gridColumn: 3,
-        gridRow: 2,
-        alignSelf: "baseline",
-        justifySelf: "end",
+      gridColumn: 3,
+      gridRow: 2,
+      alignSelf: "baseline",
+      justifySelf: "end",
       textAlign: "left",
-        maxWidth: 340,
-        paddingTop: 0,
-      };
+      maxWidth: 340,
+      paddingTop: 0,
+    };
 
   const linkStyle = { backgroundPosition: "0 100%" };
 
@@ -182,6 +182,17 @@ export default function Footer() {
                   ? "Jalan Cipinang Muara 1 No. 21 RT.006 / RW.03, Pondok Bambu Urban Village, Duren Sawit District, East Jakarta - 13430"
                   : kontak.alamat}
               </p>
+              <a
+                href="https://maps.app.goo.gl/hZR7pMaM6CGjFMZQ7"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-blue-600 hover:underline"
+              >
+                👉 {lang === "en"
+                  ? "View Location on Google Maps"
+                  : "Lihat Lokasi di Google Maps"}
+              </a>
+
             </address>
           </div>
 

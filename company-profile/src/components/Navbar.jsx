@@ -206,7 +206,7 @@ const menuLinks = [
   { label: "Artikel", href: "/artikel" },
   { label: "Kontak", href: "/kontak" },
   {
-    label: "Lacak",
+    label: "Lacak Pengajuan",
     href: "https://silapp.penilaistandaruji.com/",
     target: "_blank",
     external: true,

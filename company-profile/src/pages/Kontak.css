@@ -42,47 +42,58 @@
 
 .contact-benefit {
   display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 12px;
+  justify-content: center;
+  text-align: center;
   min-width: 0;
-  padding: 10px 20px;
+  padding: 12px 18px;
 }
 
 .contact-benefit + .contact-benefit {
   border-left: 1px solid #dce4f0;
 }
 
+.contact-benefit__header {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  text-align: center;
+}
+
 .contact-benefit__icon {
-  display: grid;
-  flex: 0 0 24px;
-  width: 24px;
-  height: 24px;
-  place-items: center;
+  display: inline-flex;
+  flex: 0 0 22px;
+  width: 22px;
+  height: 22px;
+  align-items: center;
+  justify-content: center;
   color: #1769aa;
 }
 
 .contact-benefit__icon svg {
-  width: 21px;
-  height: 21px;
+  width: 20px;
+  height: 20px;
 }
 
-.contact-benefit__copy {
-  display: grid;
-  gap: 4px;
-  min-width: 0;
-}
-
-.contact-benefit__copy strong {
+.contact-benefit__header strong {
   color: #0b2a5b;
   font-size: 0.94rem;
   font-weight: 700;
   line-height: 1.35;
+  text-align: center;
 }
 
-.contact-benefit__copy small {
+.contact-benefit__desc {
   color: var(--contact-text);
   font-size: 0.84rem;
   line-height: 1.45;
+  text-align: center;
+  display: block;
+  width: 100%;
+  margin-top: 4px;
 }
 
 .contact-card {
@@ -348,11 +359,11 @@
     padding: 10px 12px;
   }
 
-  .contact-benefit__copy strong {
+  .contact-benefit__header strong {
     font-size: 0.88rem;
   }
 
-  .contact-benefit__copy small {
+  .contact-benefit__desc {
     font-size: 0.78rem;
   }
 
@@ -430,11 +441,11 @@
     border-top: 1px solid #dce4f0;
   }
 
-  .contact-benefit__copy strong {
+  .contact-benefit__header strong {
     font-size: 0.92rem;
   }
 
-  .contact-benefit__copy small {
+  .contact-benefit__desc {
     font-size: 0.8rem;
   }
 }

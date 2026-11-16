@@ -29,17 +29,13 @@
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(
-      90deg,
+    linear-gradient(90deg,
       rgba(6, 29, 70, 0.84) 0%,
       rgba(10, 43, 96, 0.56) 46%,
-      rgba(12, 48, 104, 0.14) 100%
-    ),
-    linear-gradient(
-      180deg,
+      rgba(12, 48, 104, 0.14) 100%),
+    linear-gradient(180deg,
       rgba(6, 25, 60, 0.18) 0%,
-      rgba(6, 25, 60, 0.52) 100%
-    );
+      rgba(6, 25, 60, 0.52) 100%);
   pointer-events: none;
 }
 
@@ -59,12 +55,13 @@
   margin: 0 !important;
   color: #ffffff !important;
   font-family: "Public Sans", "Segoe UI", system-ui, sans-serif !important;
-  font-size: clamp(2rem, 4.2vw, 3.35rem) !important;
-  font-weight: 800 !important;
+  font-size: clamp(1.5rem, 3.7vw, 2.85rem) !important;
+  font-weight: 600 !important;
   line-height: 1.15 !important;
-  letter-spacing: 0.02em !important;
-  text-transform: uppercase;
+  letter-spacing: 0.01em !important;
+  text-transform: capitalize;
   text-shadow: 0 4px 18px rgba(0, 0, 0, 0.28);
+  overflow-wrap: break-word;
 }
 
 .page-header__breadcrumb-box {
@@ -72,7 +69,7 @@
   isolation: isolate;
   overflow: hidden;
   width: 100%;
-  padding: 15px 0;
+  padding: 10px 0;
   box-sizing: border-box;
 }
 
@@ -97,7 +94,7 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 12px;
-  font-size: clamp(0.95rem, 1.3vw, 1.15rem);
+  font-size: clamp(0.75rem, 1.1vw, 0.95rem);
   font-weight: 400;
   color: #ffffff;
 }
@@ -146,7 +143,7 @@
   }
 
   .page-header__title {
-    font-size: clamp(1.4rem, 5.2vw, 2.1rem) !important;
+    font-size: clamp(1.2rem, 5.0vw, 1.9rem) !important;
     word-break: break-word;
   }
 
@@ -172,7 +169,8 @@
   }
 
   .page-header__title {
-    font-size: clamp(1.25rem, 5.8vw, 1.65rem) !important;
+    font-size: clamp(1.0rem, 5.5vw, 1.4rem) !important;
+    word-break: break-word;
   }
 
   .page-header__breadcrumb-box {
@@ -181,6 +179,7 @@
 
   .page-header__breadcrumb-list {
     font-size: 0.82rem;
+    overflow-wrap: break-word;
   }
 }
 

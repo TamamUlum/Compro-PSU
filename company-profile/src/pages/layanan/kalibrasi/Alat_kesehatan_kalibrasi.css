@@ -29,6 +29,8 @@
   font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.15em;
+  text-align: center;
+  /* Menengahkan teks eyebrow */
 }
 
 .calibration-products__description {
@@ -37,6 +39,8 @@
   color: var(--service-muted);
   font-size: 1.05rem;
   line-height: 1.7;
+  text-align: center;
+  /* Menengahkan teks eyebrow */
 }
 
 .calibration-products__slider-heading {
@@ -226,6 +230,8 @@
   color: var(--service-muted);
   font-size: 1rem;
   line-height: 1.7;
+  text-align: center;
+  /* Menengahkan teks eyebrow */
 }
 
 .calibration-services__table-wrap {
@@ -346,7 +352,7 @@
   animation: calibration-modal-enter 220ms ease both;
 }
 
-.calibration-product-modal__dialog > img {
+.calibration-product-modal__dialog>img {
   display: block;
   width: 100%;
   max-height: calc(100vh - 180px);
@@ -402,6 +408,7 @@
     transform: translateY(12px);
     opacity: 0;
   }
+
   to {
     transform: translateY(0);
     opacity: 1;
@@ -409,13 +416,23 @@
 }
 
 @keyframes calibration-modal-fade {
-  from { opacity: 0; }
-  to { opacity: 1; }
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
 }
 
 @keyframes calibration-modal-enter {
-  from { transform: translateY(10px) scale(0.985); }
-  to { transform: translateY(0) scale(1); }
+  from {
+    transform: translateY(10px) scale(0.985);
+  }
+
+  to {
+    transform: translateY(0) scale(1);
+  }
 }
 
 @media (max-width: 720px) {
@@ -582,6 +599,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   .service-detail--alat-kesehatan-kalibrasi *,
   .service-detail--alat-kesehatan-kalibrasi *::before,
   .service-detail--alat-kesehatan-kalibrasi *::after,

@@ -201,6 +201,14 @@
   .leader.is-visible {
     transform: none;
   }
+
+  .leader__more {
+    padding: 12px 16px;
+  }
+
+  .leader__text {
+    padding: 16px 16px 20px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

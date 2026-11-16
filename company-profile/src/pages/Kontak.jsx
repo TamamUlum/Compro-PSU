@@ -140,13 +140,13 @@ export default function Kontak() {
           <ul className="contact-benefits">
             {contactBenefits.map(({ title, description, icon }) => (
               <li className="contact-benefit" key={title}>
-                <span className="contact-benefit__icon">
-                  <ContactBenefitIcon type={icon} />
-                </span>
-                <span className="contact-benefit__copy">
+                <div className="contact-benefit__header">
+                  <span className="contact-benefit__icon">
+                    <ContactBenefitIcon type={icon} />
+                  </span>
                   <strong>{t(title)}</strong>
-                  <small>{t(description)}</small>
-                </span>
+                </div>
+                <small className="contact-benefit__desc">{t(description)}</small>
               </li>
             ))}
           </ul>

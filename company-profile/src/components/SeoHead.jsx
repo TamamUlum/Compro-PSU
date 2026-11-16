@@ -8,7 +8,7 @@ export const ORGANIZATION_SCHEMA = {
   "@type": "Organization",
   "@id": `${BASE_SITE_URL}/#organization`,
   name: "PT PENILAI STANDAR UJI",
-  alternateName: "PT PSU",
+  alternateName: ["PT PSU", "PSU Indonesia"],
   url: `${BASE_SITE_URL}/`,
   logo: {
     "@type": "ImageObject",
@@ -37,7 +37,22 @@ export const ORGANIZATION_SCHEMA = {
   sameAs: [
     "https://instagram.com/penilaistandaruji",
     "https://maps.app.goo.gl/KAX2Pn4DxSPA5aiG6",
+    "https://kan.or.id",
+    "https://bsn.go.id",
   ],
+  knowsAbout: [
+    "SNI ISO/IEC 17065",
+    "SNI ISO/IEC 17025",
+    "SNI ISO 9001",
+    "Metrologi Kalibrasi",
+    "Sertifikasi Produk SNI",
+    "Pengujian Mutu Laboratorium",
+    "Sertifikasi Sistem Manajemen",
+  ],
+  areaServed: {
+    "@type": "Country",
+    name: "Indonesia",
+  },
   contactPoint: {
     "@type": "ContactPoint",
     telephone: "+62-21-8602367",
@@ -67,6 +82,7 @@ export default function SeoHead({
   breadcrumbs = [],
   articleData = null,
   serviceData = null,
+  faqItems = [],
   primaryImage = "/Logo_PSU_banner1.webp",
   lang: propLang,
 }) {
@@ -193,6 +209,10 @@ export default function SeoHead({
       provider: {
         "@id": `${BASE_SITE_URL}/#organization`,
       },
+      areaServed: {
+        "@type": "Country",
+        name: "Indonesia",
+      },
       url: canonicalUrl,
       image: imageObj || {
         "@type": "ImageObject",
@@ -241,6 +261,24 @@ export default function SeoHead({
     graphEntities.push(webPageSchema);
   }
 
+  // 3. FAQ Schema for AI / Answer Engine Optimization (AEO/GEO)
+  if (Array.isArray(faqItems) && faqItems.length > 0) {
+    const faqSchema = {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": `${canonicalUrl}#faq`,
+      mainEntity: faqItems.map((item) => ({
+        "@type": "Question",
+        name: typeof item.question === "string" ? t(item.question) : item.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: typeof item.answer === "string" ? t(item.answer) : item.answer,
+        },
+      })),
+    };
+    graphEntities.push(faqSchema);
+  }
+
   const jsonLdGraph = {
     "@context": "https://schema.org",
     "@graph": graphEntities,
@@ -251,6 +289,7 @@ export default function SeoHead({
   // Synchronize document.head for client-side navigation
   useEffect(() => {
     document.title = fullTitle;
+    document.documentElement.lang = lang === "en" ? "en" : "id";
 
     // Meta description
     let metaDescEl = document.querySelector('meta[name="description"]');

@@ -160,7 +160,8 @@ export default function Inhousetraining() {
 
         {/* Section Contact CTA */}
         <aside className="training-sub__consultation">
-          <div className="training-sub__consultation-heading">
+          <div className="training-sub__consultation-text">
+            <div className="training-sub__consultation-heading">
             <svg
               viewBox="0 0 24 24"
               aria-hidden="true"
@@ -182,11 +183,12 @@ export default function Inhousetraining() {
                 : "Konsultasikan Kebutuhan Inhouse Training Perusahaan Anda"}
             </LocalizedText>
           </div>
-          <p>
-            {lang === "en"
-              ? "Connect with our training specialists to discuss course customization, participant batch sizing, and formal corporate quotation."
-              : "Diskusikan kebutuhan pelatihan internal tim Anda bersama spesialis pelatihan PT PSU untuk memperoleh silabus kustom dan penawaran biaya resmi."}
-          </p>
+            <p>
+              {lang === "en"
+                ? "Connect with our training specialists to discuss course customization, participant batch sizing, and formal corporate quotation."
+                : "Diskusikan kebutuhan pelatihan internal tim Anda bersama spesialis pelatihan PT PSU untuk memperoleh silabus kustom dan penawaran biaya resmi."}
+            </p>
+          </div>
 
           <div className="training-sub__cta-actions">
             <a
@@ -213,8 +215,8 @@ export default function Inhousetraining() {
               </svg>
               <span>
                 {lang === "en"
-                  ? "Consult via WhatsApp"
-                  : "Konsultasi via WhatsApp"}
+                  ? "Konsultasi Inhouse Training"
+                  : "Konsultasi Inhouse Training"}
               </span>
             </a>
 
@@ -223,12 +225,11 @@ export default function Inhousetraining() {
               className="training-sub__contact-button"
               aria-label={
                 lang === "en"
-                  ? "Go to contact page"
-                  : "Buka formulir halaman kontak"
+                  ? "Contact Admin"
+                  : "Hubungi Admin"
               }
             >
-              <span>{lang === "en" ? "Contact Helpdesk" : "Hubungi Kami"}</span>
-              <span aria-hidden="true">→</span>
+              <span>{lang === "en" ? "Hubungi Admin" : "Hubungi Admin"}</span>
             </Link>
           </div>
         </aside>

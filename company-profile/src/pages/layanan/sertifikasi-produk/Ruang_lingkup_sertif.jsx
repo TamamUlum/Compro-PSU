@@ -13,7 +13,7 @@ const dataSertifikasi = [
     jenis: "Beras",
     standar: [{ nomor: "SNI 6128:2020", judul: "Beras" }],
     skemaSertifikasi: "PBSN No.4 Tahun 2021 Lampiran XVII",
-    link: "https://drive.google.com/drive/folders/1FS2pCa_AcNXs8FrO_ef5WkQ2YQdtpyIt?usp=drive_link",
+    link: "/pdf/skema-lspro/01-skema-beras-pbsn-4-2021.pdf",
   },
   {
     no: 2,
@@ -26,7 +26,7 @@ const dataSertifikasi = [
       { nomor: "SNI2323:2008/Amd1:2010", judul: "Biji kakao / Bijikakao -AMANDEMEN 1" },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/1RsMrEtJpxm1drGV5gb02mVfxH4U5Yr0u?usp=drive_link",
+    link: "/pdf/skema-lspro/02-skema-biji-kakao.pdf",
   },
   {
     no: 3,
@@ -41,7 +41,7 @@ const dataSertifikasi = [
       // },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/1FqqF-s6KLQaEfD20RQKkMHupQVtlp8tL?usp=drive_link",
+    link: "/pdf/skema-lspro/03-skema-biji-kopi.pdf",
   },
   {
     no: 4,
@@ -56,7 +56,7 @@ const dataSertifikasi = [
       // },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/1TB7e2jWwH82rvjAoIUo3T1nGAZWNHyIR?usp=drive_link",
+    link: "/pdf/skema-lspro/04-skema-biskuit.pdf",
   },
   {
     no: 5,
@@ -71,7 +71,7 @@ const dataSertifikasi = [
       // },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/16APPhiaGMlo_AwhVtjq9gkKddgcP7PNE?usp=drive_link",
+    link: "/pdf/skema-lspro/05-skema-gula-kristal-putih.pdf",
   },
   {
     no: 6,
@@ -83,7 +83,7 @@ const dataSertifikasi = [
       { nomor: "SNI 3140.2-2018", judul: "Gula kristal - Bagian2: Rafinasi" },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/1EXOTc9AIJuTLk9mt_rAxWFB6VtgTyKtz?usp=drive_link",
+    link: "/pdf/skema-lspro/06-skema-gula-kristal-rafinasi.pdf",
   },
   {
     no: 7,
@@ -95,7 +95,7 @@ const dataSertifikasi = [
       { nomor: "SNI 3140.1:2020", judul: "Gula kristal mentah" },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/1Zwvmx2V3kC1Emx3FFZhJV-76dAonaCOC?usp=drive_link",
+    link: "/pdf/skema-lspro/07-skema-gula-kristal-mentah.pdf",
   },
   {
     no: 8,
@@ -107,7 +107,7 @@ const dataSertifikasi = [
       { nomor: "SNI 2983.3:2024", judul: "Kopi Instan" },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/15QMwednz4NDMz9GYonKCDM3R69fM_O4T?usp=drive_link",
+    link: "/pdf/skema-lspro/08-skema-kopi-instan.pdf",
   },
   {
     no: 9,
@@ -119,7 +119,7 @@ const dataSertifikasi = [
       { nomor: "SNI 8964: 2021", judul: "Kopi Sangrai dan Kopi Bubuk" },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/15QMwednz4NDMz9GYonKCDM3R69fM_O4T?usp=drive_link",
+    link: "/pdf/skema-lspro/09-skema-kopi-sangrai-dan-kopi-bubuk.pdf",
   },
   {
     no: 10,
@@ -131,7 +131,7 @@ const dataSertifikasi = [
       { nomor: "SNI 7708:2011", judul: "Kopi gula krimer dalam kemasan" },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/1U_og0--iC2NI5S88OUGneTQpjegwOe-o?usp=drive_link",
+    link: "/pdf/skema-lspro/10-skema-kopi-gula-krimer.pdf",
   },
   {
     no: 11,
@@ -143,7 +143,7 @@ const dataSertifikasi = [
       { nomor: "SNI 3747:2024", judul: "Kakao Bubuk" },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/15u0KjN07K03lXmakXlIW56lyQd5dGXnA?usp=drive_link",
+    link: "/pdf/skema-lspro/11-skema-kakao-bubuk.pdf",
   },
   {
     no: 12,
@@ -155,7 +155,7 @@ const dataSertifikasi = [
       { nomor: "SNI 7709:2019", judul: "Minyak goreng sawit" },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/1un-jr7sOfFcz4Z-LFoyNDncsUq5ksqIF?usp=drive_link",
+    link: "/pdf/skema-lspro/12-skema-minyak-goreng-sawit.pdf",
   },
   {
     no: 13,
@@ -167,7 +167,7 @@ const dataSertifikasi = [
       { nomor: "SNI 3741:2013", judul: "Minyak goreng" },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/1XTDS9EalbCsJ6EKXSILTdKLv5OzmrSai?usp=drive_link",
+    link: "/pdf/skema-lspro/13-skema-minyak-goreng.pdf",
   },
   {
     no: 14,
@@ -179,7 +179,7 @@ const dataSertifikasi = [
       { nomor: "SNI 3553:2015", judul: "Air mineral" },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/1mPOM3bYjh1XqreRNmxU8EsWWhD9pUGu6?usp=drive_link",
+    link: "/pdf/skema-lspro/14-skema-air-mineral.pdf",
   },
   {
     no: 15,
@@ -191,7 +191,7 @@ const dataSertifikasi = [
       { nomor: "SNI 6241:2023", judul: "Air demineral" },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/1pLWyuVqF0FkjeQGASvl7wjvamaxREDBk?usp=drive_link",
+    link: "/pdf/skema-lspro/15-skema-air-demineral.pdf",
   },
   {
     no: 16,
@@ -203,7 +203,7 @@ const dataSertifikasi = [
       { nomor: "SNI 6242:2023", judul: "Air mineral alami" },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/1IaoZoI59VhVzRSbV4Z0fWTXvInG3SvEx?usp=drive_link",
+    link: "/pdf/skema-lspro/16-skema-air-mineral-alami.pdf",
   },
   {
     no: 17,
@@ -215,7 +215,7 @@ const dataSertifikasi = [
       { nomor: "SNI 7812:2021", judul: "Air minum embun" },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/1f-Y9_R_HGDr-KG0ICkl3YUoxBOZz-jri?usp=drive_link",
+    link: "/pdf/skema-lspro/17-skema-air-minum-embun.pdf",
   },
   {
     no: 18,
@@ -227,7 +227,7 @@ const dataSertifikasi = [
       { nomor: "SNI 02-3769-2005", judul: "Pupuk SP-36" },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/1qOFWesGrw9_AcsSe9hyO-yVHkK05ueZD?usp=drive_link",
+    link: "/pdf/skema-lspro/18-skema-pupuk-sp-36.pdf",
   },
   {
     no: 19,
@@ -239,7 +239,7 @@ const dataSertifikasi = [
       { nomor: "SNI 02-3776-2005", judul: "Pupuk fosfat alam untuk pertanian" },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/1zwWquLmgqMIfiqIfFA7l1Z7CCKQSzuH5?usp=drive_link",
+    link: "/pdf/skema-lspro/19-skema-pupuk-fosfat-alam.pdf",
   },
   {
     no: 20,
@@ -251,7 +251,7 @@ const dataSertifikasi = [
       { nomor: "SNI 02-2805-2005", judul: "Pupuk kalium klorida" },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/1X0fo08E7uW77PmjbwJ-7OzVXpuLwdP89?usp=drive_link",
+    link: "/pdf/skema-lspro/20-skema-pupuk-kalium-klorida.pdf",
   },
   {
     no: 21,
@@ -263,7 +263,7 @@ const dataSertifikasi = [
       { nomor: "SNI 02-0086-2005", judul: "Pupuk tripel super fosfat /TSP" },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/1UnbORBJY8J3NsDUCUGNQnaykKTtaFUJP?usp=drive_link",
+    link: "/pdf/skema-lspro/21-skema-pupuk-tsp.pdf",
   },
   {
     no: 22,
@@ -275,7 +275,7 @@ const dataSertifikasi = [
       { nomor: "SNI 2803:2024", judul: "Pupuk NPK padat" },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/1kbaPJVonlUOYEpBkOjM7TCznDqWeBzur?usp=drive_link",
+    link: "/pdf/skema-lspro/22-skema-pupuk-npk-padat.pdf",
   },
   {
     no: 23,
@@ -287,7 +287,7 @@ const dataSertifikasi = [
       { nomor: "SNI 02-1760-2005", judul: "PPupuk amonium sulfat" },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/1rnSK8JKzX1vmHFS1-8ft-qeG7vUeiSHJ?usp=drive_link",
+    link: "/pdf/skema-lspro/23-skema-pupuk-amonium-sulfat-za.pdf",
   },
   {
     no: 24,
@@ -299,7 +299,7 @@ const dataSertifikasi = [
       { nomor: "SNI 2801:2010", judul: "Pupuk urea" },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/1rnSK8JKzX1vmHFS1-8ft-qeG7vUeiSHJ?usp=drive_link",
+    link: "/pdf/skema-lspro/24-skema-pupuk-urea.pdf",
   },
   {
     no: 25,
@@ -311,7 +311,7 @@ const dataSertifikasi = [
       { nomor: "SNI 02-2810-2005", judul: "Pupuk monoamonium fosfat" },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/1PD4-pa8CbWRHYtZnrJ6ajXqfr5gNGDse?usp=drive_link",
+    link: "/pdf/skema-lspro/25-skema-pupuk-map.pdf",
   },
   {
     no: 26,
@@ -323,7 +323,7 @@ const dataSertifikasi = [
       { nomor: "SNI 02-2858-2005", judul: "Pupuk diamonium fosfat" },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/1Bh2KSjg7IlewMuo2wlQmTqFbxaYEl7by?usp=drive_link",
+    link: "/pdf/skema-lspro/26-skema-pupuk-diamonium-fosfat.pdf",
   },
   {
     no: 27,
@@ -335,7 +335,7 @@ const dataSertifikasi = [
       { nomor: "SNI 02-2811-2005", judul: "Pupuk urea amonium fosfat" },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/1HBrjTMmLZyqgPJFJ7ypf164PZUPeIdGs?usp=drive_link",
+    link: "/pdf/skema-lspro/27-skema-pupuk-urea-amonium-fosfat.pdf",
   },
   {
     no: 28,
@@ -347,7 +347,7 @@ const dataSertifikasi = [
       { nomor: "SNI 02-2800-2005", judul: "Pupuk tripel super fosfat plus-Zn (TSP-36 Plus Zn)" },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/1jxgZ0DidIOnInLnJIbVbyXr2cSQon-S_?usp=drive_link",
+    link: "/pdf/skema-lspro/28-skema-pupuk-tripel-super-fosfat-plus-zn.pdf",
   },
   {
     no: 29,
@@ -359,7 +359,7 @@ const dataSertifikasi = [
       { nomor: "SNI 02-4873-1998", judul: "Pupuk super fosfat plus-Zn (SP-36 Plus-Zn)" },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/1suPV-fLufaiCoj5g6ofSYJ_0g4XZHvZV?usp=drive_link",
+    link: "/pdf/skema-lspro/29-skema-pupuk-super-fosfat-plus-zn.pdf",
   },
   {
     no: 30,
@@ -371,10 +371,10 @@ const dataSertifikasi = [
       { nomor: "SNI 6246:2010", judul: "Pupuk super fosfat tunggal (SP-18)" },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/1PIJTGnD_KdiVFzazcgYGdY8H56-iggWI?usp=drive_link",
+    link: "/pdf/skema-lspro/30-skema-pupuk-super-fosfat-tunggal-sp-18.pdf",
   },
   {
-    no: 30,
+    no: 31,
     skema: "Produk",
     kategori: "Bahan dan Produk Kimia (18)",
     subKategori: "Pupuk (18.07)",
@@ -383,10 +383,10 @@ const dataSertifikasi = [
       { nomor: "SNI 02-2804-2005", judul: "Pupuk dolomit" },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/1VCtp-TBpiOVMvgsMnq-VBIWFSogtkSNw?usp=drive_link",
+    link: "/pdf/skema-lspro/31-skema-pupuk-dolomit.pdf",
   },
   {
-    no: 31,
+    no: 32,
     skema: "Produk",
     kategori: "Bahan dan Produk Kimia (18)",
     subKategori: "Pupuk (18.07)",
@@ -395,19 +395,7 @@ const dataSertifikasi = [
       { nomor: "SNI 02-4959-1999", judul: "Pupuk borat" },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/1iKgdeOYNWtwzZGDqbQbhOCPv04hagAZh?usp=drive_link",
-  },
-  {
-    no: 32,
-    skema: "Produk",
-    kategori: "Bahan dan Produk Kimia (18)",
-    subKategori: "Pupuk (18.07)",
-    jenis: "Pupuk",
-    standar: [
-      { nomor: "SNI 02-4959-1999", judul: "Pupuk borat" },
-    ],
-    skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/1iUSuH6QGNHuqdeLleZ49mn6d3enCmsog?usp=drive_link",
+    link: "/pdf/skema-lspro/32-skema-pupuk-borat.pdf",
   },
   {
     no: 33,
@@ -419,7 +407,7 @@ const dataSertifikasi = [
       { nomor: "SNI 02-2581-2005", judul: "Pupuk amonium klorida" },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/1r2-LBtjvY30SuD6qRARRR8hK1cdtSEqm?usp=drive_link",
+    link: "/pdf/skema-lspro/33-skema-pupuk-amonium-klorida.pdf",
   },
   {
     no: 34,
@@ -431,7 +419,7 @@ const dataSertifikasi = [
       { nomor: "SNI 02-2807-1992", judul: "Pupuk kiseret" },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/1r1pnoPhuFmeUzVlsclI0kO2P72Mykuil?usp=drive_link",
+    link: "/pdf/skema-lspro/34-skema-pupuk-kiseret.pdf",
   },
   {
     no: 35,
@@ -443,7 +431,7 @@ const dataSertifikasi = [
       { nomor: "SNI 2809:2014", judul: "Pupuk kalium sulfat" },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/1u1SBMxWHo4nwU10K0cZH6LBsVtAhyF1Q?usp=drive_link",
+    link: "/pdf/skema-lspro/35-skema-pupuk-kalium-sulfat.pdf",
   },
   {
     no: 36,
@@ -455,7 +443,7 @@ const dataSertifikasi = [
       { nomor: "SNI 4958:2015", judul: "Pupuk cair hasil samping proses asam amino (Haspramin)" },
     ],
     skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "https://drive.google.com/drive/folders/1Tjx5km0wn5ALU6TzvshBBYzwWHNu9zHz?usp=drive_link",
+    link: "/pdf/skema-lspro/36-skema-pupuk-cair-haspramin.pdf",
   },
   {
     no: 37,
@@ -467,7 +455,7 @@ const dataSertifikasi = [
       { nomor: "SNI 8152:2021", judul: "Pasar rakyat" },
     ],
     skemaSertifikasi: "Peraturan BSN No. 7Tahun 2024",
-    link: "https://drive.google.com/drive/folders/1pcuhRaz78kQVWLFr-Bs5XdpSOUp_LCv-?usp=drive_link",
+    link: "/pdf/skema-lspro/37-skema-pasar-rakyat.pdf",
   },
   // Tabel end
 ];

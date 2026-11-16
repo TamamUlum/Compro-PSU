@@ -154,7 +154,8 @@ export default function Generaltraining() {
 
         {/* Section Contact CTA */}
         <aside className="training-sub__consultation">
-          <div className="training-sub__consultation-heading">
+          <div className="training-sub__consultation-text">
+            <div className="training-sub__consultation-heading">
             <svg
               viewBox="0 0 24 24"
               aria-hidden="true"
@@ -176,11 +177,12 @@ export default function Generaltraining() {
                 : "Informasi Jadwal Terdekat & Pendaftaran"}
             </LocalizedText>
           </div>
-          <p>
-            {lang === "en"
-              ? "Contact our training coordinator to obtain the upcoming course schedule, syllabus details, and registration procedure for your team."
-              : "Hubungi koordinator pelatihan PT PSU untuk mendapatkan informasi jadwal batch terdekat, silabus materi lengkap, serta prosedur pendaftaran peserta."}
-          </p>
+            <p>
+              {lang === "en"
+                ? "Contact our training coordinator to obtain the upcoming course schedule, syllabus details, and registration procedure for your team."
+                : "Hubungi koordinator pelatihan PT PSU untuk mendapatkan informasi jadwal batch terdekat, silabus materi lengkap, serta prosedur pendaftaran peserta."}
+            </p>
+          </div>
 
           <div className="training-sub__cta-actions">
             <a
@@ -207,8 +209,8 @@ export default function Generaltraining() {
               </svg>
               <span>
                 {lang === "en"
-                  ? "Inquire via WhatsApp"
-                  : "Konsultasi via WhatsApp"}
+                  ? "Konsultasi Pelatihan"
+                  : "Konsultasi Pelatihan"}
               </span>
             </a>
 
@@ -217,12 +219,11 @@ export default function Generaltraining() {
               className="training-sub__contact-button"
               aria-label={
                 lang === "en"
-                  ? "Go to contact page"
-                  : "Buka formulir halaman kontak"
+                  ? "Contact Admin"
+                  : "Hubungi Admin"
               }
             >
-              <span>{lang === "en" ? "Contact Helpdesk" : "Hubungi Kami"}</span>
-              <span aria-hidden="true">→</span>
+              <span>{lang === "en" ? "Hubungi Admin" : "Hubungi Admin"}</span>
             </Link>
           </div>
         </aside>

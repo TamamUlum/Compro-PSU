@@ -123,7 +123,7 @@ export default function ArtikelDetail() {
         lang={lang}
       />
       <PageHeader
-        title="Artikel"
+        title={title}
         breadcrumbs={[
           { label: "Artikel", href: "/artikel" },
           { label: title },
@@ -147,14 +147,6 @@ export default function ArtikelDetail() {
           </div>
 
           <h1 className="news-detail__title">{title}</h1>
-
-          <div className="news-detail__tags">
-            {tags.map((tg, i) => (
-              <span key={`${tg}-${i}`} className="news-detail__tag-pill">
-                {translateArticleLabel(tg, lang)}
-              </span>
-            ))}
-          </div>
 
           {/* Baris Tanggal Publikasi & Author (Tanpa Tombol Share) */}
           <div className="news-detail__meta-bar">
@@ -234,15 +226,34 @@ export default function ArtikelDetail() {
                 {lang === "en"
                   ? "Jalan Cipinang Muara 1 No. 21 RT.006 / RW.03, Pondok Bambu Urban Village, Duren Sawit District, East Jakarta - 13430"
                   : "Jalan Cipinang Muara 1 No. 21 RT.006 / RW.03, Kel. Pondok Bambu, Kec. Duren Sawit, Jakarta Timur - 13430"}
-              </div>
-              <div>
+              </div><div>
                 {lang === "en" ? "Email:" : "Email :"}{" "}
                 <a href="mailto:psuindonesia.info@gmail.com">
                   psuindonesia.info@gmail.com
                 </a>
               </div>
-              <div>{lang === "en" ? "Phone:" : "Telp :"} 021 - 8602367</div>
-              <div>{lang === "en" ? "WhatsApp:" : "WhatsApp :"} +62 819-0834-4114</div>
+              <div>
+                {lang === "en" ? "Phone:" : "Telp :"}{" "}
+                <a href="tel:0218602367">021 - 8602367</a>
+              </div>
+              <div>
+                {lang === "en" ? "WhatsApp:" : "WhatsApp :"}{" "}
+                <a
+                  href="https://wa.me/6281908344114"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  +62 819-0834-4114
+                </a>
+              </div>
+              <br />
+              <div className="news-detail__tags">
+                {tags.map((tg, i) => (
+                  <span key={`${tg}-${i}`} className="news-detail__tag-pill">
+                    {translateArticleLabel(tg, lang)}
+                  </span>
+                ))}
+              </div>
             </div>
           </div>
         </div>

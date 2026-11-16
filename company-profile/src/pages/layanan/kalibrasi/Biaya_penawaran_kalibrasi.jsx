@@ -163,33 +163,35 @@ export default function Biayapenawarankalibrasi() {
 
         {/* Section Contact CTA */}
         <aside className="calibration-fees__consultation">
-          <div className="calibration-fees__consultation-heading">
-            <svg
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-              focusable="false"
-              className="calibration-fees__consultation-icon"
-            >
-              <path
-                d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.8"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-            </svg>
-            <LocalizedText as="h2">
+          <div className="calibration-fees__consultation-text">
+            <div className="calibration-fees__consultation-heading">
+              <svg
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+                className="calibration-fees__consultation-icon"
+              >
+                <path
+                  d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.8"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+              <LocalizedText as="h2">
+                {lang === "en"
+                  ? "Request a Calibration Quotation"
+                  : "Dapatkan Penawaran Kalibrasi Sesuai Kebutuhan Anda"}
+              </LocalizedText>
+            </div>
+            <p>
               {lang === "en"
-                ? "Request a Calibration Quotation"
-                : "Dapatkan Penawaran Kalibrasi Sesuai Kebutuhan Anda"}
-            </LocalizedText>
+                ? "Share your medical equipment inventory or calibration inquiries. Our customer service team is ready to provide technical consultation and official quotation proposals."
+                : "Sampaikan daftar inventaris alat kesehatan atau instrumen ukur yang Anda miliki. Tim layanan pelanggan Laboratorium PSU siap membantu memberikan estimasi dan surat penawaran resmi."}
+            </p>
           </div>
-          <p>
-            {lang === "en"
-              ? "Share your medical equipment inventory or calibration inquiries. Our customer service team is ready to provide technical consultation and official quotation proposals."
-              : "Sampaikan daftar inventaris alat kesehatan atau instrumen ukur yang Anda miliki. Tim layanan pelanggan Laboratorium PSU siap membantu memberikan estimasi dan surat penawaran resmi."}
-          </p>
 
           <div className="calibration-fees__cta-actions">
             <a
@@ -199,8 +201,8 @@ export default function Biayapenawarankalibrasi() {
               rel="noopener noreferrer"
               aria-label={
                 lang === "en"
-                  ? "Request quotation via WhatsApp"
-                  : "Minta penawaran kalibrasi via WhatsApp"
+                  ? "Consult calibration via WhatsApp"
+                  : "Konsultasi kalibrasi via WhatsApp"
               }
             >
               <svg
@@ -216,8 +218,8 @@ export default function Biayapenawarankalibrasi() {
               </svg>
               <span>
                 {lang === "en"
-                  ? "Consult via WhatsApp"
-                  : "Konsultasi via WhatsApp"}
+                  ? "Konsultasi Kalibrasi"
+                  : "Konsultasi Kalibrasi"}
               </span>
             </a>
 
@@ -226,12 +228,11 @@ export default function Biayapenawarankalibrasi() {
               className="calibration-fees__contact-button"
               aria-label={
                 lang === "en"
-                  ? "Go to contact page"
-                  : "Buka formulir halaman kontak"
+                  ? "Contact Admin"
+                  : "Hubungi Admin"
               }
             >
-              <span>{lang === "en" ? "Contact Helpdesk" : "Hubungi Kami"}</span>
-              <span aria-hidden="true">→</span>
+              <span>{lang === "en" ? "Hubungi Admin" : "Hubungi Admin"}</span>
             </Link>
           </div>
         </aside>
