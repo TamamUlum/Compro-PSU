@@ -34,14 +34,6 @@ const SECTORS = [
     link: "/tanaman",
   },
   {
-    file: "3.pangan.webp",
-    id: "Produk Pangan",
-    en: "Other Food Products",
-    descId: "Analisis mutu fisik, kimia, dan cemaran pada produk makanan dan minuman untuk menjamin keamanan pangan.",
-    descEn: "Physical, chemical, and contamination quality analysis of food and beverage products to guarantee food safety.",
-    link: "/pangan",
-  },
-  {
     file: "4.kimia.webp",
     id: "Bahan dan Produk Kimia",
     en: "Chemical Materials and Products",
@@ -330,13 +322,15 @@ export default function Home() {
           />
         ))}
         
-        <div className="home__hero-text">
-          <span className="home__hero-subtitle">PT. PENILAI STANDAR UJI</span>
-          <p className="home__hero-desc">
-            {lang === "en"
-              ? "Your trusted partner in conformity assessment, laboratory testing, and product certification. We empower industries to meet global standards with integrity and excellence."
-              : "Mitra tepercaya Anda dalam penilaian kesesuaian, pengujian laboratorium, dan sertifikasi produk. Kami mendukung industri untuk mencapai standar kualitas global dengan keunggulan dan integritas."}
-          </p>
+        <div className="home__hero-inner">
+          <div className="home__hero-text">
+            <span className="home__hero-subtitle">PT. PENILAI STANDAR UJI</span>
+            <p className="home__hero-desc">
+              {lang === "en"
+                ? "Your trusted partner in conformity assessment, laboratory testing, and product certification. We empower industries to meet global standards with integrity and excellence."
+                : "Mitra tepercaya Anda dalam penilaian kesesuaian, pengujian laboratorium, dan sertifikasi produk. Kami mendukung industri untuk mencapai standar kualitas global dengan keunggulan dan integritas."}
+            </p>
+          </div>
         </div>
       </div>
 
@@ -371,13 +365,14 @@ export default function Home() {
       <section className="main-services reveal" aria-labelledby="main-services-title">
         <div className="main-services__bg"></div>
 
-        <div className="main-services__header">
-          <h2 id="main-services-title" className="sectors__heading main-services__heading">
-            {lang === "en" ? "OUR MAIN SERVICES" : "LAYANAN UTAMA KAMI"}
-          </h2>
-        </div>
+        <div className="main-services__container">
+          <div className="main-services__header">
+            <h2 id="main-services-title" className="sectors__heading main-services__heading">
+              {lang === "en" ? "OUR MAIN SERVICES" : "LAYANAN UTAMA KAMI"}
+            </h2>
+          </div>
 
-        <div className="main-services__slider-wrap">
+          <div className="main-services__slider-wrap">
           <button
             type="button"
             className="main-services__arrow main-services__arrow--prev"
@@ -468,6 +463,7 @@ export default function Home() {
               <polyline points="9 18 15 12 9 6" />
             </svg>
           </button>
+          </div>
         </div>
       </section>
 

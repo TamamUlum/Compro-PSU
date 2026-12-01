@@ -1,0 +1,264 @@
+.service-detail--tipe-jasa-lainnya {
+  --service-navy: #0b2a5b;
+  --service-gold: #c49a3c;
+  --service-teal: #0b6e75;
+  --service-green: #2d6a3e;
+  --service-text: #1d2733;
+  --service-line: #dfe4ec;
+  width: min(100% - 2 * var(--site-gutter), var(--site-max-width));
+  max-width: var(--site-max-width);
+  margin: 0 auto;
+  padding: 48px 0 88px;
+  color: var(--service-text);
+  font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+
+.service-detail--tipe-jasa-lainnya h1 {
+  margin: 0 0 28px;
+  color: var(--service-navy);
+  font-size: clamp(1.6rem, 3vw, 2rem);
+  line-height: 1.25;
+}
+
+.tipe-jasa-lainnya__content {
+  display: grid;
+  gap: 28px;
+}
+
+.tipe-jasa-lainnya__section {
+  padding: clamp(20px, 3vw, 32px);
+  border: 1px solid var(--service-line);
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(11, 42, 91, 0.06);
+}
+
+.tipe-jasa-lainnya__section > h2 {
+  margin: 0 0 22px;
+  color: var(--service-navy);
+  font-size: clamp(1.2rem, 2.2vw, 1.375rem);
+  line-height: 1.35;
+}
+
+/* Flowchart Diagram */
+.tipe-jasa-lainnya__diagram-figure {
+  margin: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.tipe-jasa-lainnya__diagram-link {
+  display: block;
+  border: 1px solid var(--service-line);
+  border-radius: 12px;
+  overflow: hidden;
+  background: #f8fafd;
+  transition: transform 200ms ease, box-shadow 200ms ease;
+}
+
+@media (hover: hover) {
+  .tipe-jasa-lainnya__diagram-link:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 26px rgba(11, 42, 91, 0.12);
+  }
+}
+
+.tipe-jasa-lainnya__diagram-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.tipe-jasa-lainnya__diagram-caption {
+  margin: 0;
+  color: #4f6077;
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+/* Phase Groups */
+.tipe-jasa-lainnya__phase-group + .tipe-jasa-lainnya__phase-group {
+  margin-top: 32px;
+  padding-top: 28px;
+  border-top: 1px dashed var(--service-line);
+}
+
+.tipe-jasa-lainnya__phase-badge {
+  display: inline-block;
+  margin-bottom: 20px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.tipe-jasa-lainnya__phase-badge--lspro {
+  background: var(--service-navy);
+  box-shadow: 0 4px 12px rgba(11, 42, 91, 0.16);
+}
+
+.tipe-jasa-lainnya__phase-badge--bsn {
+  background: var(--service-teal);
+  box-shadow: 0 4px 12px rgba(11, 110, 117, 0.16);
+}
+
+/* Step Cards */
+.tipe-jasa-lainnya__steps {
+  display: grid;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tipe-jasa-lainnya__step-card {
+  padding: clamp(16px, 2.5vw, 24px);
+  border: 1px solid var(--service-line);
+  border-left: 4px solid var(--service-navy);
+  border-radius: 12px;
+  background: #f9fbff;
+}
+
+.tipe-jasa-lainnya__step-item--bsn .tipe-jasa-lainnya__step-card {
+  border-left-color: var(--service-teal);
+  background: #f6fbfb;
+}
+
+.tipe-jasa-lainnya__step-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.tipe-jasa-lainnya__step-number {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  background: var(--service-navy);
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  box-shadow: 0 2px 0 var(--service-gold);
+}
+
+.tipe-jasa-lainnya__step-item--bsn .tipe-jasa-lainnya__step-number {
+  background: var(--service-teal);
+  box-shadow: 0 2px 0 #7ec4c8;
+}
+
+.tipe-jasa-lainnya__step-header h3 {
+  margin: 0;
+  color: var(--service-navy);
+  font-size: 1.075rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.tipe-jasa-lainnya__step-item--bsn .tipe-jasa-lainnya__step-header h3 {
+  color: #084d52;
+}
+
+.tipe-jasa-lainnya__step-body {
+  padding-left: 48px;
+  text-align: left;
+}
+
+.tipe-jasa-lainnya__step-body p {
+  margin: 0;
+  color: #2b384b;
+  font-size: 0.95rem;
+  line-height: 1.65;
+  text-align: left;
+}
+
+.tipe-jasa-lainnya__step-body p + p {
+  margin-top: 10px;
+}
+
+.tipe-jasa-lainnya__bullet-list {
+  margin: 10px 0 0;
+  padding-left: 20px;
+  color: #2b384b;
+  font-size: 0.95rem;
+  line-height: 1.65;
+  text-align: left;
+}
+
+.tipe-jasa-lainnya__bullet-list li {
+  text-align: left;
+}
+
+.tipe-jasa-lainnya__bullet-list li + li {
+  margin-top: 4px;
+}
+
+/* Kewenangan LSPro Callout Box */
+.tipe-jasa-lainnya__authority-box {
+  margin-top: 14px;
+  padding: 16px 18px;
+  border: 1px solid #ead8ad;
+  border-left: 4px solid var(--service-gold);
+  border-radius: 10px;
+  background: #fffdf7;
+}
+
+.tipe-jasa-lainnya__authority-box h4 {
+  margin: 0 0 8px;
+  color: var(--service-navy);
+  font-size: 0.975rem;
+  font-weight: 700;
+}
+
+.tipe-jasa-lainnya__authority-box p {
+  margin: 0;
+  color: #2b384b;
+  font-size: 0.925rem;
+  line-height: 1.6;
+}
+
+.tipe-jasa-lainnya__authority-box p + p {
+  margin-top: 8px;
+}
+
+/* SPPT SNI Image Callout */
+.tipe-jasa-lainnya__sppt-figure {
+  margin: 14px 0 0;
+  padding: 14px 18px;
+  border: 1px solid #cce3e5;
+  border-radius: 10px;
+  background: #fff;
+  display: inline-block;
+  max-width: 100%;
+}
+
+.tipe-jasa-lainnya__sppt-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 640px) {
+  .service-detail--tipe-jasa-lainnya {
+    padding: 32px 0 64px;
+  }
+
+  .tipe-jasa-lainnya__step-body {
+    padding-left: 0;
+    margin-top: 10px;
+  }
+
+  .tipe-jasa-lainnya__phase-badge {
+    display: block;
+    border-radius: 12px;
+    text-align: center;
+  }
+}

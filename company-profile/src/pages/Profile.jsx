@@ -31,39 +31,32 @@ export default function Profile() {
 
   const timelineData = [
     {
-      period: "2016",
-      titleId: "Akreditasi Pertama Lembaga Sertifikasi Produk (LSPro)",
-      titleEn: "First Accreditation of the Product Certification Body (LSPro)",
-      descId: <>Pada tahun 2016, PT Penilai Standar Nasional (PSN) untuk pertama kalinya memperoleh akreditasi dari <strong>Komite Akreditasi Nasional (KAN)</strong> sebagai <strong>Lembaga Sertifikasi Produk (LSPro)</strong>, berdasarkan standar <strong>SNI ISO/IEC 17065:2012</strong>.<br /><br />Pencapaian ini menjadi <strong>tonggak penting</strong> dalam perjalanan perusahaan untuk memberikan <strong>layanan sertifikasi produk secara kompeten, independen, dan tidak berpihak</strong>.<br /><br />Sejak memperoleh akreditasi pertama, LSPro terus mempertahankan status akreditasinya hingga saat ini melalui pemenuhan persyaratan akreditasi, evaluasi berkala, dan peningkatan berkelanjutan.</>,
-      descEn: <>In 2016, PT Penilai Standar Nasional (PSN) received its first accreditation from the National Accreditation Committee (KAN) as a Product Certification Body (LSPro), based on <strong>SNI ISO/IEC 17065:2012</strong>.<br /><br />This achievement was an important milestone in the company's journey to provide competent, independent, and impartial product certification services.<br /><br />Since receiving its first accreditation, LSPro has maintained its accreditation status through compliance with accreditation requirements, periodic evaluations, and continuous improvement.</>
-    },
-    {
       period: "2021",
-      titleId: "Akreditasi Laboratorium Pengujian",
-      titleEn: "Testing Laboratory Accreditation",
-      descId: <>Pada tahun 2021, PT Penilai Standar Nasional (PSN) kembali mencatat pencapaian penting dengan memperoleh akreditasi dari <strong>Komite Akreditasi Nasional (KAN)</strong> untuk <strong>Laboratorium Pengujian</strong> berdasarkan <strong>SNI ISO/IEC 17025:2017</strong>.<br /><br />Akreditasi ini menjadi bukti pengakuan terhadap kompetensi laboratorium dalam melaksanakan kegiatan pengujian sesuai ruang lingkup yang ditetapkan.<br /><br />Kehadiran laboratorium pengujian memperkuat layanan perusahaan dalam mendukung kebutuhan industri terhadap hasil pengujian yang objektif, akurat, telusur, dan dapat dipertanggungjawabkan secara teknis.</>,
-      descEn: <>In 2021, PT Penilai Standar Nasional (PSN) marked another important achievement by receiving National Accreditation Committee (KAN) accreditation for its Testing Laboratory based on SNI ISO/IEC 17025:2017.<br /><br />This accreditation recognizes the laboratory's competence in conducting tests within its established scope.<br /><br />The testing laboratory strengthened the company's services by supporting industry needs for objective, accurate, traceable, and technically accountable test results.</>
+      titleId: "Pendirian PT Penilai Standar Uji (PSU)",
+      titleEn: "Establishment of PT Penilai Standar Uji (PSU)",
+      descId: <><strong>PT Penilai Standar Uji (PSU)</strong> resmi didirikan pada <strong>27 Agustus 2021</strong> berdasarkan <strong>Akta Pendirian Nomor 1052</strong> dan memperoleh <strong>Nomor Induk Berusaha (NIB)</strong> pada <strong>11 Oktober 2021</strong>.<br /><br />Berawal di Jakarta Timur, pendirian perusahaan ini menjadi tonggak awal komitmen PSU dalam membangun layanan penilaian kesesuaian yang kompeten, independen, dan tidak berpihak bagi industri nasional.</>,
+      descEn: <><strong>PT Penilai Standar Uji (PSU)</strong> was officially established on <strong>August 27, 2021</strong> under <strong>Deed of Establishment No. 1052</strong> and obtained its <strong>Business Identification Number (NIB)</strong> on <strong>October 11, 2021</strong>.<br /><br />Founded in East Jakarta, this establishment marked the beginning of PSU's commitment to building competent, independent, and impartial conformity assessment services for national industry.</>
     },
     {
       period: "2023",
-      titleId: "Pengembangan Ruang Lingkup Layanan",
-      titleEn: "Development of Service Scope",
-      descId: <>Seiring meningkatnya kebutuhan industri, perusahaan terus mengembangkan kemampuan teknis dan memperluas cakupan layanan sertifikasi produk serta pengujian laboratorium.<br /><br />Pengembangan layanan mencakup berbagai komoditas industri dan produk sesuai ruang lingkup kompetensi dan akreditasi yang dimiliki, guna mendukung penerapan standar mutu dan pemenuhan persyaratan regulasi.</>,
-      descEn: <>As industry needs continue to grow, the company continues to develop its technical capabilities and expand its product certification and laboratory testing services.<br /><br />Service development covers various industrial commodities and products within the company's competence and accreditation scope, supporting the implementation of quality standards and compliance with regulatory requirements.</>
+      titleId: "Pengembangan Ruang Lingkup dan Kapabilitas Layanan",
+      titleEn: "Development of Service Scope and Capabilities",
+      descId: <>Seiring meningkatnya kebutuhan industri terhadap jaminan mutu, PT Penilai Standar Uji terus mengembangkan kapabilitas teknis dan memperluas cakupan layanan penilaian kesesuaian.<br /><br />Pengembangan layanan mencakup bidang sertifikasi, pengujian laboratorium, kalibrasi, pelatihan teknis, serta konsultasi kepatuhan guna mendukung penerapan standar mutu dan pemenuhan persyaratan regulasi.</>,
+      descEn: <>As industry demand for quality assurance grew, PT Penilai Standar Uji continuously developed its technical capabilities and expanded its conformity assessment service scope.<br /><br />Service development spans certification, laboratory testing, calibration, technical training, and compliance consulting to support quality standard implementation and regulatory compliance.</>
     },
     {
       period: "2025",
-      titleId: "Keberlanjutan Akreditasi dan Penguatan Kompetensi",
-      titleEn: "Accreditation Continuity and Competence Strengthening",
-      descId: <>Perusahaan terus menjaga kesinambungan akreditasi LSPro dan mengembangkan sistem manajemen, kompetensi personel, serta kemampuan teknis untuk memastikan pelayanan yang konsisten dan terpercaya.<br /><br />Pada periode ini, perusahaan semakin memperkuat komitmennya terhadap ketidakberpihakan, kerahasiaan, profesionalisme, dan kepuasan pelanggan.</>,
-      descEn: <>The company continues to maintain LSPro accreditation and develop its management system, personnel competence, and technical capabilities to ensure consistent and reliable services.<br /><br />During this period, the company further strengthened its commitment to impartiality, confidentiality, professionalism, and customer satisfaction.</>
+      titleId: "Penguatan Kompetensi dan Sistem Manajemen Mutu",
+      titleEn: "Strengthening of Competence and Quality Management System",
+      descId: <>PT Penilai Standar Uji terus memperkuat sistem manajemen mutu, kompetensi personel, serta kesiapan infrastruktur teknis untuk memastikan pelayanan penilaian kesesuaian yang konsisten, objektif, dan terpercaya.<br /><br />Pada periode ini, perusahaan semakin mempertegas komitmennya terhadap ketidakberpihakan, kerahasiaan, profesionalisme, dan kepuasan pelanggan.</>,
+      descEn: <>PT Penilai Standar Uji continued strengthening its quality management system, personnel competence, and technical infrastructure readiness to ensure consistent, objective, and reliable conformity assessment services.<br /><br />During this period, the company further reinforced its commitment to impartiality, confidentiality, professionalism, and customer satisfaction.</>
     },
     {
       period: "2026",
-      titleId: "Transformasi Identitas Menjadi PT Penilai Standar Uji (PSU)",
-      titleEn: "Identity Transformation to PT Penilai Standar Uji (PSU)",
-      descId: <>Tahun 2026 menjadi momentum penting dalam sejarah perusahaan dengan dilakukannya perubahan nama dari PT Penilai Standar Nasional (PSN) menjadi PT Penilai Standar Uji (PSU).<br /><br />Perubahan identitas ini mencerminkan semangat pembaruan dan penguatan komitmen perusahaan dalam menghadirkan pelayanan penilaian kesesuaian yang semakin profesional, inovatif, dan berorientasi pada kebutuhan pelanggan.<br /><br />Melalui identitas baru, PT Penilai Standar Uji berkomitmen melanjutkan pengalaman dan kompetensi yang telah dibangun sejak era PSN, sekaligus memperkuat pengembangan layanan sertifikasi, pengujian, dan bidang penilaian kesesuaian lainnya.</>,
-      descEn: <>The year 2026 marks an important moment in the company's history, with its name changing from PT Penilai Standar Nasional (PSN) to PT Penilai Standar Uji (PSU).<br /><br />This identity change reflects a spirit of renewal and a strengthened commitment to delivering increasingly professional, innovative, and customer-focused conformity assessment services.<br /><br />With its new identity, PT Penilai Standar Uji is committed to building on the experience and competence developed since the PSN era, while further developing certification, testing, and other conformity assessment services.</>
+      titleId: "Pembaruan Tata Kelola dan Penguatan Layanan Terintegrasi",
+      titleEn: "Governance Renewal and Integrated Service Strengthening",
+      descId: <>Tahun 2026 menjadi momentum penting bagi <strong>PT Penilai Standar Uji (PSU)</strong> melalui pembaruan anggaran dasar perusahaan berdasarkan <strong>Akta Nomor 16 tanggal 24 Februari 2026</strong> (<strong>SK Kemenkum RI No. AHU-0012661.AH.01.02.TAHUN 2026</strong>) serta pembaruan NIB pada <strong>3 Maret 2026</strong>.<br /><br />Langkah ini memperkuat tata kelola perusahaan sekaligus mendorong pengembangan layanan sertifikasi, pengujian, kalibrasi, dan pelatihan yang semakin profesional, inovatif, dan berorientasi pada kebutuhan pelanggan.</>,
+      descEn: <>The year 2026 marks an important milestone for <strong>PT Penilai Standar Uji (PSU)</strong> with the corporate amendment under <strong>Deed No. 16 dated February 24, 2026</strong> (<strong>Ministry of Law Decree No. AHU-0012661.AH.01.02.TAHUN 2026</strong>) and NIB update on <strong>March 3, 2026</strong>.<br /><br />This step strengthens corporate governance while advancing certification, testing, calibration, and training services that are increasingly professional, innovative, and customer-focused.</>
     }
   ];
 
@@ -73,8 +66,8 @@ export default function Profile() {
         title={lang === "en" ? "Company Profile" : "Profil Perusahaan"}
         description={
           lang === "en"
-            ? "Learn about PT Penilai Standar Uji (PSU), its accreditation milestones by KAN, vision, mission, and commitment to industrial conformity assessment."
-            : "Profil lengkap PT Penilai Standar Uji (PSU), sejarah akreditasi KAN sejak 2016, visi, misi, dan komitmen penjaminan mutu produk industri nasional."
+            ? "Learn about PT Penilai Standar Uji (PSU), established in 2021, its milestones, vision, mission, and commitment to industrial conformity assessment."
+            : "Profil lengkap PT Penilai Standar Uji (PSU), sejarah pendirian sejak 2021, visi, misi, dan komitmen penjaminan mutu produk industri nasional."
         }
         canonical="/about/profile"
         type="about"
@@ -138,17 +131,17 @@ export default function Profile() {
       <div className="profile-page__intro reveal reveal-dark">
         {lang === "en" ? (
           <>
-            <p><strong>PT Penilai Standar Uji (PSU)</strong>, formerly known as PT Penilai Standar Nasional (PSN), is a company operating in conformity assessment, product certification, and laboratory testing in Indonesia.</p>
-            <p>The company's journey began with the development of product certification services, committed to supporting the implementation of <strong>Indonesian National Standards (SNI)</strong>, improving product quality, protecting consumers, and strengthening the competitiveness of national industry.</p>
-            <p>As industry needs evolved and demand for quality assurance grew, the company continued to enhance its competence, expand its service scope, and strengthen the implementation of national and international standards.</p>
-            <p>In 2026, the company entered a new chapter through its name change from PT Penilai Standar Nasional (PSN) to <strong>PT Penilai Standar Uji (PSU)</strong>. This transformation is part of the company's commitment to strengthening its identity, improving service quality, and sustainably developing conformity assessment services.</p>
+            <p><strong>PT Penilai Standar Uji (PSU)</strong> was officially established on <strong>August 27, 2021</strong> under Deed of Establishment No. 1052 in East Jakarta and obtained its Business Identification Number (NIB) on <strong>October 11, 2021</strong> as a company operating in conformity assessment and quality support services in Indonesia.</p>
+            <p>Since its establishment, the company has been committed to supporting the implementation of <strong>Indonesian National Standards (SNI)</strong>, improving product and service quality, protecting consumers, and strengthening the competitiveness of national industry.</p>
+            <p>As industry needs evolved and demand for quality assurance grew, PT Penilai Standar Uji has continuously enhanced its competence, expanded its service scope across certification, laboratory testing, calibration, training, and compliance consulting, and strengthened the implementation of national and international standards.</p>
+            <p>In 2026, through corporate governance renewal and institutional strengthening, <strong>PT Penilai Standar Uji (PSU)</strong> continues moving forward to deliver integrated, independent, professional, and sustainable conformity assessment services.</p>
           </>
         ) : (
           <>
-            <p><strong>PT Penilai Standar Uji (PSU)</strong>, yang sebelumnya dikenal sebagai PT Penilai Standar Nasional (PSN), merupakan perusahaan yang bergerak di bidang penilaian kesesuaian, sertifikasi produk, serta pengujian laboratorium di Indonesia.</p>
-            <p>Perjalanan perusahaan dimulai dengan pengembangan layanan sertifikasi produk yang berkomitmen mendukung penerapan <strong>Standar Nasional Indonesia (SNI)</strong>, peningkatan mutu produk, perlindungan konsumen, serta daya saing industri nasional.</p>
-            <p>Seiring perkembangan kebutuhan industri dan tuntutan terhadap jaminan mutu, perusahaan terus meningkatkan kompetensi, memperluas ruang lingkup layanan, serta memperkuat penerapan standar nasional dan internasional.</p>
-            <p>Pada tahun 2026, perusahaan memasuki babak baru melalui perubahan nama dari PT Penilai Standar Nasional (PSN) menjadi <strong>PT Penilai Standar Uji (PSU)</strong>. Transformasi ini menjadi bagian dari komitmen perusahaan untuk memperkuat identitas, meningkatkan kualitas pelayanan, serta mengembangkan layanan penilaian kesesuaian secara berkelanjutan.</p>
+            <p><strong>PT Penilai Standar Uji (PSU)</strong> resmi didirikan pada <strong>27 Agustus 2021</strong> berdasarkan Akta Pendirian Nomor 1052 di Jakarta Timur dan memperoleh Nomor Induk Berusaha (NIB) pada <strong>11 Oktober 2021</strong> sebagai perusahaan yang bergerak di bidang penilaian kesesuaian serta layanan pendukung mutu di Indonesia.</p>
+            <p>Sejak pendiriannya, perusahaan berkomitmen mendukung penerapan <strong>Standar Nasional Indonesia (SNI)</strong>, peningkatan mutu produk dan layanan, perlindungan konsumen, serta penguatan daya saing industri nasional.</p>
+            <p>Seiring perkembangan kebutuhan industri dan tuntutan terhadap jaminan mutu, PT Penilai Standar Uji terus meningkatkan kompetensi, memperluas ruang lingkup layanan sertifikasi, pengujian laboratorium, kalibrasi, pelatihan, serta konsultasi kepatuhan dengan berlandaskan standar nasional dan internasional.</p>
+            <p>Pada tahun 2026, melalui pembaruan tata kelola dan penguatan kelembagaan, <strong>PT Penilai Standar Uji (PSU)</strong> terus melangkah maju menghadirkan layanan penilaian kesesuaian yang terintegrasi, independen, profesional, dan berkelanjutan.</p>
           </>
         )}
       </div>

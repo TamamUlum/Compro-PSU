@@ -14,7 +14,7 @@
   width: 100%;
   background: var(--psu-bg);
   min-height: calc(100vh - 260px);
-  padding: 44px clamp(20px, 5vw, 72px) 72px;
+  padding: 44px 0 72px;
   color: var(--psu-text);
   text-align: left;
   font-family: "Public Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
@@ -22,7 +22,8 @@
 }
 
 .cert-tracker__container {
-  max-width: 1440px;
+  width: min(100% - 2 * var(--site-gutter), var(--site-max-width));
+  max-width: var(--site-max-width);
   margin: 0 auto;
 }
 
@@ -277,6 +278,7 @@
 .cert-tracker__table-wrap {
   width: 100%;
   overflow-x: auto;
+  overflow-y: visible;
   -webkit-overflow-scrolling: touch;
 }
 
@@ -289,6 +291,9 @@
 }
 
 .cert-tracker__table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 3;
   padding: 15px 22px;
   background: #fafbfd;
   color: #64748b;

@@ -8,92 +8,111 @@ import "./Kimia.css";
 
 const FERTILIZERS = [
   {
+    slug: "pupuk-sp-36",
     id: "Pupuk Super Fosfat SP-36",
     en: "Super Phosphate SP-36 Fertilizer",
     image: "/1.webp",
   },
   {
+    slug: "pupuk-fosfat-alam",
     id: "Pupuk Fosfat Alam untuk Pertanian",
     en: "Natural Phosphate Fertilizer for Agriculture",
     image: "/2.webp",
   },
   {
+    slug: "pupuk-kalium-klorida",
     id: "Pupuk Kalium Klorida",
     en: "Potassium Chloride Fertilizer",
     image: "/3.webp",
   },
   {
+    slug: "pupuk-tsp",
     id: "Pupuk Tripel Super Fosfat/TSP",
     en: "Triple Super Phosphate (TSP) Fertilizer",
     image: "/4.webp",
   },
-  { id: "Pupuk NPK Padat", 
+  { slug: "pupuk-npk-padat",
+    id: "Pupuk NPK Padat", 
     en: "Solid NPK Fertilizer", 
     image: "/5.webp" 
   },
   {
+    slug: "pupuk-amonium-sulfat-za",
     id: "Pupuk Amonium Sulfat (ZA)",
     en: "Ammonium Sulfate (ZA) Fertilizer",
     image: "/6.webp",
   },
-  { id: "Pupuk Urea", 
+  { slug: "pupuk-urea",
+    id: "Pupuk Urea", 
     en: "Urea Fertilizer", 
     image: "/7.webp" 
   },
   {
+    slug: "pupuk-map",
     id: "Pupuk Mono Amonium Fosfat (MAP)",
     en: "Mono Ammonium Phosphate (MAP) Fertilizer",
     image: "/8.webp",
   },
   {
+    slug: "pupuk-diamonium-fosfat",
     id: "Pupuk Diamonium Fosfat",
     en: "Diammonium Phosphate Fertilizer",
     image: "/9.webp",
   },
   {
+    slug: "pupuk-urea-amonium-fosfat",
     id: "Pupuk Urea Amonium Fosfat",
     en: "Urea Ammonium Phosphate Fertilizer",
     image: "/10.jpeg",
   },
   {
+    slug: "pupuk-tripel-super-fosfat-plus-zn",
     id: "Pupuk Tripel Super Fosfat Plus-ZN",
     en: "Triple Super Phosphate Plus-ZN Fertilizer",
     image: "/11.webp",
   },
   {
+    slug: "pupuk-super-fosfat-plus-zn",
     id: "Pupuk Super Fosfat Plus-ZN",
     en: "Super Phosphate Plus-ZN Fertilizer",
     image: "/19.webp",
   },
   {
+    slug: "pupuk-super-fosfat-tunggal",
     id: "Pupuk Super Fosfat Tunggal",
     en: "Single Super Phosphate Fertilizer",
     image: "/12.webp",
   },
-  { id: "Pupuk Dolomit", 
+  { slug: "pupuk-dolomit",
+    id: "Pupuk Dolomit", 
     en: "Dolomite Fertilizer", 
     image: "/13.webp" 
   },
   {
+    slug: "pupuk-borat",
     id: "Pupuk Borat",
     en: "Borate Fertilizer",
     image: "/14.webp",
   },
   {
+    slug: "pupuk-amonium-klorida",
     id: "Pupuk Amonium Klorida",
     en: "Ammonium Chloride Fertilizer",
     image: "/15.webp",
   },
-  { id: "Pupuk Kiseret", 
+  { slug: "pupuk-kiseret",
+    id: "Pupuk Kiseret", 
     en: "Kieserite Fertilizer", 
     image: "/16.webp" 
   },
   {
+    slug: "pupuk-kalium-sulfat",
     id: "Pupuk Kalium Sulfat",
     en: "Potassium Sulfate Fertilizer",
     image: "/17.webp",
   },
   {
+    slug: "pupuk-cair-haspramin",
     id: "Pupuk Cair Hasil Samping Proses Asam Amino (Haspramin)",
     en: "Amino Acid Process By-product Liquid Fertilizer (Haspramin)",
     image: "/18.webp",
@@ -185,7 +204,12 @@ export default function Kimia() {
                   key={rowIndex}
                 >
                   {rowItems.map((item) => (
-                    <article className="kimia-card" key={item.id}>
+                    <Link
+                      className="kimia-card"
+                      key={item.slug}
+                      to={`/produk/${item.slug}`}
+                      style={{ textDecoration: "none", display: "block" }}
+                    >
                       <LoadingImage
                         src={item.image}
                         alt={lang === "en" ? item.en : item.id}
@@ -197,7 +221,7 @@ export default function Kimia() {
                           {lang === "en" ? item.en : item.id}
                         </h3>
                       </div>
-                    </article>
+                    </Link>
                   ))}
                 </div>
               );

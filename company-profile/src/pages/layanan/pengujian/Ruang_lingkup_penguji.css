@@ -1,8 +1,8 @@
 .service-detail--ruang-lingkup-penguji {
   --service-navy: #0b2a5b;
   --service-text: #1d2733;
-  width: calc(100% - 2 * clamp(20px, 5vw, 96px));
-  max-width: 1180px;
+  width: min(100% - 2 * var(--site-gutter), var(--site-max-width));
+  max-width: var(--site-max-width);
   margin: 0 auto;
   padding: 48px 0 88px;
   color: var(--service-text);
@@ -23,8 +23,8 @@
   --service-text: #1d2733;
   --service-border: #d9e1ec;
   --service-row-alt: #f5f8fc;
-  width: calc(100% - 2 * clamp(20px, 5vw, 96px));
-  max-width: 1180px;
+  width: min(100% - 2 * var(--site-gutter), var(--site-max-width));
+  max-width: var(--site-max-width);
   margin: 0 auto;
   padding: 48px 0 88px;
   color: var(--service-text);
@@ -37,6 +37,7 @@
 
 .ruang-lingkup .ruang-lingkup__table-wrapper {
   overflow-x: auto;
+  overflow-y: visible;
   border: 1px solid var(--service-border);
   border-radius: 10px;
   background: #fff;
@@ -63,7 +64,7 @@
 .ruang-lingkup .ruang-lingkup__table th {
   position: sticky;
   top: 0;
-  z-index: 1;
+  z-index: 3;
   color: #fff;
   background: var(--service-navy);
   white-space: nowrap;

@@ -14,7 +14,6 @@ const VALID_PAGE_ROUTES = new Set([
   "/",
   "/pertanian",
   "/tanaman",
-  "/pangan",
   "/kimia",
   "/logam",
   "/jasa-lainnya",

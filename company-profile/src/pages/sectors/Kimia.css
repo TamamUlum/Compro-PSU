@@ -4,8 +4,8 @@
   --psu-line: #e3e7ee;
   --psu-text: #1d2733;
   --psu-gutter: max(clamp(20px, 5vw, 96px), calc((100vw - 1180px) / 2));
-  width: calc(100% - 2 * var(--psu-gutter));
-  max-width: 1180px;
+  width: min(100% - 2 * var(--site-gutter), var(--site-max-width));
+  max-width: var(--site-max-width);
   min-height: 55vh;
   margin: 0 auto;
   padding: 0 0 88px;

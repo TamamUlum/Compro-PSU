@@ -24,8 +24,10 @@
 
 .header-top__inner {
   box-sizing: border-box;
+  width: min(1474px, calc(100% - 2 * clamp(20px, 4vw, 56px)));
   height: 100%;
-  padding: 0 clamp(20px, 4vw, 56px);
+  margin: 0 auto;
+  padding: 0;
   display: flex;
   align-items: center;
   gap: clamp(14px, 2vw, 32px);
@@ -87,7 +89,7 @@ a.header-top__item:focus-visible {
   }
 
   .header-top__inner {
-    padding: 0 12px;
+    padding: 0;
     gap: 10px;
     flex-wrap: nowrap;
     justify-content: space-between;

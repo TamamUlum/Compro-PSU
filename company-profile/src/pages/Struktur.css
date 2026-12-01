@@ -4,8 +4,8 @@
   --psu-text: #1d2733;
   --psu-gutter: clamp(20px, 5vw, 96px);
 
-  width: calc(100% - 2 * var(--psu-gutter));
-  max-width: 1180px;
+  width: min(100% - 2 * var(--site-gutter), var(--site-max-width));
+  max-width: var(--site-max-width);
   margin: 0 auto;
   padding: 48px 0 88px;
   color: var(--psu-text);
@@ -181,7 +181,6 @@
 @media (max-width: 600px) {
   .org {
     padding: 32px 0 56px;
-    width: min(100% - 24px, 1180px);
   }
 
   .org__title {

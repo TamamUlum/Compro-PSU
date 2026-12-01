@@ -25,7 +25,6 @@ export const WHATSAPP_MESSAGES_ID = {
   // Sektor Industri
   "/pertanian": "Hallo, Admin PT. Penilai Standar Uji. Saya ingin berkonsultasi mengenai layanan pengujian dan sertifikasi untuk sektor Pertanian dan Pupuk.",
   "/tanaman": "Hallo, Admin PT. Penilai Standar Uji. Saya ingin berkonsultasi mengenai layanan pengujian dan sertifikasi untuk sektor Tanaman dan Benih.",
-  "/pangan": "Hallo, Admin PT. Penilai Standar Uji. Saya ingin berkonsultasi mengenai layanan pengujian dan sertifikasi untuk sektor Produk Pangan Olahan.",
   "/kimia": "Hallo, Admin PT. Penilai Standar Uji. Saya ingin berkonsultasi mengenai layanan pengujian dan sertifikasi untuk sektor Produk Kimia Industri.",
   "/logam": "Hallo, Admin PT. Penilai Standar Uji. Saya ingin berkonsultasi mengenai layanan sertifikasi produk logam (Cookware, Flatware, dan Foodtray).",
   "/jasa-lainnya": "Hallo, Admin PT. Penilai Standar Uji. Saya ingin berkonsultasi mengenai layanan pengujian khusus dan inspeksi teknis lainnya.",
@@ -87,7 +86,6 @@ export const WHATSAPP_MESSAGES_EN = {
   // Industrial Sectors
   "/pertanian": "Hello, Admin PT. Penilai Standar Uji. I would like to consult about testing and certification services for Agriculture and Fertilizer sector.",
   "/tanaman": "Hello, Admin PT. Penilai Standar Uji. I would like to consult about testing and certification services for Crops and Seed sector.",
-  "/pangan": "Hello, Admin PT. Penilai Standar Uji. I would like to consult about testing and certification services for Processed Food sector.",
   "/kimia": "Hello, Admin PT. Penilai Standar Uji. I would like to consult about testing and certification services for Industrial Chemicals sector.",
   "/logam": "Hello, Admin PT. Penilai Standar Uji. I would like to consult about metal product certification (Cookware, Flatware, and Foodtray).",
   "/jasa-lainnya": "Hello, Admin PT. Penilai Standar Uji. I would like to consult about specialized testing and other technical inspection services.",

@@ -4,8 +4,8 @@
   --process-gold: #b09b00;
   --process-ink: #1d2733;
   --process-muted: #5b6878;
-  width: calc(100% - 2 * clamp(20px, 5vw, 96px));
-  max-width: 1180px;
+  width: min(100% - 2 * var(--site-gutter), var(--site-max-width));
+  max-width: var(--site-max-width);
   margin: 0 auto;
   padding: 48px 0 88px;
   color: var(--process-ink);

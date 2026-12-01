@@ -1,4 +1,5 @@
 import "./Kontak.css";
+import PageHeader from "../components/PageHeader";
 import SeoHead from "../components/SeoHead";
 import { useLanguage } from "../context/useLanguage";
 
@@ -131,9 +132,10 @@ export default function Kontak() {
         breadcrumbs={[{ label: t("Hubungi Kami"), href: "/kontak" }]}
         primaryImage="/banner-contact.jpeg"
       />
-      <div className="contact-banner">
-        <img src="/banner-contact.png" alt="" />
-      </div>
+      <PageHeader
+        title="Hubungi Kami"
+        breadcrumbs={[{ label: "Hubungi Kami", href: "/kontak" }]}
+      />
       <section className="contact-section">
         <div className="contact-container">
           <h2 className="contact-benefits-title">{t("Hubungi Kami")}</h2>

@@ -3,6 +3,7 @@ import { Link, useNavigate, useParams, useLocation } from "react-router-dom";
 import { AUTHOR_OPTIONS, FALLBACK_ARTICLES } from "../data/articlesFallback";
 import "./Artikel.css";
 import "./DashboardArtikel.css";
+import useStickyTable from "../utils/useStickyTable";
 
 const USER_STORAGE_KEY = "psu_admin_user";
 
@@ -235,6 +236,7 @@ async function apiRequest(pathUrl, options = {}, token = "") {
 }
 
 export default function DashboardArtikel() {
+  useStickyTable(".cms-table");
   const navigate = useNavigate();
   const location = useLocation();
   const { subpage, slug: routeSlug } = useParams();

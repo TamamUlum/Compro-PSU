@@ -1,6 +1,7 @@
 import PageHeader from "../../../components/PageHeader";
 import { useState } from "react";
 import { useLanguage } from "../../../context/useLanguage";
+import useStickyTable from "../../../utils/useStickyTable";
 import "./Tipe_5.css";
 
 const certificationStages = [
@@ -450,6 +451,7 @@ const voluntaryInitialStages = [
 
 export default function Tipe5() {
   const { t } = useLanguage();
+  useStickyTable(".tipe-5__table");
   const [activeStage, setActiveStage] = useState(certificationStages[0]);
 
   return (

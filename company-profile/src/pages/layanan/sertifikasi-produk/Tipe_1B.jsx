@@ -1,6 +1,7 @@
 import PageHeader from "../../../components/PageHeader";
 import { useState } from "react";
 import { useLanguage } from "../../../context/useLanguage";
+import useStickyTable from "../../../utils/useStickyTable";
 import "./Tipe_1B.css";
 
 const certificationStages = [
@@ -259,6 +260,7 @@ const siinasSteps = [
 
 export default function Tipe1B() {
   const { t } = useLanguage();
+  useStickyTable(".tipe-1b__table");
   const [activeStage, setActiveStage] = useState(certificationStages[0]);
 
   return (

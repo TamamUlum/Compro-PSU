@@ -49,7 +49,12 @@ export default function JasaLainnya() {
         ]}
       />
       <div className="jasa-cards">
-        <article className="jasa-card" ref={cardRef}>
+        <Link
+          className="jasa-card"
+          ref={cardRef}
+          to="/produk/pasar-rakyat"
+          style={{ textDecoration: "none", display: "block", cursor: "pointer" }}
+        >
           <LoadingImage
             src="/Banner_Jasa.webp"
             alt="Pasar Rakyat"
@@ -94,7 +99,7 @@ export default function JasaLainnya() {
               )}
             </p>
           </div>
-        </article>
+        </Link>
       </div>
 
       <Link className="sector-detail-page__back" to="/">

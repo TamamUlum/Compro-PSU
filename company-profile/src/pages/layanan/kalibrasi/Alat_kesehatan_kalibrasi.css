@@ -3,8 +3,8 @@
   --service-text: #25364a;
   --service-muted: #718096;
   --service-accent: #0788c9;
-  width: calc(100% - 2 * clamp(20px, 5vw, 96px));
-  max-width: 1240px;
+  width: min(100% - 2 * var(--site-gutter), var(--site-max-width));
+  max-width: var(--site-max-width);
   margin: 0 auto;
   padding: 64px 0 96px;
   color: var(--service-text);
@@ -237,7 +237,9 @@
 .calibration-services__table-wrap {
   max-width: 1000px;
   margin: 0 auto;
-  overflow: hidden;
+  overflow-x: auto;
+  overflow-y: visible;
+  -webkit-overflow-scrolling: touch;
   border: 1px solid #e0e9f1;
   border-radius: 18px;
   background: #fff;
@@ -257,6 +259,10 @@
 }
 
 .calibration-services__table th {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  background: #103b66;
   padding: 17px 22px;
   font-size: 0.78rem;
   font-weight: 750;
@@ -518,6 +524,7 @@
 
   .calibration-services__table-wrap {
     max-width: none;
+    max-height: none;
     margin: 0;
     overflow: visible;
     border: 0;

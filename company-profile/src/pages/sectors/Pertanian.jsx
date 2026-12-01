@@ -8,6 +8,7 @@ import "./Pertanian.css";
 
 const COMMODITIES = [
   {
+    slug: "beras",
     id: "Beras",
     en: "Rice",
     image: "/Beras.webp",
@@ -15,6 +16,7 @@ const COMMODITIES = [
     descEn: "Experience the authenticity of selected rice grains grown with dedication by local farmers. Fluffy, fragrant, and rich in nutrients for your family's special meals.",
   },
   {
+    slug: "biji-kakao",
     id: "Biji Kakao",
     en: "Cocoa Beans",
     image: "/Biji Kakao.webp",
@@ -22,6 +24,7 @@ const COMMODITIES = [
     descEn: "Extract the true chocolate flavor from perfectly fermented cocoa beans. Delivering a rich aroma and premium quality for your culinary masterpieces.",
   },
   {
+    slug: "biji-kopi",
     id: "Biji Kopi",
     en: "Coffee Beans",
     image: "/Biji Kopi.webp",
@@ -74,8 +77,13 @@ export default function Pertanian() {
         ]}
       />
       <div className="pertanian-cards" ref={cardsRef}>
-        {COMMODITIES.map((item, index) => (
-          <div className="pertanian-card" key={index}>
+        {COMMODITIES.map((item) => (
+          <Link
+            className="pertanian-card"
+            key={item.slug}
+            to={`/produk/${item.slug}`}
+            style={{ textDecoration: "none", display: "block" }}
+          >
             <LoadingImage
               src={item.image} 
               alt={lang === "en" ? item.en : item.id} 
@@ -89,7 +97,7 @@ export default function Pertanian() {
                 {lang === "en" ? item.en : item.id}
               </h3>
             </div>
-          </div>
+          </Link>
         ))}
       </div>
 

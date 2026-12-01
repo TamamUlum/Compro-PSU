@@ -58,6 +58,10 @@ const menuLayanan = [
             label: "Tipe 5",
             href: "/layanan/sertif-produk/tipe-5",
           },
+          {
+            label: "Tipe Jasa Lainnya",
+            href: "/layanan/sertif-produk/tipe-jasa-lainnya",
+          },
         ],
       },
       {

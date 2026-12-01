@@ -1,10 +1,12 @@
 import "./Ruang_lingkup_sertif.css";
+import PageHeader from "../../../components/PageHeader";
 import LocalizedText from "../../../components/LocalizedText";
 import { useLanguage } from "../../../context/useLanguage";
 import { FaDownload } from "react-icons/fa";
+import useStickyTable from "../../../utils/useStickyTable";
 
 // Tabel start
-const dataSertifikasi = [
+export const dataSertifikasi = [
   {
     no: 1,
     skema: "Produk",
@@ -172,54 +174,6 @@ const dataSertifikasi = [
   {
     no: 14,
     skema: "Produk",
-    kategori: "Produk Pangan Lainnya (17)",
-    subKategori: "Minuman(Beverages,sirup, limun)(17.01)",
-    jenis: "Air mineral",
-    standar: [
-      { nomor: "SNI 3553:2015", judul: "Air mineral" },
-    ],
-    skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "/pdf/skema-lspro/14-skema-air-mineral.pdf",
-  },
-  {
-    no: 15,
-    skema: "Produk",
-    kategori: "Produk Pangan Lainnya (17)",
-    subKategori: "Minuman(Beverages,sirup, limun)(17.01)",
-    jenis: "Air demineral",
-    standar: [
-      { nomor: "SNI 6241:2023", judul: "Air demineral" },
-    ],
-    skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "/pdf/skema-lspro/15-skema-air-demineral.pdf",
-  },
-  {
-    no: 16,
-    skema: "Produk",
-    kategori: "Produk Pangan Lainnya (17)",
-    subKategori: "Minuman(Beverages,sirup, limun)(17.01)",
-    jenis: "Air mineral alami",
-    standar: [
-      { nomor: "SNI 6242:2023", judul: "Air mineral alami" },
-    ],
-    skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "/pdf/skema-lspro/16-skema-air-mineral-alami.pdf",
-  },
-  {
-    no: 17,
-    skema: "Produk",
-    kategori: "Produk Pangan Lainnya (17)",
-    subKategori: "Minuman(Beverages,sirup,limun) (17.01)",
-    jenis: "Air minum embun",
-    standar: [
-      { nomor: "SNI 7812:2021", judul: "Air minum embun" },
-    ],
-    skemaSertifikasi: "PBSN No. 4 Tahun 2021 Lampiran XIII",
-    link: "/pdf/skema-lspro/17-skema-air-minum-embun.pdf",
-  },
-  {
-    no: 18,
-    skema: "Produk",
     kategori: "Bahan danProduk Kimia(18)",
     subKategori: "Pupuk (18.07)",
     jenis: "Pupuk super fosfat SP - 36",
@@ -230,7 +184,7 @@ const dataSertifikasi = [
     link: "/pdf/skema-lspro/18-skema-pupuk-sp-36.pdf",
   },
   {
-    no: 19,
+    no: 15,
     skema: "Produk",
     kategori: "Bahan dan Produk Kimia(18)",
     subKategori: "Pupuk (18.07)",
@@ -242,7 +196,7 @@ const dataSertifikasi = [
     link: "/pdf/skema-lspro/19-skema-pupuk-fosfat-alam.pdf",
   },
   {
-    no: 20,
+    no: 16,
     skema: "Produk",
     kategori: "Bahan dan Produk Kimia(18)",
     subKategori: "Pupuk (18.07)",
@@ -254,7 +208,7 @@ const dataSertifikasi = [
     link: "/pdf/skema-lspro/20-skema-pupuk-kalium-klorida.pdf",
   },
   {
-    no: 21,
+    no: 17,
     skema: "Produk",
     kategori: "Bahan dan Produk Kimia(18)",
     subKategori: "Pupuk (18.07)",
@@ -266,7 +220,7 @@ const dataSertifikasi = [
     link: "/pdf/skema-lspro/21-skema-pupuk-tsp.pdf",
   },
   {
-    no: 22,
+    no: 18,
     skema: "Produk",
     kategori: "Bahan dan Produk Kimia(18)",
     subKategori: "Pupuk (18.07)",
@@ -278,7 +232,7 @@ const dataSertifikasi = [
     link: "/pdf/skema-lspro/22-skema-pupuk-npk-padat.pdf",
   },
   {
-    no: 23,
+    no: 19,
     skema: "Produk",
     kategori: "Bahan dan Produk Kimia(18)",
     subKategori: "Pupuk (18.07)",
@@ -290,7 +244,7 @@ const dataSertifikasi = [
     link: "/pdf/skema-lspro/23-skema-pupuk-amonium-sulfat-za.pdf",
   },
   {
-    no: 24,
+    no: 20,
     skema: "Produk",
     kategori: "Bahan dan Produk Kimia (18)",
     subKategori: "Pupuk (18.07)",
@@ -302,7 +256,7 @@ const dataSertifikasi = [
     link: "/pdf/skema-lspro/24-skema-pupuk-urea.pdf",
   },
   {
-    no: 25,
+    no: 21,
     skema: "Produk",
     kategori: "Bahan dan Produk Kimia (18)",
     subKategori: "Pupuk (18.07)",
@@ -314,7 +268,7 @@ const dataSertifikasi = [
     link: "/pdf/skema-lspro/25-skema-pupuk-map.pdf",
   },
   {
-    no: 26,
+    no: 22,
     skema: "Produk",
     kategori: "Bahan dan Produk Kimia (18)",
     subKategori: "Pupuk (18.07)",
@@ -326,7 +280,7 @@ const dataSertifikasi = [
     link: "/pdf/skema-lspro/26-skema-pupuk-diamonium-fosfat.pdf",
   },
   {
-    no: 27,
+    no: 23,
     skema: "Produk",
     kategori: "Bahan dan Produk Kimia (18)",
     subKategori: "Pupuk (18.07)",
@@ -338,7 +292,7 @@ const dataSertifikasi = [
     link: "/pdf/skema-lspro/27-skema-pupuk-urea-amonium-fosfat.pdf",
   },
   {
-    no: 28,
+    no: 24,
     skema: "Produk",
     kategori: "Bahan dan Produk Kimia (18)",
     subKategori: "Pupuk (18.07)",
@@ -350,7 +304,7 @@ const dataSertifikasi = [
     link: "/pdf/skema-lspro/28-skema-pupuk-tripel-super-fosfat-plus-zn.pdf",
   },
   {
-    no: 29,
+    no: 25,
     skema: "Produk",
     kategori: "Bahan dan Produk Kimia (18)",
     subKategori: "Pupuk (18.07)",
@@ -362,7 +316,7 @@ const dataSertifikasi = [
     link: "/pdf/skema-lspro/29-skema-pupuk-super-fosfat-plus-zn.pdf",
   },
   {
-    no: 30,
+    no: 26,
     skema: "Produk",
     kategori: "Bahan dan Produk Kimia (18)",
     subKategori: "Pupuk (18.07)",
@@ -374,7 +328,7 @@ const dataSertifikasi = [
     link: "/pdf/skema-lspro/30-skema-pupuk-super-fosfat-tunggal-sp-18.pdf",
   },
   {
-    no: 31,
+    no: 27,
     skema: "Produk",
     kategori: "Bahan dan Produk Kimia (18)",
     subKategori: "Pupuk (18.07)",
@@ -386,7 +340,7 @@ const dataSertifikasi = [
     link: "/pdf/skema-lspro/31-skema-pupuk-dolomit.pdf",
   },
   {
-    no: 32,
+    no: 28,
     skema: "Produk",
     kategori: "Bahan dan Produk Kimia (18)",
     subKategori: "Pupuk (18.07)",
@@ -398,7 +352,7 @@ const dataSertifikasi = [
     link: "/pdf/skema-lspro/32-skema-pupuk-borat.pdf",
   },
   {
-    no: 33,
+    no: 29,
     skema: "Produk",
     kategori: "Bahan dan Produk Kimia (18)",
     subKategori: "Pupuk (18.07)",
@@ -410,7 +364,7 @@ const dataSertifikasi = [
     link: "/pdf/skema-lspro/33-skema-pupuk-amonium-klorida.pdf",
   },
   {
-    no: 34,
+    no: 30,
     skema: "Produk",
     kategori: "Bahan dan Produk Kimia (18)",
     subKategori: "Pupuk (18.07)",
@@ -422,7 +376,7 @@ const dataSertifikasi = [
     link: "/pdf/skema-lspro/34-skema-pupuk-kiseret.pdf",
   },
   {
-    no: 35,
+    no: 31,
     skema: "Produk",
     kategori: "Bahan dan Produk Kimia (18)",
     subKategori: "Pupuk (18.07)",
@@ -434,7 +388,7 @@ const dataSertifikasi = [
     link: "/pdf/skema-lspro/35-skema-pupuk-kalium-sulfat.pdf",
   },
   {
-    no: 36,
+    no: 32,
     skema: "Produk",
     kategori: "Bahan dan Produk Kimia (18)",
     subKategori: "Pupuk (18.07)",
@@ -446,7 +400,7 @@ const dataSertifikasi = [
     link: "/pdf/skema-lspro/36-skema-pupuk-cair-haspramin.pdf",
   },
   {
-    no: 37,
+    no: 33,
     skema: "Produk",
     kategori: "ServicesCertification (27)",
     subKategori: "Pupuk (18.07)",
@@ -457,14 +411,72 @@ const dataSertifikasi = [
     skemaSertifikasi: "Peraturan BSN No. 7Tahun 2024",
     link: "/pdf/skema-lspro/37-skema-pasar-rakyat.pdf",
   },
+  {
+    no: 34,
+    skema: "Produk",
+    kategori: "Logam dan Produk Logam (20)",
+    subKategori: "Peralatan Rumah Tangga dari Logam",
+    jenis: "Peralatan masak (Cookware) dari logam",
+    standar: [
+      { nomor: "SNI 8752:2020", judul: "Peralatan Masak (Cookware) dari Logam" },
+    ],
+    skemaSertifikasi: "Permenperin No. 53 Tahun 2024",
+    link: "/pdf/skema-lspro/38-skema-cookware-permenperin-53-2024.pdf",
+  },
+  {
+    no: 35,
+    skema: "Produk",
+    kategori: "Logam dan Produk Logam (20)",
+    subKategori: "Peralatan Rumah Tangga dari Logam",
+    jenis: "Peralatan makan dan perlengkapan masak dari baja tahan karat (Stainless Steel Flatware)",
+    standar: [
+      {
+        nomor: "SNI 8753:2020",
+        judul: "Peralatan Makan dan Perlengkapan Masak dari Baja Tahan Karat (Stainless Steel Flatware)",
+      },
+    ],
+    skemaSertifikasi: "Permenperin No. 53 Tahun 2024",
+    link: "/pdf/skema-lspro/39-skema-flatware-permenperin-53-2024.pdf",
+  },
+  {
+    no: 36,
+    skema: "Produk",
+    kategori: "Logam dan Produk Logam (20)",
+    subKategori: "Peralatan Rumah Tangga dari Logam",
+    jenis: "Wadah bersekat dari baja tahan karat untuk makanan (Food Tray)",
+    standar: [
+      {
+        nomor: "SNI 9369:2025",
+        judul: "Wadah bersekat dari baja tahan karat untuk makanan",
+      },
+    ],
+    skemaSertifikasi: "Permenperin No. 1 Tahun 2026",
+    link: "/pdf/skema-lspro/40-skema-food-tray-permenperin-1-2026.pdf",
+  },
   // Tabel end
 ];
 
 export default function Ruanglingkuppenguji() {
   const { lang, t } = useLanguage();
+  useStickyTable(".ruang-lingkup__table");
 
   return (
-    <section className="ruang-lingkup">
+    <>
+      <PageHeader
+        title="Ruang Lingkup"
+        breadcrumbs={[
+          { label: "Layanan" },
+          {
+            label: "Lembaga Sertifikasi Produk",
+            href: "/layanan/sertif-produk",
+          },
+          {
+            label: "Ruang Lingkup",
+            href: "/layanan/sertif-produk/ruang-lingkup",
+          },
+        ]}
+      />
+      <section className="ruang-lingkup">
       <div className="ruang-lingkup__header">
         <LocalizedText as="h1">
           Ruang Lingkup Sertifikasi Produk
@@ -532,6 +544,7 @@ export default function Ruanglingkuppenguji() {
           </table>
         </div>
       </div>
-    </section>
+      </section>
+    </>
   );
 }

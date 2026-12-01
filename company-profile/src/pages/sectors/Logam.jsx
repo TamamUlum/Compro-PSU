@@ -8,16 +8,19 @@ import "./Logam.css";
 
 const COMMODITIES = [
   {
+    slug: "cookware",
     id: "Peralatan Masak (Cookware) dari Logam Tahan Karat",
     en: "Cookware Made of Corrosion-Resistant Metal",
     image: "/Cookware.webp",
   },
   {
+    slug: "flatware",
     id: "Peralatan Makan dan perlengkapan masak dari Baja Tahan Karat (Stainless Steel Flatware)",
     en: "Cutlery and Cooking Utensils Made of Stainless Steel (Stainless Steel Flatware)",
     image: "/Flatware.webp",
   },
   {
+    slug: "food-tray",
     id: "Wadah Bersekat (FOODTRAY) dari Baja Tahan Karat untuk Makanan",
     en: "Compartmented Containers (FOODTRAY) Made of Stainless Steel for Food",
     image: "/Foodtray.webp",
@@ -66,8 +69,13 @@ export default function Logam() {
         ]}
       />
       <div className="logam-cards" ref={cardsRef}>
-        {COMMODITIES.map((item, index) => (
-          <div className="logam-card" key={index}>
+        {COMMODITIES.map((item) => (
+          <Link
+            className="logam-card"
+            key={item.slug}
+            to={`/produk/${item.slug}`}
+            style={{ textDecoration: "none", display: "block" }}
+          >
             <LoadingImage
               src={item.image}
               alt={lang === "en" ? item.en : item.id}
@@ -81,7 +89,7 @@ export default function Logam() {
                 {lang === "en" ? item.en : item.id}
               </h3>
             </div>
-          </div>
+          </Link>
         ))}
       </div>
 

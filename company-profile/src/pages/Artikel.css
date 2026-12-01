@@ -3,7 +3,7 @@
 .news-page {
   width: 100%;
   background: #ffffff;
-  padding: 48px clamp(20px, 5vw, 72px) 84px;
+  padding: 48px 0 84px;
   box-sizing: border-box;
   font-family: "Public Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
   color: #0f172a;
@@ -11,7 +11,8 @@
 }
 
 .news-page__container {
-  max-width: 1240px;
+  width: min(100% - 2 * var(--site-gutter), var(--site-max-width));
+  max-width: var(--site-max-width);
   margin: 0 auto;
 }
 
@@ -265,7 +266,7 @@
 .news-detail {
   width: 100%;
   background: #ffffff;
-  padding: 36px clamp(20px, 5vw, 72px) 88px;
+  padding: 36px 0 88px;
   box-sizing: border-box;
   font-family: "Public Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
   color: #1e293b;
@@ -273,8 +274,10 @@
 }
 
 .news-detail__container {
+  width: min(100% - 2 * var(--site-gutter), 920px);
   max-width: 920px;
   margin: 0 auto;
+  box-sizing: border-box;
 }
 
 .news-detail__back {

@@ -1,0 +1,413 @@
+.product-detail-page {
+  --service-navy: #0b2a5b;
+  --service-gold: #c49a3c;
+  --service-border: #d9e1ec;
+  --service-row-alt: #f5f8fc;
+  --service-text: #1e293b;
+  width: 100%;
+  background: #ffffff;
+  padding: 0 0 80px;
+  color: var(--service-text);
+  font-family: "Public Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  text-align: left;
+}
+
+.product-detail-container {
+  width: min(100% - 2 * var(--site-gutter), var(--site-max-width));
+  max-width: var(--site-max-width);
+  margin: 28px auto 0;
+}
+
+.product-detail-top-nav {
+  margin-bottom: 18px;
+}
+
+.product-detail__back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #0b2a5b;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 160ms ease, transform 160ms ease;
+}
+
+.product-detail__back-link:hover {
+  color: #16448e;
+  transform: translateX(-3px);
+}
+
+/* ============================================================================
+   BAGIAN 1: TABEL RINGKASAN INFORMASI PRODUK
+   ============================================================================ */
+.product-summary {
+  margin-bottom: 30px;
+}
+
+.product-summary__table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: visible;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--service-border);
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgb(11 42 91 / 8%);
+}
+
+.product-summary__table {
+  width: 100%;
+  min-width: 920px;
+  border-collapse: collapse;
+  background: #ffffff;
+}
+
+.product-summary__table th,
+.product-summary__table td {
+  padding: 12px 14px;
+  border: 1px solid var(--service-border);
+  text-align: left;
+  vertical-align: top;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.product-summary__table thead th {
+  color: #ffffff;
+  background: var(--service-navy);
+  white-space: nowrap;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.product-summary__table tbody tr:nth-child(even) {
+  background: var(--service-row-alt);
+}
+
+.product-summary__table tbody tr:hover {
+  background: #edf4ff;
+}
+
+.product-summary__no {
+  text-align: center !important;
+  font-weight: 700;
+  color: var(--service-navy);
+  white-space: nowrap;
+}
+
+.product-summary__sni {
+  white-space: nowrap;
+  font-weight: 600;
+  color: var(--service-navy);
+}
+
+.product-summary__download-cell {
+  text-align: left !important;
+  vertical-align: middle !important;
+  min-width: 220px;
+}
+
+.product-summary__download {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 100%;
+  color: var(--service-navy);
+  font-size: 0.88rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: left;
+  text-decoration: none;
+}
+
+.product-summary__download-icon {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  color: #ffffff;
+  background: #4bcda7;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: background-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
+}
+
+.product-summary__download-label {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.product-summary__download:hover .product-summary__download-icon {
+  background: #30b991;
+  box-shadow: 0 4px 10px rgb(48 185 145 / 28%);
+  transform: translateY(-1px);
+}
+
+.product-summary__download:hover .product-summary__download-label {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ============================================================================
+   BAGIAN 2: ARTIKEL PRODUK (SINGLE COLUMN)
+   ============================================================================ */
+.product-article {
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.product-article__header {
+  margin-bottom: 24px;
+}
+
+.product-article__category {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: #eef4ff;
+  color: var(--service-navy);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.product-article__title {
+  margin: 0 0 18px;
+  color: #0f172a;
+  font-size: clamp(1.5rem, 2.8vw, 2.1rem);
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+}
+
+.product-article__hero-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 400px;
+  margin: 0 0 28px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #f1f5f9;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+}
+
+.product-article__hero-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.product-article__body {
+  display: grid;
+  gap: 22px;
+}
+
+.product-article__section h2 {
+  margin: 0 0 10px;
+  color: var(--service-navy);
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.product-article__subsection {
+  margin-top: 14px;
+}
+
+.product-article__subsection h3 {
+  margin: 0 0 8px;
+  color: #0f172a;
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.product-article__section p {
+  margin: 0 0 12px;
+  font-size: 0.96rem;
+  line-height: 1.76;
+  color: #1e293b;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.product-article__section p:last-child {
+  margin-bottom: 0;
+}
+
+.product-article__list {
+  margin: 8px 0 12px;
+  padding-left: 22px;
+  color: #1e293b;
+  font-size: 0.96rem;
+  line-height: 1.72;
+}
+
+.product-article__list li + li {
+  margin-top: 6px;
+}
+
+.product-article__footer {
+  box-sizing: border-box;
+  width: min(1474px, calc(100% - 2 * clamp(20px, 4vw, 56px)));
+  margin: 40px auto 0;
+  padding-top: 24px;
+  border-top: 1px solid #e2e8f0;
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 1fr);
+  align-items: stretch;
+  gap: 16px;
+}
+
+.product-article__source {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border: 1px solid var(--service-border);
+  border-radius: 10px;
+  background: #f8fafd;
+  box-sizing: border-box;
+}
+
+.product-article__source-icon {
+  flex: 0 0 auto;
+  font-size: 1.35rem;
+  color: #c62828;
+}
+
+.product-article__source strong {
+  display: block;
+  color: var(--service-navy);
+  font-size: 0.85rem;
+}
+
+.product-article__source span {
+  display: block;
+  color: #334155;
+  font-size: 0.9rem;
+  word-break: break-word;
+}
+
+.product-detail__download-btn,
+.product-detail__back-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none;
+  text-align: center;
+  box-sizing: border-box;
+  transition: transform 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
+}
+
+.product-detail__download-btn {
+  background: var(--service-navy);
+  color: #ffffff;
+  border: 1.5px solid var(--service-navy);
+  box-shadow: 0 3px 0 var(--service-gold);
+}
+
+.product-detail__back-btn {
+  background: #ffffff;
+  color: var(--service-navy);
+  border: 1.5px solid var(--service-border);
+}
+
+@media (hover: hover) {
+  .product-detail__download-btn:hover {
+    background: #143d80;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 0 var(--service-gold), 0 8px 18px rgba(11, 42, 91, 0.16);
+  }
+
+  .product-detail__back-btn:hover {
+    border-color: var(--service-navy);
+    background: #f5f8fc;
+    transform: translateY(-2px);
+  }
+}
+
+.product-detail-empty {
+  max-width: 640px;
+  margin: 40px auto 0;
+  padding: 28px;
+  border: 1px solid var(--service-border);
+  border-radius: 12px;
+  text-align: center;
+  display: grid;
+  gap: 12px;
+  justify-items: center;
+}
+
+/* ============================================================================
+   TABEL VERTIKAL SELURUH HALAMAN SINGLE PRODUCT
+   ============================================================================ */
+.product-article {
+  max-width: 100%;
+}
+
+.product-summary--vertical {
+  margin-top: 24px;
+  margin-bottom: 28px;
+}
+
+.product-summary__table--vertical {
+  min-width: 520px;
+}
+
+.product-summary__col-no {
+  width: 64px;
+  text-align: center !important;
+}
+
+.product-summary__col-attr {
+  width: 240px;
+}
+
+.product-summary__attr {
+  font-weight: 600;
+  color: var(--service-navy);
+}
+
+@media (max-width: 720px) {
+  .product-detail-page {
+    padding-bottom: 56px;
+  }
+
+  .product-summary__table th,
+  .product-summary__table td {
+    padding: 10px;
+    font-size: 0.86rem;
+  }
+
+  .product-article__section p {
+    text-align: left;
+  }
+}
+
+@media (max-width: 860px) {
+  .product-article__footer {
+    grid-template-columns: 1fr;
+  }
+
+  .product-article__source,
+  .product-detail__download-btn,
+  .product-detail__back-btn {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}

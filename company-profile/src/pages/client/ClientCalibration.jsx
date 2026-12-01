@@ -11,11 +11,13 @@ import {
   getStatusBadgeClass,
 } from "../../utils/silappTracker";
 import "../Client.css";
+import useStickyTable from "../../utils/useStickyTable";
 
 const SUBMENU_KEY = "kalibrasi";
 
 export default function ClientCalibration() {
   const { t } = useLanguage();
+  useStickyTable(".cert-tracker__table");
   const [noSertifikat, setNoSertifikat] = useState("");
   const [results, setResults] = useState([]);
   const [workflow, setWorkflow] = useState(null);

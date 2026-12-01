@@ -8,6 +8,7 @@ import "./Tanaman.css";
 
 const COMMODITIES = [
   {
+    slug: "biskuit",
     id: "Biskuit",
     en: "Biscuits",
     image: "/Biskuit.webp",
@@ -17,6 +18,7 @@ const COMMODITIES = [
       "Microbiological testing (TPC, E. coli, Salmonella), moisture, water activity, and chemical contaminants per SNI & BPOM.",
   },
   {
+    slug: "gula-kristal",
     id: "Gula Kristal",
     en: "Crystal Sugar",
     image: "/Gula kristal.webp",
@@ -26,6 +28,7 @@ const COMMODITIES = [
       "Yield, ICUMSA color, acidity, sulfated ash, pesticides, and heavy metals for crystal sugar SNI standards.",
   },
   {
+    slug: "kopi-instan",
     id: "Kopi Instan",
     en: "Instant Coffee",
     image: "/Kopi Instan.webp",
@@ -35,6 +38,7 @@ const COMMODITIES = [
       "Caffeine, moisture, solubility, water activity, sensory, microbiology, ethylene oxide, and acrylamide testing.",
   },
   {
+    slug: "kopi-sangrai-dan-kopi-bubuk",
     id: "Kopi Sangrai dan Kopi Bubuk",
     en: "Roasted and Ground Coffee",
     image: "/kopi sangrai dan kopi bubuk.webp",
@@ -44,6 +48,7 @@ const COMMODITIES = [
       "Caffeine, moisture, ash, acidity, cupping, microbiology, ochratoxin A, and heavy metals per coffee SNI.",
   },
   {
+    slug: "kopi-gula-krimer",
     id: "Kopi Gula Krimer",
     en: "Coffee, Sugar, and Creamer",
     image: "/Kopi Gula Krimer.webp",
@@ -53,6 +58,7 @@ const COMMODITIES = [
       "Nutritional composition (sugar, fat, protein), microbiology, caffeine, water activity, synthetic colorants & preservatives.",
   },
   {
+    slug: "kakao-bubuk",
     id: "Kakao Bubuk",
     en: "Cocoa Powder",
     image: "/Kakao Bubuk.webp",
@@ -62,6 +68,7 @@ const COMMODITIES = [
       "Cocoa fat, moisture, acidity, solubility, theobromine, microbiology (Salmonella, yeast/mold), pesticides, heavy metals.",
   },
   {
+    slug: "minyak-goreng-sawit",
     id: "Minyak Goreng Sawit",
     en: "Palm Cooking Oil",
     image: "/Minyak Goreng Sawit.webp",
@@ -71,6 +78,7 @@ const COMMODITIES = [
       "FFA, peroxide, anisidine, moisture, Lovibond color, fatty acid profile, 3-MCPD, GE, and heavy metals.",
   },
   {
+    slug: "minyak-goreng",
     id: "Minyak Goreng",
     en: "Cooking Oil",
     image: "/Minyak Goreng.webp",
@@ -152,7 +160,12 @@ export default function Tanaman() {
                 key={rowIndex}
               >
                 {rowItems.map((item) => (
-                  <article className="tanaman-card" key={item.id}>
+                  <Link
+                    className="tanaman-card"
+                    key={item.slug}
+                    to={`/produk/${item.slug}`}
+                    style={{ textDecoration: "none", display: "block" }}
+                  >
                     <LoadingImage
                       src={item.image}
                       alt={lang === "en" ? item.en : item.id}
@@ -164,7 +177,7 @@ export default function Tanaman() {
                         {lang === "en" ? item.en : item.id}
                       </h3>
                     </div>
-                  </article>
+                  </Link>
                 ))}
               </div>
             );

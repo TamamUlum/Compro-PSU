@@ -25,6 +25,7 @@ import ProductScope from "./pages/layanan/sertifikasi-produk/Ruang_lingkup_serti
 import ProductApplication from "./pages/layanan/sertifikasi-produk/Permohonan_sertifikasi";
 import ProductType1B from "./pages/layanan/sertifikasi-produk/Tipe_1B";
 import ProductType5 from "./pages/layanan/sertifikasi-produk/Tipe_5";
+import ProductTypeOtherServices from "./pages/layanan/sertifikasi-produk/Tipe_jasa_lainnya";
 import ProductSniRules from "./pages/layanan/sertifikasi-produk/Ketentuan_penggunaan_SNI";
 import ProductComplaints from "./pages/layanan/sertifikasi-produk/Keluhan_banding_sertif";
 import ProductClientRights from "./pages/layanan/sertifikasi-produk/Hak_kewajiban_klien_sertif";
@@ -51,10 +52,11 @@ import LembagaSertifikasiSistemManajemenLanding from "./pages/layanan/sertifikas
 import LembagaPelatihanLanding from "./pages/layanan/pelatihan/LembagaPelatihanLanding";
 import Pertanian from "./pages/sectors/Pertanian";
 import Tanaman from "./pages/sectors/Tanaman";
-import Pangan from "./pages/sectors/Pangan";
 import Kimia from "./pages/sectors/Kimia";
 import Logam from "./pages/sectors/Logam";
 import JasaLainnya from "./pages/sectors/JasaLainnya";
+import ProductDetail from "./pages/sectors/ProductDetail";
+import ProductList from "./pages/sectors/ProductList";
 
 function RedirectArtikelEdit() {
   const { slug } = useParams();
@@ -97,10 +99,11 @@ function App() {
                 <Route path="/" element={<Home />} />
                 <Route path="/pertanian" element={<Pertanian />} />
                 <Route path="/tanaman" element={<Tanaman />} />
-                <Route path="/pangan" element={<Pangan />} />
                 <Route path="/kimia" element={<Kimia />} />
                 <Route path="/logam" element={<Logam />} />
                 <Route path="/jasa-lainnya" element={<JasaLainnya />} />
+                <Route path="/produk" element={<ProductList />} />
+                <Route path="/produk/:slug" element={<ProductDetail />} />
                 <Route path="/about/profile" element={<Profile />} />
                 <Route
                   path="/about/struktur-organisasi"
@@ -210,6 +213,10 @@ function App() {
                 <Route
                   path="/layanan/sertif-produk/tipe-5"
                   element={<ProductType5 />}
+                />
+                <Route
+                  path="/layanan/sertif-produk/tipe-jasa-lainnya"
+                  element={<ProductTypeOtherServices />}
                 />
                 <Route
                   path="/layanan/sertif-produk/penggunaan-sni"

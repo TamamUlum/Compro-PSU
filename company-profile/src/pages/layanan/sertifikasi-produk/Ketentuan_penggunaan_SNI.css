@@ -1,8 +1,8 @@
 .service-detail--ketentuan-penggunaan-sni {
   --sni-navy: #0b2a5b;
   --sni-text: #253247;
-  width: calc(100% - 2 * clamp(20px, 5vw, 96px));
-  max-width: 1180px;
+  width: min(100% - 2 * var(--site-gutter), var(--site-max-width));
+  max-width: var(--site-max-width);
   margin: 0 auto;
   padding: 48px 0 88px;
   color: var(--sni-text);
@@ -49,7 +49,7 @@
   line-height: 1.4;
 }
 
-.ketentuan-sni__content > p {
+.ketentuan-sni__content>p {
   margin: 0 0 12px;
   color: #4c5b70;
   font-size: var(--content-font-size, 0.95rem);
@@ -143,7 +143,7 @@
     padding: 16px;
   }
 
-  .ketentuan-sni__content > p {
+  .ketentuan-sni__content>p {
     text-align: left;
   }
 }

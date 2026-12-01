@@ -3,8 +3,8 @@
   --service-gold: #c49a3c;
   --service-text: #1d2733;
   --service-line: #dfe4ec;
-  width: calc(100% - 2 * clamp(20px, 5vw, 96px));
-  max-width: 1180px;
+  width: min(100% - 2 * var(--site-gutter), var(--site-max-width));
+  max-width: var(--site-max-width);
   margin: 0 auto;
   padding: 48px 0 88px;
   color: var(--service-text);
@@ -440,6 +440,7 @@
 
 .tipe-5__table-wrap {
   overflow-x: auto;
+  overflow-y: visible;
   -webkit-overflow-scrolling: touch;
 }
 
@@ -459,6 +460,9 @@
 }
 
 .tipe-5__table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 3;
   background: var(--service-navy);
   color: #fff;
   font-weight: 600;

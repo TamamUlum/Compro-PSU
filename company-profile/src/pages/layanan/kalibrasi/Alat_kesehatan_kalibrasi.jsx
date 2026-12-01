@@ -3,6 +3,7 @@ import PageHeader from "../../../components/PageHeader";
 import "./Alat_kesehatan_kalibrasi.css";
 import LocalizedText from "../../../components/LocalizedText";
 import { useLanguage } from "../../../context/useLanguage";
+import useStickyTable from "../../../utils/useStickyTable";
 
 import parameterTesterImage from "../../../assets/kalibrasi/Parameter Tester-.png";
 import gasFlowAnalyzerImage from "../../../assets/kalibrasi/Gas Flow Analyzer.png";
@@ -55,6 +56,7 @@ const calibrationServices = [
 
 export default function Alatkesehatankalibrasi() {
   const { t } = useLanguage();
+  useStickyTable(".calibration-services__table");
   const [selectedProduct, setSelectedProduct] = useState(null);
   const [canScrollLeft, setCanScrollLeft] = useState(false);
   const [canScrollRight, setCanScrollRight] = useState(true);

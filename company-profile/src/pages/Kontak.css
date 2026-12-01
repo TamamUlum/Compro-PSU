@@ -11,12 +11,13 @@
   --contact-line: #dfe4ec;
   --contact-text: #4a5565;
 
-  padding: 48px 20px 60px;
+  padding: 48px 0 60px;
   background-color: #ffffff;
 }
 
 .contact-container {
-  max-width: 1200px;
+  width: min(100% - 2 * var(--site-gutter), var(--site-max-width));
+  max-width: var(--site-max-width);
   margin: 0 auto;
 }
 

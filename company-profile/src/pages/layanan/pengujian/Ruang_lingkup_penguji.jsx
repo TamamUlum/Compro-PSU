@@ -1,7 +1,9 @@
 import "../pengujian/Ruang_lingkup_penguji.css";
+import PageHeader from "../../../components/PageHeader";
 import LocalizedText from "../../../components/LocalizedText";
 import { FaDownload } from "react-icons/fa";
 import { useLanguage } from "../../../context/useLanguage";
+import useStickyTable from "../../../utils/useStickyTable";
 
 const dataPengujian = [
   {
@@ -79,9 +81,19 @@ const dataPengujian = [
 
 export default function Ruanglingkuppenguji() {
   const { t } = useLanguage();
+  useStickyTable(".ruang-lingkup__table");
 
   return (
-    <section className="ruang-lingkup">
+    <>
+      <PageHeader
+        title="Ruang Lingkup"
+        breadcrumbs={[
+          { label: "Layanan" },
+          { label: "Lembaga Pengujian", href: "/layanan/penguji" },
+          { label: "Ruang Lingkup", href: "/layanan/penguji/ruang-lingkup" },
+        ]}
+      />
+      <section className="ruang-lingkup">
       <div className="ruang-lingkup__header">
         <LocalizedText as="h2">
           Ruang Lingkup Pengujian
@@ -140,6 +152,7 @@ export default function Ruanglingkuppenguji() {
           </table>
         </div>
       </div>
-    </section>
+      </section>
+    </>
   );
 }

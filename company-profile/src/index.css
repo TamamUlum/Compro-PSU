@@ -176,7 +176,7 @@ button, input, select, textarea {
    ============================================================================ */
 :root {
   --site-max-width: 1200px;
-  --site-gutter: clamp(20px, 4vw, 40px);
+  --site-gutter: 48px;
 
   /* Content Typography & Information Box Design System */
   --content-font-size: 1rem;
@@ -192,18 +192,19 @@ button, input, select, textarea {
 
 .site-container {
   width: min(100% - 2 * var(--site-gutter), var(--site-max-width));
+  max-width: var(--site-max-width);
   margin-inline: auto;
   box-sizing: border-box;
 }
 
-@media (max-width: 768px) {
-  .site-container {
-    width: min(100% - 32px, var(--site-max-width));
+@media (max-width: 1024px) {
+  :root {
+    --site-gutter: 32px;
   }
 }
 
-@media (max-width: 480px) {
-  .site-container {
-    width: min(100% - 24px, var(--site-max-width));
+@media (max-width: 640px) {
+  :root {
+    --site-gutter: 20px;
   }
 }
