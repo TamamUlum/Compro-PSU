@@ -12,14 +12,14 @@ const nibContent = (t) => (
   <figure className="legalitas-document">
     <a
       className="legalitas-document__link"
-      href={`${import.meta.env.BASE_URL}NIB.jpeg`}
+      href={`${import.meta.env.BASE_URL}images/brand/NIB.webp`}
       target="_blank"
       rel="noreferrer"
       aria-label={t("Buka gambar NIB ukuran penuh di tab baru")}
     >
       <img
         className="legalitas-document__image"
-        src={`${import.meta.env.BASE_URL}NIB.jpeg`}
+        src={`${import.meta.env.BASE_URL}images/brand/NIB.webp`}
         alt={t("Dokumen Nomor Induk Berusaha PT PENILAI STANDAR UJI")}
       />
     </a>

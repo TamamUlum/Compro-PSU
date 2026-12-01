@@ -11,111 +11,111 @@ const FERTILIZERS = [
     slug: "pupuk-sp-36",
     id: "Pupuk Super Fosfat SP-36",
     en: "Super Phosphate SP-36 Fertilizer",
-    image: "/1.webp",
+    image: "/images/products/1.webp",
   },
   {
     slug: "pupuk-fosfat-alam",
     id: "Pupuk Fosfat Alam untuk Pertanian",
     en: "Natural Phosphate Fertilizer for Agriculture",
-    image: "/2.webp",
+    image: "/images/products/2.webp",
   },
   {
     slug: "pupuk-kalium-klorida",
     id: "Pupuk Kalium Klorida",
     en: "Potassium Chloride Fertilizer",
-    image: "/3.webp",
+    image: "/images/products/3.webp",
   },
   {
     slug: "pupuk-tsp",
     id: "Pupuk Tripel Super Fosfat/TSP",
     en: "Triple Super Phosphate (TSP) Fertilizer",
-    image: "/4.webp",
+    image: "/images/products/4.webp",
   },
   { slug: "pupuk-npk-padat",
     id: "Pupuk NPK Padat", 
     en: "Solid NPK Fertilizer", 
-    image: "/5.webp" 
+    image: "/images/products/5.webp" 
   },
   {
     slug: "pupuk-amonium-sulfat-za",
     id: "Pupuk Amonium Sulfat (ZA)",
     en: "Ammonium Sulfate (ZA) Fertilizer",
-    image: "/6.webp",
+    image: "/images/products/6.webp",
   },
   { slug: "pupuk-urea",
     id: "Pupuk Urea", 
     en: "Urea Fertilizer", 
-    image: "/7.webp" 
+    image: "/images/products/7.webp" 
   },
   {
     slug: "pupuk-map",
     id: "Pupuk Mono Amonium Fosfat (MAP)",
     en: "Mono Ammonium Phosphate (MAP) Fertilizer",
-    image: "/8.webp",
+    image: "/images/products/8.webp",
   },
   {
     slug: "pupuk-diamonium-fosfat",
     id: "Pupuk Diamonium Fosfat",
     en: "Diammonium Phosphate Fertilizer",
-    image: "/9.webp",
+    image: "/images/products/9.webp",
   },
   {
     slug: "pupuk-urea-amonium-fosfat",
     id: "Pupuk Urea Amonium Fosfat",
     en: "Urea Ammonium Phosphate Fertilizer",
-    image: "/10.jpeg",
+    image: "/images/products/10.webp",
   },
   {
     slug: "pupuk-tripel-super-fosfat-plus-zn",
     id: "Pupuk Tripel Super Fosfat Plus-ZN",
     en: "Triple Super Phosphate Plus-ZN Fertilizer",
-    image: "/11.webp",
+    image: "/images/products/11.webp",
   },
   {
     slug: "pupuk-super-fosfat-plus-zn",
     id: "Pupuk Super Fosfat Plus-ZN",
     en: "Super Phosphate Plus-ZN Fertilizer",
-    image: "/19.webp",
+    image: "/images/products/19.webp",
   },
   {
     slug: "pupuk-super-fosfat-tunggal",
     id: "Pupuk Super Fosfat Tunggal",
     en: "Single Super Phosphate Fertilizer",
-    image: "/12.webp",
+    image: "/images/products/12.webp",
   },
   { slug: "pupuk-dolomit",
     id: "Pupuk Dolomit", 
     en: "Dolomite Fertilizer", 
-    image: "/13.webp" 
+    image: "/images/products/13.webp" 
   },
   {
     slug: "pupuk-borat",
     id: "Pupuk Borat",
     en: "Borate Fertilizer",
-    image: "/14.webp",
+    image: "/images/products/14.webp",
   },
   {
     slug: "pupuk-amonium-klorida",
     id: "Pupuk Amonium Klorida",
     en: "Ammonium Chloride Fertilizer",
-    image: "/15.webp",
+    image: "/images/products/15.webp",
   },
   { slug: "pupuk-kiseret",
     id: "Pupuk Kiseret", 
     en: "Kieserite Fertilizer", 
-    image: "/16.webp" 
+    image: "/images/products/16.webp" 
   },
   {
     slug: "pupuk-kalium-sulfat",
     id: "Pupuk Kalium Sulfat",
     en: "Potassium Sulfate Fertilizer",
-    image: "/17.webp",
+    image: "/images/products/17.webp",
   },
   {
     slug: "pupuk-cair-haspramin",
     id: "Pupuk Cair Hasil Samping Proses Asam Amino (Haspramin)",
     en: "Amino Acid Process By-product Liquid Fertilizer (Haspramin)",
-    image: "/18.webp",
+    image: "/images/products/18.webp",
   },
 ];
 
@@ -178,7 +178,7 @@ export default function Kimia() {
         canonical="/kimia"
         type="service"
         breadcrumbs={[{ label: "Bahan dan Produk Kimia", href: "/kimia" }]}
-        primaryImage="/4.kimia.webp"
+        primaryImage="/images/sectors/4.kimia.webp"
         lang={lang}
       />
       <PageHeader

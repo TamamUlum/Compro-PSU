@@ -12,15 +12,15 @@ export const ORGANIZATION_SCHEMA = {
   url: `${BASE_SITE_URL}/`,
   logo: {
     "@type": "ImageObject",
-    "@id": `${BASE_SITE_URL}/Logo_PSU.webp#logo`,
-    url: `${BASE_SITE_URL}/Logo_PSU.webp`,
-    contentUrl: `${BASE_SITE_URL}/Logo_PSU.webp`,
+    "@id": `${BASE_SITE_URL}/images/brand/Logo_PSU.webp#logo`,
+    url: `${BASE_SITE_URL}/images/brand/Logo_PSU.webp`,
+    contentUrl: `${BASE_SITE_URL}/images/brand/Logo_PSU.webp`,
     name: "Logo PT PENILAI STANDAR UJI",
     width: 512,
     height: 512,
     encodingFormat: "image/webp",
   },
-  image: `${BASE_SITE_URL}/Logo_PSU_banner1.webp`,
+  image: `${BASE_SITE_URL}/images/banners/Logo_PSU_banner1.webp`,
   description:
     "Lembaga Penilaian Kesesuaian (LPK) independen terakreditasi KAN untuk Sertifikasi Produk (LSPr-051-IDN), Laboratorium Pengujian (LP-1554-IDN), Kalibrasi, Pelatihan, dan Sertifikasi Sistem Manajemen.",
   email: "psuindonesia.info@gmail.com",
@@ -83,7 +83,7 @@ export default function SeoHead({
   articleData = null,
   serviceData = null,
   faqItems = [],
-  primaryImage = "/Logo_PSU_banner1.webp",
+  primaryImage = "/images/banners/Logo_PSU_banner1.webp",
   lang: propLang,
 }) {
   const { lang: contextLang, t } = useLanguage();
@@ -103,7 +103,7 @@ export default function SeoHead({
       : "PT Penilai Standar Uji (PSU) - Lembaga Penilaian Kesesuaian (LPK) independen untuk Sertifikasi Produk SNI, Pengujian Laboratorium, Kalibrasi, dan Pelatihan.";
 
   const imageObj = buildImageObjectSchema(primaryImage);
-  const imageUrl = imageObj ? imageObj.url : `${BASE_SITE_URL}/Logo_PSU_banner1.webp`;
+  const imageUrl = imageObj ? imageObj.url : `${BASE_SITE_URL}/images/banners/Logo_PSU_banner1.webp`;
 
   // 1. Breadcrumb Schema
   let breadcrumbSchema = null;

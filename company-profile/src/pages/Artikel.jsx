@@ -118,7 +118,7 @@ export default function Artikel() {
         canonical="/artikel"
         type="website"
         breadcrumbs={[{ label: lang === "en" ? "News & Articles" : "Berita & Artikel", href: "/artikel" }]}
-        primaryImage="/Logo_PSU_banner1.webp"
+        primaryImage="/images/banners/Logo_PSU_banner1.webp"
         lang={lang}
       />
       <PageHeader

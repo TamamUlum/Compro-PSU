@@ -118,9 +118,9 @@ export default function LembagaSertifikasiSistemManajemenLanding() {
           name: title,
           description: description,
           serviceType: "Management System Certification Body (LSSM)",
-          image: "/sistem_manajemen_mutu.webp",
+          image: "/images/services/sistem_manajemen_mutu.webp",
         }}
-        primaryImage="/sistem_manajemen_mutu.webp"
+        primaryImage="/images/services/sistem_manajemen_mutu.webp"
         lang={lang}
       />
 
@@ -158,7 +158,7 @@ export default function LembagaSertifikasiSistemManajemenLanding() {
           </div>
           <div className="service-landing__hero-media">
             <img
-              src="/sistem_manajemen_mutu.webp"
+              src="/images/services/sistem_manajemen_mutu.webp"
               alt={title}
               className="service-landing__hero-img"
               loading="eager"

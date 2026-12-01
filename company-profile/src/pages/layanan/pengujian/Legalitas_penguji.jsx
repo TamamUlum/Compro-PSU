@@ -35,14 +35,14 @@ export default function Legalitaspenguji() {
               <figure className="legalitas-document">
                 <a
                   className="legalitas-document__link"
-                  href={`${import.meta.env.BASE_URL}Akreditas%20Pengujian.jpeg`}
+                  href={`${import.meta.env.BASE_URL}images/brand/Akreditas%20Pengujian.webp`}
                   target="_blank"
                   rel="noreferrer"
                   aria-label={t("Buka sertifikat akreditasi laboratorium penguji ukuran penuh di tab baru")}
                 >
                   <img
                     className="legalitas-document__image"
-                    src={`${import.meta.env.BASE_URL}Akreditas%20Pengujian.jpeg`}
+                    src={`${import.meta.env.BASE_URL}images/brand/Akreditas%20Pengujian.webp`}
                     alt={t("Sertifikat akreditasi Laboratorium Penguji LP-1554-IDN")}
                   />
                 </a>

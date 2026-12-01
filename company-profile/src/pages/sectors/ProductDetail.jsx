@@ -4,7 +4,7 @@ import PageHeader from "../../components/PageHeader";
 import SeoHead from "../../components/SeoHead";
 import LoadingImage from "../../components/LoadingImage";
 import { useLanguage } from "../../context/useLanguage";
-import { dataSertifikasi } from "../layanan/sertifikasi-produk/Ruang_lingkup_sertif";
+import { dataSertifikasi } from "../../data/productScopes";
 import { getProductArticleBySlug } from "../../data/productArticles";
 import "./ProductDetail.css";
 

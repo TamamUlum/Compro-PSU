@@ -87,9 +87,9 @@ export default function LembagaPengujianLanding() {
           name: title,
           description: description,
           serviceType: "Testing Laboratory (SNI ISO/IEC 17025:2017)",
-          image: "/lab_pengujian.webp",
+          image: "/images/services/lab_pengujian.webp",
         }}
-        primaryImage="/lab_pengujian.webp"
+        primaryImage="/images/services/lab_pengujian.webp"
         lang={lang}
       />
 
@@ -127,7 +127,7 @@ export default function LembagaPengujianLanding() {
           </div>
           <div className="service-landing__hero-media">
             <img
-              src="/lab_pengujian.webp"
+              src="/images/services/lab_pengujian.webp"
               alt={title}
               className="service-landing__hero-img"
               loading="eager"

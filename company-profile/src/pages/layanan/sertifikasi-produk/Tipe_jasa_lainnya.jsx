@@ -149,7 +149,7 @@ function StageCard({ step, phase }) {
             <figure className="tipe-jasa-lainnya__sppt-figure">
               <img
                 className="tipe-jasa-lainnya__sppt-image"
-                src={`${import.meta.env.BASE_URL}SPPT_SNI_Diterbitkan_BSN.png`}
+                src={`${import.meta.env.BASE_URL}images/brand/SPPT_SNI_Diterbitkan_BSN.webp`}
                 alt={t(
                   "SPPT SNI (Surat Persetujuan Penggunaan Tanda SNI) diterbitkan oleh BSN, bukan oleh LSPro PT. PSU.",
                 )}
@@ -199,14 +199,14 @@ export default function TipeJasaLainnya() {
             <figure className="tipe-jasa-lainnya__diagram-figure">
               <a
                 className="tipe-jasa-lainnya__diagram-link"
-                href={`${import.meta.env.BASE_URL}Alur_Sertifikasi_Layanan_PT_PSU.png`}
+                href={`${import.meta.env.BASE_URL}images/workflows/Alur_Sertifikasi_Layanan_PT_PSU.webp`}
                 target="_blank"
                 rel="noreferrer"
                 aria-label={t("Buka diagram alur sertifikasi layanan ukuran penuh di tab baru")}
               >
                 <img
                   className="tipe-jasa-lainnya__diagram-image"
-                  src={`${import.meta.env.BASE_URL}Alur_Sertifikasi_Layanan_PT_PSU.png`}
+                  src={`${import.meta.env.BASE_URL}images/workflows/Alur_Sertifikasi_Layanan_PT_PSU.webp`}
                   alt={t(
                     "Diagram Alur Proses Service Certification di LSPro PT. PSU dan Proses di BSN (BangBeni)",
                   )}

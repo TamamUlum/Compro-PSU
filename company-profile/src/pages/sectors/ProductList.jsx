@@ -6,7 +6,7 @@ import SeoHead from "../../components/SeoHead";
 import LoadingImage from "../../components/LoadingImage";
 import { useLanguage } from "../../context/useLanguage";
 import { PRODUCT_ARTICLES } from "../../data/productArticles";
-import { dataSertifikasi } from "../layanan/sertifikasi-produk/Ruang_lingkup_sertif";
+import { dataSertifikasi } from "../../data/productScopes";
 import "./ProductList.css";
 
 function getProductStandards(product) {

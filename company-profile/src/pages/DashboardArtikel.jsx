@@ -33,7 +33,7 @@ const DEFAULT_GALLERY_FALLBACK = [
     id: 1,
     title: "Banner Kantor PSU 1",
     filename: "Logo_PSU_banner1.webp",
-    image_url: "/Logo_PSU_banner1.webp",
+    image_url: "/images/banners/Logo_PSU_banner1.webp",
     category: "Banner Default",
     alt_text: "Banner Utama PT Penilai Standar Uji 1",
     is_uploaded: false,
@@ -44,7 +44,7 @@ const DEFAULT_GALLERY_FALLBACK = [
     id: 2,
     title: "Banner Kantor PSU 2",
     filename: "Logo_PSU_banner2.webp",
-    image_url: "/Logo_PSU_banner2.webp",
+    image_url: "/images/banners/Logo_PSU_banner2.webp",
     category: "Banner Default",
     alt_text: "Banner Utama PT Penilai Standar Uji 2",
     is_uploaded: false,
@@ -55,7 +55,7 @@ const DEFAULT_GALLERY_FALLBACK = [
     id: 3,
     title: "Banner Kantor PSU 3",
     filename: "Logo_PSU_banner3.webp",
-    image_url: "/Logo_PSU_banner3.webp",
+    image_url: "/images/banners/Logo_PSU_banner3.webp",
     category: "Banner Default",
     alt_text: "Banner Utama PT Penilai Standar Uji 3",
     is_uploaded: false,
@@ -66,7 +66,7 @@ const DEFAULT_GALLERY_FALLBACK = [
     id: 4,
     title: "Banner Kantor PSU 4",
     filename: "Logo_PSU_banner4.webp",
-    image_url: "/Logo_PSU_banner4.webp",
+    image_url: "/images/banners/Logo_PSU_banner4.webp",
     category: "Banner Default",
     alt_text: "Banner Utama PT Penilai Standar Uji 4",
     is_uploaded: false,
@@ -77,7 +77,7 @@ const DEFAULT_GALLERY_FALLBACK = [
     id: 5,
     title: "Banner Kantor PSU 5",
     filename: "Logo_PSU_banner5.webp",
-    image_url: "/Logo_PSU_banner5.webp",
+    image_url: "/images/banners/Logo_PSU_banner5.webp",
     category: "Banner Default",
     alt_text: "Banner Utama PT Penilai Standar Uji 5",
     is_uploaded: false,
@@ -88,7 +88,7 @@ const DEFAULT_GALLERY_FALLBACK = [
     id: 6,
     title: "Banner Kantor PSU 6",
     filename: "Logo_PSU_banner6.webp",
-    image_url: "/Logo_PSU_banner6.webp",
+    image_url: "/images/banners/Logo_PSU_banner6.webp",
     category: "Banner Default",
     alt_text: "Banner Utama PT Penilai Standar Uji 6",
     is_uploaded: false,
@@ -99,7 +99,7 @@ const DEFAULT_GALLERY_FALLBACK = [
     id: 7,
     title: "Layanan Sertifikasi Produk (LSPro)",
     filename: "LSPro.webp",
-    image_url: "/LSPro.webp",
+    image_url: "/images/services/LSPro.webp",
     category: "Layanan PSU",
     alt_text: "Layanan Sertifikasi Produk LSPro PSU",
     is_uploaded: false,
@@ -110,7 +110,7 @@ const DEFAULT_GALLERY_FALLBACK = [
     id: 8,
     title: "Laboratorium Pengujian PSU",
     filename: "lab_pengujian.webp",
-    image_url: "/lab_pengujian.webp",
+    image_url: "/images/services/lab_pengujian.webp",
     category: "Layanan PSU",
     alt_text: "Fasilitas Laboratorium Pengujian PSU",
     is_uploaded: false,
@@ -121,7 +121,7 @@ const DEFAULT_GALLERY_FALLBACK = [
     id: 9,
     title: "Laboratorium Kalibrasi PSU",
     filename: "lab_kalibrasi.webp",
-    image_url: "/lab_kalibrasi.webp",
+    image_url: "/images/services/lab_kalibrasi.webp",
     category: "Layanan PSU",
     alt_text: "Fasilitas Laboratorium Kalibrasi PSU",
     is_uploaded: false,
@@ -132,7 +132,7 @@ const DEFAULT_GALLERY_FALLBACK = [
     id: 10,
     title: "Lembaga Pelatihan PSU",
     filename: "_pelatihan.webp",
-    image_url: "/_pelatihan.webp",
+    image_url: "/images/services/_pelatihan.webp",
     category: "Layanan PSU",
     alt_text: "Kegiatan Pelatihan Terpadu PSU",
     is_uploaded: false,
@@ -143,7 +143,7 @@ const DEFAULT_GALLERY_FALLBACK = [
     id: 11,
     title: "Sistem Manajemen Mutu (LSSM)",
     filename: "sistem_manajemen_mutu.webp",
-    image_url: "/sistem_manajemen_mutu.webp",
+    image_url: "/images/services/sistem_manajemen_mutu.webp",
     category: "Layanan PSU",
     alt_text: "Sertifikasi Sistem Manajemen Mutu ISO",
     is_uploaded: false,
@@ -154,7 +154,7 @@ const DEFAULT_GALLERY_FALLBACK = [
     id: 12,
     title: "Tim Visi & Misi PSU",
     filename: "vision-mission-team.webp",
-    image_url: "/vision-mission-team.webp",
+    image_url: "/images/banners/vision-mission-team.webp",
     category: "Dokumentasi Korporat",
     alt_text: "Transformasi Identitas PT Penilai Standar Uji",
     is_uploaded: false,
@@ -334,7 +334,7 @@ export default function DashboardArtikel() {
   const [formPublishedAt, setFormPublishedAt] = useState(today);
   const [formStatus, setFormStatus] = useState("Published");
   const [formIsFeatured, setFormIsFeatured] = useState(false);
-  const [formImageUrl, setFormImageUrl] = useState("/Logo_PSU_banner1.webp");
+  const [formImageUrl, setFormImageUrl] = useState("/images/banners/Logo_PSU_banner1.webp");
   const [formTagsInput, setFormTagsInput] = useState("News, PT Penilai Standar Uji, SNI");
   const [formExcerptId, setFormExcerptId] = useState("");
   const [formExcerptEn, setFormExcerptEn] = useState("");
@@ -503,7 +503,7 @@ export default function DashboardArtikel() {
       setFormPublishedAt(item.published_at ? String(item.published_at).slice(0, 10) : today);
       setFormStatus(item.status || "Published");
       setFormIsFeatured(Number(item.is_featured) === 1);
-      setFormImageUrl(item.image_url || "/Logo_PSU_banner1.webp");
+      setFormImageUrl(item.image_url || "/images/banners/Logo_PSU_banner1.webp");
       const tagsArr = Array.isArray(item.tags) ? item.tags : [];
       setFormTagsInput(tagsArr.join(", "));
       setFormExcerptId(item.excerpt_id || "");
@@ -527,7 +527,7 @@ export default function DashboardArtikel() {
       setFormPublishedAt(today);
       setFormStatus("Published");
       setFormIsFeatured(false);
-      setFormImageUrl(preselectedImage || "/Logo_PSU_banner1.webp");
+      setFormImageUrl(preselectedImage || "/images/banners/Logo_PSU_banner1.webp");
       setFormTagsInput("News, PT Penilai Standar Uji, SNI, LSPro PSU");
       setFormExcerptId("");
       setFormExcerptEn("");
@@ -845,7 +845,7 @@ export default function DashboardArtikel() {
       published_at: formPublishedAt || today,
       status: formStatus,
       is_featured: formIsFeatured ? 1 : 0,
-      image_url: formImageUrl.trim() || "/Logo_PSU_banner1.webp",
+      image_url: formImageUrl.trim() || "/images/banners/Logo_PSU_banner1.webp",
       tags: parsedFormTags.length > 0 ? parsedFormTags : [formCategory, "PT Penilai Standar Uji"],
       excerpt_id: autoExcerptId,
       excerpt_en: autoExcerptEn,
@@ -972,7 +972,7 @@ export default function DashboardArtikel() {
         published_at: today,
         status: "Draft",
         is_featured: 0,
-        image_url: item.image_url || "/Logo_PSU_banner1.webp",
+        image_url: item.image_url || "/images/banners/Logo_PSU_banner1.webp",
         tags: Array.isArray(item.tags) ? item.tags : ["News"],
         excerpt_id: item.excerpt_id || "",
         excerpt_en: item.excerpt_en || "",
@@ -1333,7 +1333,7 @@ export default function DashboardArtikel() {
         <div className="admin-auth-card">
           <div className="admin-auth-brand">
             <img
-              src="/Logo_PSU1.webp"
+              src="/images/brand/Logo_PSU1.webp"
               alt="PT Penilai Standar Uji"
               className="admin-auth-brand__logo"
             />
@@ -1440,7 +1440,7 @@ export default function DashboardArtikel() {
       <aside className={`cms-sidebar ${sidebarOpen ? "is-open" : ""}`}>
         <div className="cms-sidebar__brand">
           <div className="cms-sidebar__logo-wrap">
-            <img src="/Logo_PSU.webp" alt="Logo PSU" className="cms-sidebar__logo" />
+            <img src="/images/brand/Logo_PSU.webp" alt="Logo PSU" className="cms-sidebar__logo" />
           </div>
           <div className="cms-sidebar__brand-text">
             <span className="cms-sidebar__brand-title">PSU Artikel CMS</span>
@@ -2323,7 +2323,7 @@ export default function DashboardArtikel() {
                   <div className="news-detail__container" style={{ background: "#ffffff", padding: "28px", borderRadius: "12px" }}>
                     <div className="news-detail__hero-wrap">
                       <img
-                        src={formImageUrl || "/Logo_PSU_banner1.webp"}
+                        src={formImageUrl || "/images/banners/Logo_PSU_banner1.webp"}
                         alt={formTitleId || "Preview"}
                         className="news-detail__hero-img"
                       />

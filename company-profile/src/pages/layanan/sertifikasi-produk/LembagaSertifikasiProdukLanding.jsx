@@ -159,9 +159,9 @@ export default function LembagaSertifikasiProdukLanding() {
           name: title,
           description: description,
           serviceType: "Product Certification Body (LSPro - SPPT SNI)",
-          image: "/LSPro.webp",
+          image: "/images/services/LSPro.webp",
         }}
-        primaryImage="/LSPro.webp"
+        primaryImage="/images/services/LSPro.webp"
         lang={lang}
       />
 
@@ -200,7 +200,7 @@ export default function LembagaSertifikasiProdukLanding() {
           </div>
           <div className="service-landing__hero-media">
             <img
-              src="/LSPro.webp"
+              src="/images/services/LSPro.webp"
               alt={title}
               className="service-landing__hero-img"
               loading="eager"

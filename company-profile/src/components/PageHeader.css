@@ -14,7 +14,7 @@
   position: relative;
   width: 100%;
   min-height: 340px;
-  background-image: url("/bg_header.jpg");
+  background-image: url("/images/banners/bg_header.webp");
   background-size: cover;
   background-position: center 35%;
   background-repeat: no-repeat;
@@ -78,7 +78,7 @@
   position: absolute;
   z-index: -1;
   inset: -10px;
-  background-image: url("/bg_header.jpg");
+  background-image: url("/images/banners/bg_header.webp");
   background-position: center 80%;
   background-size: cover;
   content: "";

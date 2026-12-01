@@ -11,19 +11,19 @@ const COMMODITIES = [
     slug: "cookware",
     id: "Peralatan Masak (Cookware) dari Logam Tahan Karat",
     en: "Cookware Made of Corrosion-Resistant Metal",
-    image: "/Cookware.webp",
+    image: "/images/products/Cookware.webp",
   },
   {
     slug: "flatware",
     id: "Peralatan Makan dan perlengkapan masak dari Baja Tahan Karat (Stainless Steel Flatware)",
     en: "Cutlery and Cooking Utensils Made of Stainless Steel (Stainless Steel Flatware)",
-    image: "/Flatware.webp",
+    image: "/images/products/Flatware.webp",
   },
   {
     slug: "food-tray",
     id: "Wadah Bersekat (FOODTRAY) dari Baja Tahan Karat untuk Makanan",
     en: "Compartmented Containers (FOODTRAY) Made of Stainless Steel for Food",
-    image: "/Foodtray.webp",
+    image: "/images/products/Foodtray.webp",
   }
 ];
 
@@ -58,7 +58,7 @@ export default function Logam() {
         canonical="/logam"
         type="service"
         breadcrumbs={[{ label: "Logam dan Produk Logam", href: "/logam" }]}
-        primaryImage="/Stainless.webp"
+        primaryImage="/images/sectors/Stainless.webp"
         lang={lang}
       />
       <PageHeader

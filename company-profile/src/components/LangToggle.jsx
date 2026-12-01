@@ -14,18 +14,18 @@ export default function LangToggle({ tabIndex }) {
     >
       {lang === "id" ? (
         <>
-          <img src="/flag-id.svg" alt={t("Bahasa Indonesia")} />
+          <img src="/images/brand/flag-id.svg" alt={t("Bahasa Indonesia")} />
           <span>ID</span>
           <span className="lang-toggle__arrow">→</span>
-          <img src="/flag-en.svg" alt="English" />
+          <img src="/images/brand/flag-en.svg" alt="English" />
           <span>EN</span>
         </>
       ) : (
         <>
-          <img src="/flag-en.svg" alt="English" />
+          <img src="/images/brand/flag-en.svg" alt="English" />
           <span>EN</span>
           <span className="lang-toggle__arrow">→</span>
-          <img src="/flag-id.svg" alt={t("Bahasa Indonesia")} />
+          <img src="/images/brand/flag-id.svg" alt={t("Bahasa Indonesia")} />
           <span>ID</span>
         </>
       )}

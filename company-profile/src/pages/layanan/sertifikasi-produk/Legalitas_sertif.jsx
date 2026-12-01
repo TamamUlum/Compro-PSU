@@ -18,14 +18,14 @@ const accreditationCertificate = (t) => (
   <figure className="legalitas-document">
     <a
       className="legalitas-document__link"
-      href={`${import.meta.env.BASE_URL}Akreditas%20LSPro.jpeg`}
+      href={`${import.meta.env.BASE_URL}images/brand/Akreditas%20LSPro.webp`}
       target="_blank"
       rel="noreferrer"
       aria-label={t("Buka sertifikat akreditasi ukuran penuh di tab baru")}
     >
       <img
         className="legalitas-document__image"
-        src={`${import.meta.env.BASE_URL}Akreditas%20LSPro.jpeg`}
+        src={`${import.meta.env.BASE_URL}images/brand/Akreditas%20LSPro.webp`}
         alt={t("Sertifikat akreditasi LSPr-051-IDN dari Komite Akreditasi Nasional")}
       />
     </a>
@@ -39,14 +39,14 @@ const businessLicense = (t) => (
   <figure className="legalitas-document">
     <a
       className="legalitas-document__link"
-      href={`${import.meta.env.BASE_URL}NIB.jpeg`}
+      href={`${import.meta.env.BASE_URL}images/brand/NIB.webp`}
       target="_blank"
       rel="noreferrer"
       aria-label={t("Buka gambar NIB ukuran penuh di tab baru")}
     >
       <img
         className="legalitas-document__image"
-        src={`${import.meta.env.BASE_URL}NIB.jpeg`}
+        src={`${import.meta.env.BASE_URL}images/brand/NIB.webp`}
         alt={t("Dokumen Nomor Induk Berusaha PT PENILAI STANDAR UJI")}
       />
     </a>

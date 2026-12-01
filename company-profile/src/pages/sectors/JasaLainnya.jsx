@@ -38,7 +38,7 @@ export default function JasaLainnya() {
         canonical="/jasa-lainnya"
         type="service"
         breadcrumbs={[{ label: title, href: "/jasa-lainnya" }]}
-        primaryImage="/Jasa_Lainnya.webp"
+        primaryImage="/images/sectors/Jasa_Lainnya.webp"
         lang={lang}
       />
       <PageHeader
@@ -56,7 +56,7 @@ export default function JasaLainnya() {
           style={{ textDecoration: "none", display: "block", cursor: "pointer" }}
         >
           <LoadingImage
-            src="/Banner_Jasa.webp"
+            src="/images/banners/Banner_Jasa.webp"
             alt="Pasar Rakyat"
             className="jasa-card__img"
           />

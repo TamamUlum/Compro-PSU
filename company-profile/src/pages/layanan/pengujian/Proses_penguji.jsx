@@ -40,14 +40,14 @@ export default function Prosespenguji() {
           <div className="testing-process__image-wrap">
             <a
               className="testing-process__image-link"
-              href="/alur-proses-analisa.jpeg"
+              href="/images/workflows/alur-proses-analisa.webp"
               target="_blank"
               rel="noreferrer"
               aria-label={t("Buka infografik alur proses analisa ukuran penuh")}
             >
               <img
                 className="testing-process__image"
-                src="/alur-proses-analisa.jpeg"
+                src="/images/workflows/alur-proses-analisa.webp"
                 alt={t(
                   "Infografik alur proses analisa laboratorium dari permohonan pengujian hingga arsip dan rekaman"
                 )}

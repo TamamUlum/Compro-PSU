@@ -212,6 +212,7 @@ SECURITY_*.pdf
 *SECURITY_REMAINING_RISKS*
 
 # Internal technical phase reports, audit logs & verification notes
+cssartikel.md
 CONTENT_IMMUTABILITY_VERIFICATION.md
 GRID_LAYOUT_AUDIT_REPORT.md
 IMAGE_METADATA_IMPLEMENTATION_REPORT.md

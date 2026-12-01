@@ -11,7 +11,7 @@ const COMMODITIES = [
     slug: "biskuit",
     id: "Biskuit",
     en: "Biscuits",
-    image: "/Biskuit.webp",
+    image: "/images/products/Biskuit.webp",
     descId:
       "Pengujian mikrobiologi (TPC, E. coli, Salmonella), kadar air, aktivitas air, dan kontaminan kimia sesuai SNI & BPOM.",
     descEn:
@@ -21,7 +21,7 @@ const COMMODITIES = [
     slug: "gula-kristal",
     id: "Gula Kristal",
     en: "Crystal Sugar",
-    image: "/Gula kristal.webp",
+    image: "/images/products/Gula kristal.webp",
     descId:
       "Analisis rendemen, warna ICUMSA, keasaman, sulfated ash, pestisida, dan logam berat untuk standar SNI gula.",
     descEn:
@@ -31,7 +31,7 @@ const COMMODITIES = [
     slug: "kopi-instan",
     id: "Kopi Instan",
     en: "Instant Coffee",
-    image: "/Kopi Instan.webp",
+    image: "/images/products/Kopi Instan.webp",
     descId:
       "Uji kafein, kadar air, kelarutan, aktivitas air, sensoris, mikrobiologi, oksida etilen, dan akrilamida.",
     descEn:
@@ -41,7 +41,7 @@ const COMMODITIES = [
     slug: "kopi-sangrai-dan-kopi-bubuk",
     id: "Kopi Sangrai dan Kopi Bubuk",
     en: "Roasted and Ground Coffee",
-    image: "/kopi sangrai dan kopi bubuk.webp",
+    image: "/images/products/kopi sangrai dan kopi bubuk.webp",
     descId:
       "Kafein, kadar air, abu, keasaman, cupping, mikrobiologi, okratoksin A, dan logam berat per SNI kopi.",
     descEn:
@@ -51,7 +51,7 @@ const COMMODITIES = [
     slug: "kopi-gula-krimer",
     id: "Kopi Gula Krimer",
     en: "Coffee, Sugar, and Creamer",
-    image: "/Kopi Gula Krimer.webp",
+    image: "/images/products/Kopi Gula Krimer.webp",
     descId:
       "Komposisi nutrisi (gula, lemak, protein), mikrobiologi, kafein, aktivitas air, pewarna & pengawet sintetis.",
     descEn:
@@ -61,7 +61,7 @@ const COMMODITIES = [
     slug: "kakao-bubuk",
     id: "Kakao Bubuk",
     en: "Cocoa Powder",
-    image: "/Kakao Bubuk.webp",
+    image: "/images/products/Kakao Bubuk.webp",
     descId:
       "Lemak kakao, kadar air, keasaman, kelarutan, teobromin, mikrobiologi (Salmonella, kapang), pestisida, logam berat.",
     descEn:
@@ -71,7 +71,7 @@ const COMMODITIES = [
     slug: "minyak-goreng-sawit",
     id: "Minyak Goreng Sawit",
     en: "Palm Cooking Oil",
-    image: "/Minyak Goreng Sawit.webp",
+    image: "/images/products/Minyak Goreng Sawit.webp",
     descId:
       "Bilangan asam (FFA), peroksida, anisidin, kadar air, warna Lovibond, profil asam lemak, 3-MCPD, GE, logam berat.",
     descEn:
@@ -81,7 +81,7 @@ const COMMODITIES = [
     slug: "minyak-goreng",
     id: "Minyak Goreng",
     en: "Cooking Oil",
-    image: "/Minyak Goreng.webp",
+    image: "/images/products/Minyak Goreng.webp",
     descId:
       "Parameter kimia (bilangan asam, peroksida, anisidin, yodium), sensoris, mikrobiologi, pestisida, logam berat.",
     descEn:
@@ -135,7 +135,7 @@ export default function Tanaman() {
         canonical="/tanaman"
         type="service"
         breadcrumbs={[{ label: title, href: "/tanaman" }]}
-        primaryImage="/2.tanaman.webp"
+        primaryImage="/images/sectors/2.tanaman.webp"
         lang={lang}
       />
       <PageHeader

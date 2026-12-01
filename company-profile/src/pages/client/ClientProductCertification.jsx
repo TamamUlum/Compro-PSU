@@ -92,7 +92,7 @@ export default function ClientProductCertification() {
           { label: "Client", href: "/client/sertifikasi-produk" },
           { label: "Lembaga Sertifikasi Produk", href: "/client/sertifikasi-produk" },
         ]}
-        primaryImage="/LSPro.webp"
+        primaryImage="/images/services/LSPro.webp"
       />
       <PageHeader
         title="Lembaga Sertifikasi Produk"

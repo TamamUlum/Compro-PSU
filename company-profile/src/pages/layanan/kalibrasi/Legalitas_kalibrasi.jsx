@@ -27,7 +27,7 @@ export default function Legalitaskalibrasi() {
                 <figure className="legalitas-document">
                   <a
                     className="legalitas-document__link"
-                    href={`${import.meta.env.BASE_URL}Alur_Proses_Kalibrasi.jpg`}
+                    href={`${import.meta.env.BASE_URL}images/workflows/Alur_Proses_Kalibrasi.webp`}
                     target="_blank"
                     rel="noreferrer"
                     aria-label={t(
@@ -36,7 +36,7 @@ export default function Legalitaskalibrasi() {
                   >
                     <img
                       className="legalitas-document__image"
-                      src={`${import.meta.env.BASE_URL}Alur_Proses_Kalibrasi.jpg`}
+                      src={`${import.meta.env.BASE_URL}images/workflows/Alur_Proses_Kalibrasi.webp`}
                       alt={t("Alur Proses Kalibrasi")}
                     />
                   </a>

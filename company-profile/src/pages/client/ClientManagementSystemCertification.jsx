@@ -92,7 +92,7 @@ export default function ClientManagementSystemCertification() {
           { label: "Client", href: "/client/sertifikasi-sistem-manajemen" },
           { label: "Lembaga Sertifikasi Sistem Manajemen", href: "/client/sertifikasi-sistem-manajemen" },
         ]}
-        primaryImage="/sistem_manajemen_mutu.webp"
+        primaryImage="/images/services/sistem_manajemen_mutu.webp"
       />
       <PageHeader
         title="Lembaga Sertifikasi Sistem Manajemen"

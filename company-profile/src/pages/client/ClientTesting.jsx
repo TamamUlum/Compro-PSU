@@ -92,7 +92,7 @@ export default function ClientTesting() {
           { label: "Client", href: "/client/pengujian" },
           { label: "Lembaga Pengujian", href: "/client/pengujian" },
         ]}
-        primaryImage="/lab_pengujian.webp"
+        primaryImage="/images/services/lab_pengujian.webp"
       />
       <PageHeader
         title="Lembaga Pengujian"

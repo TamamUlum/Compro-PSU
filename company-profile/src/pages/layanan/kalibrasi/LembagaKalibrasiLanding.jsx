@@ -75,9 +75,9 @@ export default function LembagaKalibrasiLanding() {
           name: title,
           description: description,
           serviceType: "Metrological Calibration Laboratory",
-          image: "/lab_kalibrasi.webp",
+          image: "/images/services/lab_kalibrasi.webp",
         }}
-        primaryImage="/lab_kalibrasi.webp"
+        primaryImage="/images/services/lab_kalibrasi.webp"
         lang={lang}
       />
 
@@ -115,7 +115,7 @@ export default function LembagaKalibrasiLanding() {
           </div>
           <div className="service-landing__hero-media">
             <img
-              src="/lab_kalibrasi.webp"
+              src="/images/services/lab_kalibrasi.webp"
               alt={title}
               className="service-landing__hero-img"
               loading="eager"

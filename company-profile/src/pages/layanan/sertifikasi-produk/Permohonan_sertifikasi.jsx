@@ -143,7 +143,7 @@ export default function Permohonansertifikasi() {
             </LocalizedText>
             <img
               className="permohonan-sertifikasi__process-image"
-              src={`${import.meta.env.BASE_URL}Alur_Proses_Sertifikasi_Produk.jpg`}
+              src={`${import.meta.env.BASE_URL}images/workflows/Alur_Proses_Sertifikasi_Produk.webp`}
               alt={t("Alur Proses Sertifikasi Produk")}
             />
           </header>

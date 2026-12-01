@@ -74,9 +74,9 @@ export default function LembagaPelatihanLanding() {
           name: title,
           description: description,
           serviceType: "Professional Industrial Quality & Testing Training",
-          image: "/_pelatihan.webp",
+          image: "/images/services/_pelatihan.webp",
         }}
-        primaryImage="/_pelatihan.webp"
+        primaryImage="/images/services/_pelatihan.webp"
         lang={lang}
       />
 
@@ -114,7 +114,7 @@ export default function LembagaPelatihanLanding() {
           </div>
           <div className="service-landing__hero-media">
             <img
-              src="/_pelatihan.webp"
+              src="/images/services/_pelatihan.webp"
               alt={title}
               className="service-landing__hero-img"
               loading="eager"

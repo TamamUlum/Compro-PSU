@@ -130,7 +130,7 @@ export default function Kontak() {
         canonical="/kontak"
         type="contact"
         breadcrumbs={[{ label: t("Hubungi Kami"), href: "/kontak" }]}
-        primaryImage="/banner-contact.jpeg"
+        primaryImage="/images/banners/banner-contact.webp"
       />
       <PageHeader
         title="Hubungi Kami"

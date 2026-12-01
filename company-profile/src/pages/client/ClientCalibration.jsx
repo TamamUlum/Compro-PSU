@@ -92,7 +92,7 @@ export default function ClientCalibration() {
           { label: "Client", href: "/client/kalibrasi" },
           { label: "Lembaga Kalibrasi", href: "/client/kalibrasi" },
         ]}
-        primaryImage="/lab_kalibrasi.webp"
+        primaryImage="/images/services/lab_kalibrasi.webp"
       />
       <PageHeader
         title="Lembaga Kalibrasi"

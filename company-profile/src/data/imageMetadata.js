@@ -9,7 +9,7 @@
 export const BASE_SITE_URL = "https://penilaistandaruji.com";
 
 export const IMAGE_METADATA = {
-  "1.pertanian.webp": {
+  "images/sectors/1.pertanian.webp": {
     width: 2752,
     height: 1536,
     format: "image/webp",
@@ -19,7 +19,7 @@ export const IMAGE_METADATA = {
     desc_en: "Agricultural and plantation commodities for quality testing and food product certification",
     is_decorative: false
   },
-  "1.webp": {
+  "images/products/1.webp": {
     width: 2048,
     height: 1152,
     format: "image/webp",
@@ -29,17 +29,17 @@ export const IMAGE_METADATA = {
     desc_en: "Suction pump medical equipment for healthcare device calibration traceability services",
     is_decorative: false
   },
-  "10.jpeg": {
+  "images/products/10.webp": {
     width: 1599,
     height: 884,
-    format: "image/jpeg",
+    format: "image/webp",
     alt_id: "Bed Pasien Elektrik",
     alt_en: "Electric Patient Bed",
     desc_id: "Tempat tidur pasien elektrik rumah sakit untuk pengujian keselamatan dan kalibrasi fungsi mekanikal elektrik",
     desc_en: "Hospital electric patient bed for safety testing and electrical-mechanical function calibration",
     is_decorative: false
   },
-  "11.webp": {
+  "images/products/11.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
@@ -49,7 +49,7 @@ export const IMAGE_METADATA = {
     desc_en: "Dental unit equipment for pressure calibration and operational safety verification",
     is_decorative: false
   },
-  "12.webp": {
+  "images/products/12.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
@@ -59,7 +59,7 @@ export const IMAGE_METADATA = {
     desc_en: "Electrocardiograph (ECG) instrument for cardiac electrical activity recording and precision medical signal calibration",
     is_decorative: false
   },
-  "13.webp": {
+  "images/products/13.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
@@ -69,7 +69,7 @@ export const IMAGE_METADATA = {
     desc_en: "Electrosurgical Unit (ESU) for high-frequency power output calibration and electrical safety",
     is_decorative: false
   },
-  "14.webp": {
+  "images/products/14.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
@@ -79,7 +79,7 @@ export const IMAGE_METADATA = {
     desc_en: "Fetal Doppler ultrasonic heart rate detector for sensor sensitivity calibration",
     is_decorative: false
   },
-  "15.webp": {
+  "images/products/15.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
@@ -89,7 +89,7 @@ export const IMAGE_METADATA = {
     desc_en: "Surgical operating theater light for lux illumination intensity calibration",
     is_decorative: false
   },
-  "16.webp": {
+  "images/products/16.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
@@ -99,7 +99,7 @@ export const IMAGE_METADATA = {
     desc_en: "Operating theater anesthesia machine for gas concentration and ventilation volume calibration",
     is_decorative: false
   },
-  "17.webp": {
+  "images/products/17.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
@@ -109,7 +109,7 @@ export const IMAGE_METADATA = {
     desc_en: "Multi-parameter patient vital signs monitor for physiological parameter accuracy calibration",
     is_decorative: false
   },
-  "18.webp": {
+  "images/products/18.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
@@ -119,7 +119,7 @@ export const IMAGE_METADATA = {
     desc_en: "Pulse oximeter peripheral blood oxygen SpO2 monitor for photometric sensor accuracy calibration",
     is_decorative: false
   },
-  "19.webp": {
+  "images/products/19.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
@@ -129,7 +129,7 @@ export const IMAGE_METADATA = {
     desc_en: "Dry heat sterilizer for medical instruments thermal temperature distribution calibration",
     is_decorative: false
   },
-  "2.tanaman.webp": {
+  "images/sectors/2.tanaman.webp": {
     width: 2752,
     height: 1536,
     format: "image/webp",
@@ -139,7 +139,7 @@ export const IMAGE_METADATA = {
     desc_en: "Plant-derived and agricultural processed products for SNI quality conformity assessment",
     is_decorative: false
   },
-  "2.webp": {
+  "images/products/2.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
@@ -229,17 +229,7 @@ export const IMAGE_METADATA = {
     desc_en: "Panoramic cephalometric dental X-ray system for X-ray tube and beam collimation calibration",
     is_decorative: false
   },
-  "3.pangan.webp": {
-    width: 2752,
-    height: 1536,
-    format: "image/webp",
-    alt_id: "Produk Pangan",
-    alt_en: "Other Food Products",
-    desc_id: "Berbagai produk olahan pangan dan minuman kemasan untuk pengujian laboratorium keamanan pangan",
-    desc_en: "Processed food and beverage products for food safety and nutritional parameter laboratory testing",
-    is_decorative: false
-  },
-  "3.webp": {
+  "images/products/3.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
@@ -249,7 +239,7 @@ export const IMAGE_METADATA = {
     desc_en: "Digital/mercury sphygmomanometer for blood pressure measurement accuracy calibration",
     is_decorative: false
   },
-  "4.kimia.webp": {
+  "images/sectors/4.kimia.webp": {
     width: 2752,
     height: 1536,
     format: "image/webp",
@@ -259,7 +249,7 @@ export const IMAGE_METADATA = {
     desc_en: "Laboratory glassware and chemical solutions for chemical composition and physical parameter testing",
     is_decorative: false
   },
-  "4.webp": {
+  "images/products/4.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
@@ -269,7 +259,7 @@ export const IMAGE_METADATA = {
     desc_en: "High-precision medical syringe infusion pump for micro-flow rate accuracy calibration",
     is_decorative: false
   },
-  "5.webp": {
+  "images/products/5.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
@@ -279,7 +269,7 @@ export const IMAGE_METADATA = {
     desc_en: "Intravenous volumetric infusion pump for delivery rate and occlusion sensor calibration",
     is_decorative: false
   },
-  "6.webp": {
+  "images/products/6.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
@@ -289,7 +279,7 @@ export const IMAGE_METADATA = {
     desc_en: "Medical pressurized steam autoclave sterilizer for temperature and pressure sensor calibration",
     is_decorative: false
   },
-  "7.webp": {
+  "images/products/7.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
@@ -299,7 +289,7 @@ export const IMAGE_METADATA = {
     desc_en: "Neonatal radiant infant warmer for thermal heat radiation and temperature alarm calibration",
     is_decorative: false
   },
-  "8.webp": {
+  "images/products/8.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
@@ -309,7 +299,7 @@ export const IMAGE_METADATA = {
     desc_en: "Neonatal phototherapy blue light unit for spectral irradiance intensity calibration",
     is_decorative: false
   },
-  "9.webp": {
+  "images/products/9.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
@@ -319,117 +309,67 @@ export const IMAGE_METADATA = {
     desc_en: "External cardiac defibrillator for delivered electrical shock energy (Joules) calibration",
     is_decorative: false
   },
-  "Air Demineral.webp": {
-    width: 1472,
-    height: 832,
-    format: "image/webp",
-    alt_id: "Air Demineral",
-    alt_en: "Demineralized Water",
-    desc_id: "Produk air demineral murni kemasan untuk pengujian konduktivitas dan kemurnian mineral standar SNI",
-    desc_en: "Packaged demineralized water for conductivity and mineral purity testing according to SNI standards",
-    is_decorative: false
-  },
-  "Air Mineral Alami.webp": {
-    width: 1472,
-    height: 832,
-    format: "image/webp",
-    alt_id: "Air Mineral Alami",
-    alt_en: "Natural Mineral Water",
-    desc_id: "Kemasan air mineral alami dari mata air pegunungan untuk sertifikasi SPPT-SNI dan pengujian mutu mikrobiologi",
-    desc_en: "Packaged natural mineral water for SPPT-SNI certification and microbiological testing",
-    is_decorative: false
-  },
-  "Air Mineral.webp": {
-    width: 1472,
-    height: 832,
-    format: "image/webp",
-    alt_id: "Air Mineral",
-    alt_en: "Bottled Drinking Water (AMDK)",
-    desc_id: "Produk air minum dalam kemasan (AMDK) untuk pengujian standar SNI 3553 dan sertifikasi produk",
-    desc_en: "Bottled drinking water products for SNI 3553 compliance testing and product certification",
-    is_decorative: false
-  },
-  "Air Minum Embun.webp": {
-    width: 1472,
-    height: 832,
-    format: "image/webp",
-    alt_id: "Air Minum Embun",
-    alt_en: "Dew Drinking Water",
-    desc_id: "Air minum embun hasil proses kondensasi uap udara alami untuk pengujian kemurnian dan penilaian kesesuaian SNI",
-    desc_en: "Natural condensed dew drinking water for purity testing and SNI conformity assessment",
-    is_decorative: false
-  },
-  "Akreditas LSPro.jpeg": {
+  "images/brand/Akreditas LSPro.webp": {
     width: 1040,
     height: 1472,
-    format: "image/jpeg",
+    format: "image/webp",
     alt_id: "Sertifikat Akreditasi LSPro KAN",
     alt_en: "KAN LSPro Accreditation Certificate",
     desc_id: "Sertifikat Akreditasi Lembaga Sertifikasi Produk nomor LSPr-051-IDN diterbitkan oleh Komite Akreditasi Nasional (KAN)",
     desc_en: "Accreditation Certificate for Product Certification Body number LSPr-051-IDN issued by KAN",
     is_decorative: false
   },
-  "Akreditas Pengujian.jpeg": {
+  "images/brand/Akreditas Pengujian.webp": {
     width: 1040,
     height: 1472,
-    format: "image/jpeg",
+    format: "image/webp",
     alt_id: "Sertifikat Akreditasi Laboratorium Pengujian KAN",
     alt_en: "KAN Testing Laboratory Accreditation Certificate",
     desc_id: "Sertifikat Akreditasi Laboratorium Pengujian nomor LP-1554-IDN diterbitkan oleh Komite Akreditasi Nasional (KAN)",
     desc_en: "Accreditation Certificate for Testing Laboratory number LP-1554-IDN issued by KAN",
     is_decorative: false
   },
-  "alur-proses-analisa.jpeg": {
+  "images/workflows/alur-proses-analisa.webp": {
     width: 1080,
     height: 1080,
-    format: "image/jpeg",
+    format: "image/webp",
     alt_id: "Infografik alur proses analisa laboratorium",
     alt_en: "Laboratory analysis workflow infographic",
     desc_id: "Bagan diagram alir proses analisis laboratorium dari penerimaan sampel, persiapan uji, analisis parameter hingga penerbitan laporan hasil uji",
     desc_en: "Workflow diagram of laboratory analysis from sample reception, testing preparation, to test report issuance",
     is_decorative: false
   },
-  "Alur_Proses_Kalibrasi.jpg": {
+  "images/workflows/Alur_Proses_Kalibrasi.webp": {
     width: 1200,
     height: 800,
-    format: "image/jpeg",
+    format: "image/webp",
     alt_id: "Alur Proses Kalibrasi PT PENILAI STANDAR UJI",
     alt_en: "Calibration Process Workflow PT PENILAI STANDAR UJI",
     desc_id: "Diagram tahapan alur proses pelayanan kalibrasi instrumen ukur mulai dari kaji ulang permintaan hingga penerbitan sertifikat kalibrasi",
     desc_en: "Process flow diagram of measuring instrument calibration services from request review to calibration certificate issuance",
     is_decorative: false
   },
-  "Alur_Proses_Sertifikasi_Produk.jpg": {
+  "images/workflows/Alur_Proses_Sertifikasi_Produk.webp": {
     width: 1200,
     height: 800,
-    format: "image/jpeg",
+    format: "image/webp",
     alt_id: "Alur Proses Sertifikasi Produk SPPT SNI",
     alt_en: "Product Certification Workflow for SPPT SNI",
     desc_id: "Bagan langkah proses sertifikasi produk SPPT-SNI dari pengajuan permohonan, evaluasi dokumen, audit kesesuaian, pengujian sampel hingga keputusan sertifikasi",
     desc_en: "Product certification steps for SPPT-SNI from application submission, document evaluation, audit, sample testing to certification decision",
     is_decorative: false
   },
-  "banner-contact.jpeg": {
+  "images/banners/banner-contact.webp": {
     width: 1920,
     height: 600,
-    format: "image/jpeg",
+    format: "image/webp",
     alt_id: "Gedung Kantor PT PENILAI STANDAR UJI",
     alt_en: "Office Building of PT PENILAI STANDAR UJI",
     desc_id: "Aset grafis banner alternatif gedung kantor layanan PT Penilai Standar Uji",
     desc_en: "Visual banner asset showing the operational office of PT Penilai Standar Uji",
     is_decorative: false
   },
-  "banner-contact.png": {
-    width: 1920,
-    height: 600,
-    format: "image/png",
-    alt_id: "",
-    alt_en: "",
-    desc_id: "Banner visual latar belakang halaman kontak PT Penilai Standar Uji",
-    desc_en: "Decorative visual banner for contact page background",
-    is_decorative: true
-  },
-  "Banner_Jasa.webp": {
+  "images/banners/Banner_Jasa.webp": {
     width: 1920,
     height: 600,
     format: "image/webp",
@@ -439,7 +379,7 @@ export const IMAGE_METADATA = {
     desc_en: "Visual representation banner for conformity assessment and certification across diverse service sectors",
     is_decorative: false
   },
-  "Beras.webp": {
+  "images/products/Beras.webp": {
     width: 1472,
     height: 832,
     format: "image/webp",
@@ -449,17 +389,17 @@ export const IMAGE_METADATA = {
     desc_en: "Selected agricultural rice grains for physical quality evaluation, milling degree, and SNI rice compliance testing",
     is_decorative: false
   },
-  "bg_header.jpg": {
+  "images/banners/bg_header.webp": {
     width: 1920,
     height: 400,
-    format: "image/jpeg",
+    format: "image/webp",
     alt_id: "",
     alt_en: "",
     desc_id: "Latar belakang dekoratif header navigasi website",
     desc_en: "Decorative header background for navigation bar",
     is_decorative: true
   },
-  "Biji Kakao.webp": {
+  "images/products/Biji Kakao.webp": {
     width: 1472,
     height: 832,
     format: "image/webp",
@@ -469,7 +409,7 @@ export const IMAGE_METADATA = {
     desc_en: "Fermented cocoa beans for moisture content analysis, physical quality evaluation, and SNI cocoa certification",
     is_decorative: false
   },
-  "Biji Kopi.webp": {
+  "images/products/Biji Kopi.webp": {
     width: 1472,
     height: 832,
     format: "image/webp",
@@ -479,7 +419,7 @@ export const IMAGE_METADATA = {
     desc_en: "Roasted and green coffee beans for quality assessment, sensory evaluation, and SNI coffee certification",
     is_decorative: false
   },
-  "Biskuit.webp": {
+  "images/products/Biskuit.webp": {
     width: 1472,
     height: 832,
     format: "image/webp",
@@ -489,7 +429,7 @@ export const IMAGE_METADATA = {
     desc_en: "Baked biscuit products for nutritional content, microbiological testing, and SNI biscuit certification",
     is_decorative: false
   },
-  "Cookware.webp": {
+  "images/products/Cookware.webp": {
     width: 1472,
     height: 832,
     format: "image/webp",
@@ -502,14 +442,14 @@ export const IMAGE_METADATA = {
   "favicon.png": {
     width: 512,
     height: 512,
-    format: "image/png",
+    format: "image/webp",
     alt_id: "Favicon PT PENILAI STANDAR UJI",
     alt_en: "PT PENILAI STANDAR UJI Browser Favicon",
     desc_id: "Ikon favicon resmi PT Penilai Standar Uji untuk penanda tab peramban web",
     desc_en: "Official favicon icon for PT Penilai Standar Uji browser tab identification",
     is_decorative: false
   },
-  "flag-en.svg": {
+  "images/brand/flag-en.svg": {
     width: 24,
     height: 24,
     format: "image/svg+xml",
@@ -519,7 +459,7 @@ export const IMAGE_METADATA = {
     desc_en: "English language interface selector flag icon",
     is_decorative: false
   },
-  "flag-id.svg": {
+  "images/brand/flag-id.svg": {
     width: 24,
     height: 24,
     format: "image/svg+xml",
@@ -529,7 +469,7 @@ export const IMAGE_METADATA = {
     desc_en: "Indonesian language interface selector flag icon",
     is_decorative: false
   },
-  "Flatware.webp": {
+  "images/products/Flatware.webp": {
     width: 1472,
     height: 832,
     format: "image/webp",
@@ -539,7 +479,7 @@ export const IMAGE_METADATA = {
     desc_en: "Stainless steel flatware spoons and forks cutlery for durability and food contact safety testing",
     is_decorative: false
   },
-  "Foodtray.webp": {
+  "images/products/Foodtray.webp": {
     width: 1472,
     height: 832,
     format: "image/webp",
@@ -549,7 +489,7 @@ export const IMAGE_METADATA = {
     desc_en: "Stainless steel food tray container for corrosion resistance and food contact compliance testing",
     is_decorative: false
   },
-  "Gula kristal.webp": {
+  "images/products/Gula kristal.webp": {
     width: 1472,
     height: 832,
     format: "image/webp",
@@ -559,7 +499,7 @@ export const IMAGE_METADATA = {
     desc_en: "Refined crystal sugar for polarization value, grain size, and SNI sugar certification testing",
     is_decorative: false
   },
-  "Jasa_Lainnya.webp": {
+  "images/sectors/Jasa_Lainnya.webp": {
     width: 2752,
     height: 1536,
     format: "image/webp",
@@ -569,7 +509,7 @@ export const IMAGE_METADATA = {
     desc_en: "Representation of services sector certification activities for enhancing public service quality standards",
     is_decorative: false
   },
-  "Kakao Bubuk.webp": {
+  "images/products/Kakao Bubuk.webp": {
     width: 1472,
     height: 832,
     format: "image/webp",
@@ -579,7 +519,7 @@ export const IMAGE_METADATA = {
     desc_en: "Processed cocoa powder for fineness analysis, fat content, and SNI cocoa powder testing",
     is_decorative: false
   },
-  "Kopi Gula Krimer.webp": {
+  "images/products/Kopi Gula Krimer.webp": {
     width: 1472,
     height: 832,
     format: "image/webp",
@@ -589,7 +529,7 @@ export const IMAGE_METADATA = {
     desc_en: "Packaged 3-in-1 coffee with sugar and creamer for quality and safety certification testing",
     is_decorative: false
   },
-  "Kopi Instan.webp": {
+  "images/products/Kopi Instan.webp": {
     width: 1472,
     height: 832,
     format: "image/webp",
@@ -599,7 +539,7 @@ export const IMAGE_METADATA = {
     desc_en: "Instant soluble coffee powder for caffeine content, moisture, and SNI coffee certification",
     is_decorative: false
   },
-  "kopi sangrai dan kopi bubuk.webp": {
+  "images/products/kopi sangrai dan kopi bubuk.webp": {
     width: 1472,
     height: 832,
     format: "image/webp",
@@ -609,7 +549,7 @@ export const IMAGE_METADATA = {
     desc_en: "Roasted coffee beans and ground coffee powder for sensory profiling and contaminant testing",
     is_decorative: false
   },
-  "lab_kalibrasi.webp": {
+  "images/services/lab_kalibrasi.webp": {
     width: 1280,
     height: 853,
     format: "image/webp",
@@ -619,7 +559,7 @@ export const IMAGE_METADATA = {
     desc_en: "Precision measuring instrument and medical equipment calibration laboratory of PT Penilai Standar Uji",
     is_decorative: false
   },
-  "lab_pengujian.webp": {
+  "images/services/lab_pengujian.webp": {
     width: 1280,
     height: 853,
     format: "image/webp",
@@ -629,7 +569,7 @@ export const IMAGE_METADATA = {
     desc_en: "Laboratory testing activities for product and chemical sample analysis at PT Penilai Standar Uji",
     is_decorative: false
   },
-  "Logo_PSU.webp": {
+  "images/brand/Logo_PSU.webp": {
     width: 512,
     height: 512,
     format: "image/webp",
@@ -639,7 +579,7 @@ export const IMAGE_METADATA = {
     desc_en: "Official corporate logo of PT PENILAI STANDAR UJI (PSU)",
     is_decorative: false
   },
-  "Logo_PSU1.webp": {
+  "images/brand/Logo_PSU1.webp": {
     width: 512,
     height: 512,
     format: "image/webp",
@@ -649,7 +589,7 @@ export const IMAGE_METADATA = {
     desc_en: "Horizontal navigation logo variant of PT PENILAI STANDAR UJI for website header",
     is_decorative: false
   },
-  "Logo_PSU_banner1.webp": {
+  "images/banners/Logo_PSU_banner1.webp": {
     width: 1920,
     height: 800,
     format: "image/webp",
@@ -659,7 +599,7 @@ export const IMAGE_METADATA = {
     desc_en: "Main banner featuring the operational headquarters and professionals of PT PSU",
     is_decorative: false
   },
-  "Logo_PSU_banner2.webp": {
+  "images/banners/Logo_PSU_banner2.webp": {
     width: 1920,
     height: 800,
     format: "image/webp",
@@ -669,7 +609,7 @@ export const IMAGE_METADATA = {
     desc_en: "Operational banner illustrating quality auditors conducting technical surveillance and conformity verification",
     is_decorative: false
   },
-  "Logo_PSU_banner3.webp": {
+  "images/banners/Logo_PSU_banner3.webp": {
     width: 1920,
     height: 800,
     format: "image/webp",
@@ -679,7 +619,7 @@ export const IMAGE_METADATA = {
     desc_en: "Banner of analytical instruments in accredited food and environmental testing laboratory",
     is_decorative: false
   },
-  "Logo_PSU_banner4.webp": {
+  "images/banners/Logo_PSU_banner4.webp": {
     width: 1920,
     height: 800,
     format: "image/webp",
@@ -689,7 +629,7 @@ export const IMAGE_METADATA = {
     desc_en: "Banner depicting human resource training in management systems and standard auditing",
     is_decorative: false
   },
-  "Logo_PSU_banner5.webp": {
+  "images/banners/Logo_PSU_banner5.webp": {
     width: 1920,
     height: 800,
     format: "image/webp",
@@ -699,7 +639,7 @@ export const IMAGE_METADATA = {
     desc_en: "Metrology technician performing calibration for industrial precision measuring instruments",
     is_decorative: false
   },
-  "Logo_PSU_banner6.webp": {
+  "images/banners/Logo_PSU_banner6.webp": {
     width: 1920,
     height: 800,
     format: "image/webp",
@@ -709,7 +649,7 @@ export const IMAGE_METADATA = {
     desc_en: "Conformity assessment and testing banner for industrial cookware, flatware, and food trays",
     is_decorative: false
   },
-  "LSPro.webp": {
+  "images/services/LSPro.webp": {
     width: 1280,
     height: 853,
     format: "image/webp",
@@ -719,7 +659,7 @@ export const IMAGE_METADATA = {
     desc_en: "Product Certification Body LSPro services of PT Penilai Standar Uji for SNI conformity certification",
     is_decorative: false
   },
-  "Minyak Goreng Sawit.webp": {
+  "images/products/Minyak Goreng Sawit.webp": {
     width: 1472,
     height: 832,
     format: "image/webp",
@@ -729,7 +669,7 @@ export const IMAGE_METADATA = {
     desc_en: "Packaged palm cooking oil for acid value, moisture, vitamin A, and SNI certification testing",
     is_decorative: false
   },
-  "Minyak Goreng.webp": {
+  "images/products/Minyak Goreng.webp": {
     width: 1472,
     height: 832,
     format: "image/webp",
@@ -739,17 +679,17 @@ export const IMAGE_METADATA = {
     desc_en: "Edible cooking oil products for purity analysis and food consumption safety assurance",
     is_decorative: false
   },
-  "NIB.jpeg": {
+  "images/brand/NIB.webp": {
     width: 1040,
     height: 1472,
-    format: "image/jpeg",
+    format: "image/webp",
     alt_id: "Dokumen Nomor Induk Berusaha PT PENILAI STANDAR UJI",
     alt_en: "Business Identification Number (NIB) PT PENILAI STANDAR UJI",
     desc_id: "Salinan dokumen resmi Nomor Induk Berusaha (NIB) PT PENILAI STANDAR UJI sebagai legalitas operasional",
     desc_en: "Official copy of the Business Identification Number (NIB) document for PT PENILAI STANDAR UJI",
     is_decorative: false
   },
-  "_pelatihan.webp": {
+  "images/services/_pelatihan.webp": {
     width: 1280,
     height: 853,
     format: "image/webp",
@@ -759,7 +699,7 @@ export const IMAGE_METADATA = {
     desc_en: "Training session and quality management personnel competency development by PSU Training Institution",
     is_decorative: false
   },
-  "sistem_manajemen_mutu.webp": {
+  "images/services/sistem_manajemen_mutu.webp": {
     width: 1280,
     height: 853,
     format: "image/webp",
@@ -769,7 +709,7 @@ export const IMAGE_METADATA = {
     desc_en: "Assessment and certification services for ISO 9001, ISO 14001, and ISO 22000 quality management systems",
     is_decorative: false
   },
-  "Stainless.webp": {
+  "images/sectors/Stainless.webp": {
     width: 2752,
     height: 1536,
     format: "image/webp",
@@ -779,17 +719,17 @@ export const IMAGE_METADATA = {
     desc_en: "Stainless steel metallic materials for chemical composition and mechanical strength SNI testing",
     is_decorative: false
   },
-  "vis-misi-2026.jpeg": {
+  "images/banners/vis-misi-2026.webp": {
     width: 1040,
     height: 1472,
-    format: "image/jpeg",
+    format: "image/webp",
     alt_id: "Tim bekerja sama dalam diskusi Visi Misi PT PSU",
     alt_en: "Team collaborating in PT PSU Vision and Mission discussion",
     desc_id: "Foto representasi tim manajemen dan staf PT Penilai Standar Uji dalam perumusan visi dan misi perusahaan tahun 2026",
     desc_en: "Management and personnel photo representing the formulation of the company's 2026 vision and mission",
     is_decorative: false
   },
-  "vision-mission-team.webp": {
+  "images/banners/vision-mission-team.webp": {
     width: 1920,
     height: 1080,
     format: "image/webp",
@@ -807,7 +747,8 @@ export const IMAGE_METADATA = {
 export function getImageMetadata(fileName, lang = "id") {
   if (!fileName) return null;
   const cleanName = fileName.replace(/^\//, "");
-  const meta = IMAGE_METADATA[cleanName];
+  const baseName = cleanName.split("/").pop();
+  const meta = IMAGE_METADATA[cleanName] || IMAGE_METADATA[baseName] || Object.entries(IMAGE_METADATA).find(([k]) => k.endsWith("/" + baseName))?.[1];
   if (!meta) {
     return {
       alt: cleanName.replace(/\.[^/.]+$/, "").replace(/[-_]/g, " "),
@@ -834,7 +775,8 @@ export function getImageMetadata(fileName, lang = "id") {
 export function buildImageObjectSchema(fileName, customCaption = null, baseUrl = BASE_SITE_URL) {
   if (!fileName) return null;
   const cleanName = fileName.replace(/^\//, "");
-  const meta = IMAGE_METADATA[cleanName];
+  const baseName = cleanName.split("/").pop();
+  const meta = IMAGE_METADATA[cleanName] || IMAGE_METADATA[baseName] || Object.entries(IMAGE_METADATA).find(([k]) => k.endsWith("/" + baseName))?.[1];
   const url = `${baseUrl}/${encodeURIComponent(cleanName).replace(/%2F/g, "/")}`;
   
   return {
