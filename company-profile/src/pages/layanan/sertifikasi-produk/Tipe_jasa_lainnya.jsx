@@ -1,4 +1,5 @@
 import PageHeader from "../../../components/PageHeader";
+import SeoHead from "../../../components/SeoHead";
 import LocalizedText from "../../../components/LocalizedText";
 import { useLanguage } from "../../../context/useLanguage";
 import "./Tipe_jasa_lainnya.css";
@@ -149,7 +150,7 @@ function StageCard({ step, phase }) {
             <figure className="tipe-jasa-lainnya__sppt-figure">
               <img
                 className="tipe-jasa-lainnya__sppt-image"
-                src={`${import.meta.env.BASE_URL}images/brand/SPPT_SNI_Diterbitkan_BSN.webp`}
+                src={`${import.meta.env.BASE_URL}images/brand/sppt-sni-diterbitkan-bsn.webp`}
                 alt={t(
                   "SPPT SNI (Surat Persetujuan Penggunaan Tanda SNI) diterbitkan oleh BSN, bukan oleh LSPro PT. PSU.",
                 )}
@@ -164,12 +165,33 @@ function StageCard({ step, phase }) {
 }
 
 export default function TipeJasaLainnya() {
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
 
   return (
     <>
+      <SeoHead
+        title={lang === "en" ? "Other Services Certification Process" : "Proses Sertifikasi Tipe Jasa Lainnya"}
+        description={
+          lang === "en"
+            ? "11-stage service sector SNI conformity certification workflow (Stages 01-07 by LSPro PSU and Stages 08-11 SPPT SNI via BSN BangBeni)."
+            : "Panduan 11 tahapan alur proses sertifikasi jasa sektor layanan (LSPro PSU dan penerbitan SPPT SNI melalui sistem BangBeni BSN)."
+        }
+        canonical="/layanan/sertif-produk/tipe-jasa-lainnya"
+        type="service"
+        breadcrumbs={[
+          { label: "Layanan", href: "/lspro" },
+          { label: "Lembaga Sertifikasi Produk", href: "/lspro" },
+          { label: "Tipe Jasa Lainnya", href: "/layanan/sertif-produk/tipe-jasa-lainnya" },
+        ]}
+        serviceData={{
+          name: lang === "en" ? "Other Services Certification Process" : "Proses Sertifikasi Tipe Jasa Lainnya",
+          serviceType: "Service Sector SNI Certification Scheme",
+        }}
+        primaryImage="/images/workflows/alur-sertifikasi-layanan-pt-psu.webp"
+        lang={lang}
+      />
       <PageHeader
-        title="Tipe Jasa Lainnya"
+                title="Tipe Jasa Lainnya"
         breadcrumbs={[
           { label: "Layanan" },
           { label: "Lembaga Sertifikasi Produk" },
@@ -199,14 +221,14 @@ export default function TipeJasaLainnya() {
             <figure className="tipe-jasa-lainnya__diagram-figure">
               <a
                 className="tipe-jasa-lainnya__diagram-link"
-                href={`${import.meta.env.BASE_URL}images/workflows/Alur_Sertifikasi_Layanan_PT_PSU.webp`}
+                href={`${import.meta.env.BASE_URL}images/workflows/alur-sertifikasi-layanan-pt-psu.webp`}
                 target="_blank"
                 rel="noreferrer"
                 aria-label={t("Buka diagram alur sertifikasi layanan ukuran penuh di tab baru")}
               >
                 <img
                   className="tipe-jasa-lainnya__diagram-image"
-                  src={`${import.meta.env.BASE_URL}images/workflows/Alur_Sertifikasi_Layanan_PT_PSU.webp`}
+                  src={`${import.meta.env.BASE_URL}images/workflows/alur-sertifikasi-layanan-pt-psu.webp`}
                   alt={t(
                     "Diagram Alur Proses Service Certification di LSPro PT. PSU dan Proses di BSN (BangBeni)",
                   )}

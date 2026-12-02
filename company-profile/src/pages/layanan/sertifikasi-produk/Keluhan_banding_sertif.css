@@ -126,7 +126,7 @@
   margin: 8px 0 0;
   color: var(--service-text);
   line-height: 1.7;
-  text-align: left;
+  text-align: justify;
 }
 
 .keluhan-banding__commitment {
@@ -134,7 +134,7 @@
   color: var(--service-text);
   font-size: 1rem;
   line-height: 1.75;
-  text-align: left;
+  text-align: justify;
 }
 
 .keluhan-banding__contact-details {
@@ -174,7 +174,7 @@
   font-size: 0.98rem;
   line-height: 1.55;
   overflow-wrap: anywhere;
-  text-align: left;
+  text-align: justify;
 }
 
 .keluhan-banding__contact-details strong {

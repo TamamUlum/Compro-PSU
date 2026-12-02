@@ -1,6 +1,8 @@
 import PageHeader from "../../../components/PageHeader";
+import SeoHead from "../../../components/SeoHead";
 import "./Hak_kewajiban_klien_sertif.css";
 import LocalizedText from "../../../components/LocalizedText";
+import { useLanguage } from "../../../context/useLanguage";
 
 const hakKlien = [
   "Memperoleh layanan sertifikasi produk secara profesional, objektif, tidak diskriminatif, dan tidak berpihak sesuai persyaratan yang berlaku.",
@@ -38,13 +40,36 @@ function DaftarKetentuan({ items }) {
 }
 
 export default function Hakkewajibankliensertif() {
+  const { lang } = useLanguage();
+
   return (
     <>
+      <SeoHead
+        title={lang === "en" ? "Client Rights & Obligations (LSPro)" : "Hak dan Kewajiban Klien Sertifikasi Produk"}
+        description={
+          lang === "en"
+            ? "Official rights and obligations of applicants and certified product holders (SPPT-SNI) under LSPro PT Penilai Standar Uji."
+            : "Daftar hak dan kewajiban pemohon serta pemegang sertifikat kesesuaian produk SNI di LSPro PT Penilai Standar Uji (PSU)."
+        }
+        canonical="/layanan/sertif-produk/hak-kewajiban-klien"
+        type="service"
+        breadcrumbs={[
+          { label: "Layanan", href: "/lspro" },
+          { label: "Lembaga Sertifikasi Produk", href: "/lspro" },
+          { label: "Hak dan Kewajiban Klien", href: "/layanan/sertif-produk/hak-kewajiban-klien" },
+        ]}
+        serviceData={{
+          name: lang === "en" ? "Client Rights & Obligations (LSPro)" : "Hak dan Kewajiban Klien LSPro",
+          serviceType: "Product Certification Client Terms",
+        }}
+        primaryImage="/images/services/lspro.webp"
+        lang={lang}
+      />
       <PageHeader
-        title="Hak dan Kewajiban Klien"
+                title="Hak dan Kewajiban Klien"
         breadcrumbs={[
           { label: "Layanan" },
-          { label: "Lembaga Sertifikasi Produk" },
+          { label: "Lembaga Sertifikasi Produk", href: "/lspro" },
           { label: "Hak dan Kewajiban Klien", href: "/layanan/sertif-produk/hak-kewajiban-klien" },
         ]}
       />

@@ -2,9 +2,12 @@ import "./Kontak.css";
 import PageHeader from "../components/PageHeader";
 import SeoHead from "../components/SeoHead";
 import { useLanguage } from "../context/useLanguage";
-
-const MAPS_LINK =
-  "https://maps.app.goo.gl/KAX2Pn4DxSPA5aiG6";
+import {
+  GOOGLE_MAPS_EMBED_URL,
+  GOOGLE_MAPS_READ_REVIEW_URL,
+  GOOGLE_MAPS_SHORT_URL,
+  GOOGLE_MAPS_WRITE_REVIEW_URL,
+} from "../data/seoSchemas";
 
 const iconProps = {
   viewBox: "0 0 24 24",
@@ -120,14 +123,19 @@ function ContactItem({ icon, label, children }) {
 }
 
 export default function Kontak() {
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
 
   return (
     <>
       <SeoHead
         title={t("Hubungi Kami")}
-        description="Hubungi PT PENILAI STANDAR UJI (PSU) untuk konsultasi sertifikasi produk SNI, pengujian laboratorium terakreditasi, dan kalibrasi alat ukur."
+        description={
+          lang === "en"
+            ? "Contact PT PENILAI STANDAR UJI (PSU) for SNI product certification, accredited laboratory testing, calibration, and management system certification consultations."
+            : "Hubungi PT PENILAI STANDAR UJI (PSU) untuk konsultasi sertifikasi produk SNI, pengujian laboratorium terakreditasi, kalibrasi, dan sertifikasi sistem manajemen."
+        }
         canonical="/kontak"
+        lang={lang}
         type="contact"
         breadcrumbs={[{ label: t("Hubungi Kami"), href: "/kontak" }]}
         primaryImage="/images/banners/banner-contact.webp"
@@ -166,8 +174,11 @@ export default function Kontak() {
                   <ContactItem icon={<PinIcon />} label="Alamat">
                     <p>
                       {t(
-                        "Jalan Cipinang Muara 1 No. 21 RT.006 / RW.03, Kel. Pondok Bambu, Kec. Duren Sawit, Jakarta Timur – 13430"
+                        "Jl. Cipinang Muara I No.21, RT.006/RW.3, Pd. Bambu, Kec. Duren Sawit, Kota Jakarta Timur, Daerah Khusus Ibukota Jakarta 13430"
                       )}
+                    </p>
+                    <p className="contact-item__plus-code">
+                      <strong>{t("Plus Code")}:</strong> QVCV+H6 Pd. Bambu, Kota Jakarta Timur, Daerah Khusus Ibukota Jakarta
                     </p>
                   </ContactItem>
 
@@ -184,7 +195,7 @@ export default function Kontak() {
                       <a
                         href="https://wa.me/6281908344114"
                         target="_blank"
-                        rel="noreferrer"
+                        rel="noopener noreferrer"
                       >
                         +62 819-0834-4114
                       </a>
@@ -193,7 +204,7 @@ export default function Kontak() {
 
                   <ContactItem icon={<PhoneIcon />} label="Telepon">
                     <p>
-                      <a href="tel:0218602367">021 – 8602367</a>
+                      <a href="tel:+6281908344114">0819-0834-4114</a>
                     </p>
                   </ContactItem>
 
@@ -202,7 +213,7 @@ export default function Kontak() {
                       <a
                         href="https://instagram.com/penilaistandaruji"
                         target="_blank"
-                        rel="noreferrer"
+                        rel="noopener noreferrer"
                       >
                         @penilaistandaruji
                       </a>
@@ -211,30 +222,51 @@ export default function Kontak() {
 
                   <ContactItem icon={<ClockIcon />} label="Jam Kerja">
                     <p>
-                      {t("Senin – Jumat")}
+                      {t("Senin – Sabtu")}: 09.00 – 17.00 WIB
                       <br />
-                      09.00 – 17.00 WIB
+                      {t("Minggu")}: {lang === "en" ? "Closed" : "Tutup"}
                     </p>
                   </ContactItem>
                 </ul>
 
-                <a
-                  className="contact-maps-button"
-                  href={MAPS_LINK}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  <PinIcon />
-                  <span>{t("Buka di Google Maps")}</span>
-                </a>
+                <div className="contact-maps-actions">
+                  <a
+                    className="contact-maps-button"
+                    href={GOOGLE_MAPS_SHORT_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <PinIcon />
+                    <span>{t("Buka di Google Maps")}</span>
+                  </a>
+
+                  <div className="contact-review-links">
+                    <a
+                      className="contact-review-link"
+                      href={GOOGLE_MAPS_READ_REVIEW_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {t("Lihat Ulasan Google")}
+                    </a>
+                    <a
+                      className="contact-review-link"
+                      href={GOOGLE_MAPS_WRITE_REVIEW_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {t("Beri Ulasan Google")}
+                    </a>
+                  </div>
+                </div>
               </div>
 
               <div className="map-container">
                 <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.2658698346027!2d106.89303129999999!3d-6.228636600000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f343bb14576b%3A0x475a1b2302f2980d!2sPT.%20Penilai%20Standar%20Nasional%20(PSN)!5e0!3m2!1sid!2sid!4v1791116230106!5m2!1sid!2sid"
+                  src={GOOGLE_MAPS_EMBED_URL}
                   allowFullScreen=""
                   loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
+                  referrerPolicy="strict-origin-when-cross-origin"
                   title={t("Lokasi PT PENILAI STANDAR UJI")}
                 ></iframe>
               </div>

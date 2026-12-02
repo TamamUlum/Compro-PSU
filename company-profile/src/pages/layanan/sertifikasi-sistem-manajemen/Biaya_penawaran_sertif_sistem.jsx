@@ -1,5 +1,6 @@
 import { Link, useLocation } from "react-router-dom";
 import PageHeader from "../../../components/PageHeader";
+import SeoHead from "../../../components/SeoHead";
 import "./Biaya_penawaran_sertif_sistem.css";
 import LocalizedText from "../../../components/LocalizedText";
 import { useLanguage } from "../../../context/useLanguage";
@@ -90,7 +91,29 @@ export default function Biayapenawaransertifsistem() {
 
   return (
     <>
+      <SeoHead
+        title={lang === "en" ? "Management System Certification Fees & Quotation" : "Biaya dan Penawaran Sertifikasi Sistem Manajemen"}
+        description={
+          lang === "en"
+            ? "Transparent ISO certification fee calculation based on FTE headcount, risk category, multisite IAF MD 1, and integrated audit man-days IAF MD 5."
+            : "Dasar perhitungan biaya sertifikasi sistem manajemen LSSM PT Penilai Standar Uji berbasis IAF MD 5, jumlah personel efektif, dan kategori risiko."
+        }
+        canonical="/layanan/sertif-manajemen/biaya-sertif"
+        type="service"
+        breadcrumbs={[
+          { label: "Layanan", href: "/layanan/sertif-manajemen" },
+          { label: "Lembaga Sertifikasi Sistem Manajemen", href: "/layanan/sertif-manajemen" },
+          { label: "Biaya dan Penawaran Sertifikasi", href: "/layanan/sertif-manajemen/biaya-sertif" },
+        ]}
+        serviceData={{
+          name: lang === "en" ? "LSSM Certification Fees & Quotation" : "Biaya dan Penawaran Sertifikasi Sistem Manajemen",
+          serviceType: "Management System Certification Quotation",
+        }}
+        primaryImage="/images/services/sistem-manajemen-mutu.webp"
+        lang={lang}
+      />
       <PageHeader
+        headingAs="p"
         title="Biaya dan Penawaran Sertifikasi"
         breadcrumbs={[
           { label: "Layanan" },

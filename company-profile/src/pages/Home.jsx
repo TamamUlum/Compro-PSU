@@ -8,17 +8,17 @@ import { FALLBACK_ARTICLES } from "../data/articlesFallback";
 import "./Home.css";
 
 const BANNERS = [
-  "/images/banners/Logo_PSU_banner1.webp",
-  "/images/banners/Logo_PSU_banner2.webp",
-  "/images/banners/Logo_PSU_banner3.webp",
-  "/images/banners/Logo_PSU_banner4.webp",
-  "/images/banners/Logo_PSU_banner5.webp",
-  "/images/banners/Logo_PSU_banner6.webp",
+  "/images/banners/logo-psu-banner1.webp",
+  "/images/banners/logo-psu-banner2.webp",
+  "/images/banners/logo-psu-banner3.webp",
+  "/images/banners/logo-psu-banner4.webp",
+  "/images/banners/logo-psu-banner5.webp",
+  "/images/banners/logo-psu-banner6.webp",
 ];
 
 const SECTORS = [
   {
-    file: "images/sectors/1.pertanian.webp",
+    file: "images/sectors/1-pertanian.webp",
     id: "Pertanian dan Perkebunan",
     en: "Agriculture and Plantation",
     descId: "Pengujian dan sertifikasi komoditas hasil bumi untuk memastikan kualitas, keamanan, dan pemenuhan standar regulasi.",
@@ -26,7 +26,7 @@ const SECTORS = [
     link: "/pertanian",
   },
   {
-    file: "images/sectors/2.tanaman.webp",
+    file: "images/sectors/2-tanaman.webp",
     id: "Produk Tanaman",
     en: "Plant Products and Derivatives",
     descId: "Layanan penilaian kesesuaian untuk berbagai produk olahan nabati dan turunannya guna menjaga standar mutu.",
@@ -34,7 +34,7 @@ const SECTORS = [
     link: "/tanaman",
   },
   {
-    file: "images/sectors/4.kimia.webp",
+    file: "images/sectors/4-kimia.webp",
     id: "Bahan dan Produk Kimia",
     en: "Chemical Materials and Products",
     descId: "Pengujian parameter dan komposisi kimia pada bahan baku industri maupun produk akhir sesuai standar yang berlaku.",
@@ -42,7 +42,7 @@ const SECTORS = [
     link: "/kimia",
   },
   {
-    file: "images/sectors/Stainless.webp",
+    file: "images/sectors/stainless.webp",
     id: "Logam dan Produk Logam",
     en: "Metal and Metal Products",
     descId: "PT Penilai Standar Uji (PSU) menyediakan layanan pengujian dan sertifikasi produk logam untuk memastikan kualitas, keamanan, ketahanan, serta kesesuaiannya terhadap persyaratan Standar Nasional Indonesia (SNI).",
@@ -50,7 +50,7 @@ const SECTORS = [
     link: "/logam",
   },
   {
-    file: "images/sectors/Jasa_Lainnya.webp", 
+    file: "images/sectors/jasa-lainnya.webp", 
     id: "Jasa Lainnya",
     en: "Other Services",
     descId: "Layanan sertifikasi berbagai sektor jasa untuk meningkatkan kualitas pelayanan, kepercayaan masyarakat, dan daya saing usaha melalui penerapan standar nasional serta pengembangan ruang lingkup sertifikasi secara berkelanjutan.",
@@ -65,7 +65,7 @@ const MAIN_SERVICES = [
     en: "Product Certification Body (LSPro)",
     descId: "Penilaian kesesuaian dan sertifikasi produk berdasarkan standar serta skema sertifikasi yang berlaku.",
     descEn: "Conformity assessment and product certification based on applicable standards and certification schemes.",
-    file: "images/services/LSPro.webp",
+    file: "images/services/lspro.webp",
     link: "/lspro",
   },
   {
@@ -73,7 +73,7 @@ const MAIN_SERVICES = [
     en: "Testing Laboratory",
     descId: "Pelaksanaan pengujian untuk mendukung evaluasi karakteristik, mutu, keamanan, dan kesesuaian produk terhadap persyaratan teknis.",
     descEn: "Conducting tests to support the evaluation of characteristics, quality, safety, and product conformity to technical requirements.",
-    file: "images/services/lab_pengujian.webp",
+    file: "images/services/lab-pengujian.webp",
     link: "/layanan/penguji",
   },
   {
@@ -81,7 +81,7 @@ const MAIN_SERVICES = [
     en: "Calibration Laboratory",
     descId: "Layanan kalibrasi peralatan ukur untuk mendukung akurasi pengukuran dan ketertelusuran metrologi.",
     descEn: "Calibration services for measuring instruments to support measurement accuracy and metrological traceability.",
-    file: "images/services/lab_kalibrasi.webp",
+    file: "images/services/lab-kalibrasi.webp",
     link: "/layanan/kalibrasi",
   },
   {
@@ -89,7 +89,7 @@ const MAIN_SERVICES = [
     en: "Training Institution",
     descId: "Pelatihan teknis, sistem manajemen, standar, audit, dan peningkatan kompetensi personel sesuai kebutuhan organisasi.",
     descEn: "Technical training, management systems, standards, audits, and personnel competency enhancement according to organizational needs.",
-    file: "images/services/_pelatihan.webp",
+    file: "images/services/pelatihan.webp",
     link: "/layanan/pelatihan",
   },
   {
@@ -97,7 +97,7 @@ const MAIN_SERVICES = [
     en: "Quality Management System",
     descId: "Layanan audit, sertifikasi, evaluasi, serta pemeliharaan kepatuhan standar sistem manajemen mutu organisasi.",
     descEn: "Audit, certification, evaluation, and compliance maintenance services for organizational quality management systems.",
-    file: "images/services/sistem_manajemen_mutu.webp",
+    file: "images/services/sistem-manajemen-mutu.webp",
     link: "/layanan/sertif-manajemen",
   },
 ];
@@ -307,7 +307,7 @@ export default function Home() {
         }
         canonical="/"
         type="website"
-        primaryImage="/images/banners/Logo_PSU_banner1.webp"
+        primaryImage="/images/banners/logo-psu-banner1.webp"
         lang={lang}
       />
       <div className="home__hero">
@@ -324,7 +324,7 @@ export default function Home() {
         
         <div className="home__hero-inner">
           <div className="home__hero-text">
-            <span className="home__hero-subtitle">PT. PENILAI STANDAR UJI</span>
+            <h1 className="home__hero-subtitle">PT. PENILAI STANDAR UJI</h1>
             <p className="home__hero-desc">
               {lang === "en"
                 ? "Your trusted partner in conformity assessment, laboratory testing, and product certification. We empower industries to meet global standards with integrity and excellence."
@@ -421,7 +421,7 @@ export default function Home() {
                     onClick={handleCardClick}
                   >
                     <div className="main-services__card-content">
-                      <h4>{lang === "en" ? service.en : service.id}</h4>
+                      <h3>{lang === "en" ? service.en : service.id}</h3>
                       <p>{lang === "en" ? service.descEn : service.descId}</p>
                     </div>
                   </Link>
@@ -444,7 +444,7 @@ export default function Home() {
                     onClick={handleCardClick}
                   >
                     <div className="main-services__card-content">
-                      <h4>{lang === "en" ? service.en : service.id}</h4>
+                      <h3>{lang === "en" ? service.en : service.id}</h3>
                       <p>{lang === "en" ? service.descEn : service.descId}</p>
                     </div>
                   </Link>
@@ -594,18 +594,18 @@ export default function Home() {
         <div className="tracking-banner__bg-right"></div>
         
         <div className="tracking-banner__content">
-          <h3>
+          <h2>
             {lang === "en"
               ? "Want to Track Your Service Application Status?"
               : "Ingin Lacak Status Pengajuan Layanan Anda?"}
-          </h3>
+          </h2>
           <a 
-            href="#" 
+            href="https://silapp.penilaistandaruji.com/" 
             target="_blank" 
             rel="noopener noreferrer" 
             className="tracking-banner__btn"
           >
-            {("Klik Disini!")}
+            {lang === "en" ? "Click Here!" : "Klik Disini!"}
           </a>
         </div>
       </section>

@@ -9,7 +9,7 @@
 export const BASE_SITE_URL = "https://penilaistandaruji.com";
 
 export const IMAGE_METADATA = {
-  "images/sectors/1.pertanian.webp": {
+  "images/sectors/1-pertanian.webp": {
     width: 2752,
     height: 1536,
     format: "image/webp",
@@ -19,117 +19,117 @@ export const IMAGE_METADATA = {
     desc_en: "Agricultural and plantation commodities for quality testing and food product certification",
     is_decorative: false
   },
-  "images/products/1.webp": {
+  "images/products/pupuk-sp-36.webp": {
     width: 2048,
     height: 1152,
     format: "image/webp",
-    alt_id: "Suction Pump",
-    alt_en: "Suction Pump",
-    desc_id: "Peralatan medis suction pump untuk layanan kalibrasi ketertelusuran alat kesehatan",
-    desc_en: "Suction pump medical equipment for healthcare device calibration traceability services",
+    alt_id: "Pupuk Super Fosfat SP-36",
+    alt_en: "Super Phosphate SP-36 Fertilizer",
+    desc_id: "Produk Pupuk Super Fosfat SP-36 untuk layanan pengujian mutu dan sertifikasi SNI LSPro PT Penilai Standar Uji",
+    desc_en: "Super Phosphate SP-36 Fertilizer product for quality testing and SNI LSPro certification services",
     is_decorative: false
   },
-  "images/products/10.webp": {
+  "images/products/pupuk-urea-amonium-fosfat.webp": {
     width: 1599,
     height: 884,
     format: "image/webp",
-    alt_id: "Bed Pasien Elektrik",
-    alt_en: "Electric Patient Bed",
-    desc_id: "Tempat tidur pasien elektrik rumah sakit untuk pengujian keselamatan dan kalibrasi fungsi mekanikal elektrik",
-    desc_en: "Hospital electric patient bed for safety testing and electrical-mechanical function calibration",
+    alt_id: "Pupuk Urea Amonium Fosfat",
+    alt_en: "Urea Ammonium Phosphate Fertilizer",
+    desc_id: "Produk Pupuk Urea Amonium Fosfat untuk layanan pengujian mutu dan sertifikasi SNI LSPro PT Penilai Standar Uji",
+    desc_en: "Urea Ammonium Phosphate Fertilizer product for quality testing and SNI LSPro certification services",
     is_decorative: false
   },
-  "images/products/11.webp": {
+  "images/products/pupuk-tripel-super-fosfat-plus-zn.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
-    alt_id: "Dental Unit",
-    alt_en: "Dental Unit",
-    desc_id: "Peralatan dental unit kedokteran gigi untuk kalibrasi tekanan dan fungsi keselamatan operasional",
-    desc_en: "Dental unit equipment for pressure calibration and operational safety verification",
+    alt_id: "Pupuk Tripel Super Fosfat Plus-ZN",
+    alt_en: "Triple Super Phosphate Plus-ZN Fertilizer",
+    desc_id: "Produk Pupuk Tripel Super Fosfat Plus-ZN untuk layanan pengujian mutu dan sertifikasi SNI LSPro PT Penilai Standar Uji",
+    desc_en: "Triple Super Phosphate Plus-ZN Fertilizer product for quality testing and SNI LSPro certification services",
     is_decorative: false
   },
-  "images/products/12.webp": {
+  "images/products/pupuk-super-fosfat-tunggal.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
-    alt_id: "Electrocardiograph (ECG)",
-    alt_en: "Electrocardiograph (ECG)",
-    desc_id: "Instrumen elektrokardiograf (ECG/EKG) perekam aktivitas kelistrikan jantung untuk kalibrasi presisi sinyal medis",
-    desc_en: "Electrocardiograph (ECG) instrument for cardiac electrical activity recording and precision medical signal calibration",
+    alt_id: "Pupuk Super Fosfat Tunggal",
+    alt_en: "Single Super Phosphate Fertilizer",
+    desc_id: "Produk Pupuk Super Fosfat Tunggal untuk layanan pengujian mutu dan sertifikasi SNI LSPro PT Penilai Standar Uji",
+    desc_en: "Single Super Phosphate Fertilizer product for quality testing and SNI LSPro certification services",
     is_decorative: false
   },
-  "images/products/13.webp": {
+  "images/products/pupuk-dolomit.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
-    alt_id: "Electrosurgical Unit (ESU)",
-    alt_en: "Electrosurgical Unit (ESU)",
-    desc_id: "Perangkat bedah listrik Electrosurgical Unit untuk kalibrasi daya keluaran frekuensi tinggi dan keselamatan pasien",
-    desc_en: "Electrosurgical Unit (ESU) for high-frequency power output calibration and electrical safety",
+    alt_id: "Pupuk Dolomit",
+    alt_en: "Dolomite Fertilizer",
+    desc_id: "Produk Pupuk Dolomit untuk layanan pengujian mutu dan sertifikasi SNI LSPro PT Penilai Standar Uji",
+    desc_en: "Dolomite Fertilizer product for quality testing and SNI LSPro certification services",
     is_decorative: false
   },
-  "images/products/14.webp": {
+  "images/products/pupuk-borat.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
-    alt_id: "Fetal Doppler",
-    alt_en: "Fetal Doppler",
-    desc_id: "Alat pendeteksi detak jantung janin ultrasonik Fetal Doppler untuk kalibrasi sensitivitas sensor",
-    desc_en: "Fetal Doppler ultrasonic heart rate detector for sensor sensitivity calibration",
+    alt_id: "Pupuk Borat",
+    alt_en: "Borate Fertilizer",
+    desc_id: "Produk Pupuk Borat untuk layanan pengujian mutu dan sertifikasi SNI LSPro PT Penilai Standar Uji",
+    desc_en: "Borate Fertilizer product for quality testing and SNI LSPro certification services",
     is_decorative: false
   },
-  "images/products/15.webp": {
+  "images/products/pupuk-amonium-klorida.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
-    alt_id: "Lampu Operasi",
-    alt_en: "Surgical Operating Light",
-    desc_id: "Lampu penerangan ruang tindakan operasi bedah untuk kalibrasi intensitas lux pencahayaan medis",
-    desc_en: "Surgical operating theater light for lux illumination intensity calibration",
+    alt_id: "Pupuk Amonium Klorida",
+    alt_en: "Ammonium Chloride Fertilizer",
+    desc_id: "Produk Pupuk Amonium Klorida untuk layanan pengujian mutu dan sertifikasi SNI LSPro PT Penilai Standar Uji",
+    desc_en: "Ammonium Chloride Fertilizer product for quality testing and SNI LSPro certification services",
     is_decorative: false
   },
-  "images/products/16.webp": {
+  "images/products/pupuk-kiseret.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
-    alt_id: "Mesin Anestesi",
-    alt_en: "Anesthesia Machine",
-    desc_id: "Sistem mesin anestesi ruang operasi untuk kalibrasi konsentrasi gas dan volume ventilasi",
-    desc_en: "Operating theater anesthesia machine for gas concentration and ventilation volume calibration",
+    alt_id: "Pupuk Kiseret",
+    alt_en: "Kieserite Fertilizer",
+    desc_id: "Produk Pupuk Kiseret untuk layanan pengujian mutu dan sertifikasi SNI LSPro PT Penilai Standar Uji",
+    desc_en: "Kieserite Fertilizer product for quality testing and SNI LSPro certification services",
     is_decorative: false
   },
-  "images/products/17.webp": {
+  "images/products/pupuk-kalium-sulfat.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
-    alt_id: "Patient Monitor",
-    alt_en: "Patient Monitor",
-    desc_id: "Monitor tanda vital pasien multiparameter untuk kalibrasi akurasi parameter fisiologis pasien",
-    desc_en: "Multi-parameter patient vital signs monitor for physiological parameter accuracy calibration",
+    alt_id: "Pupuk Kalium Sulfat",
+    alt_en: "Potassium Sulfate Fertilizer",
+    desc_id: "Produk Pupuk Kalium Sulfat untuk layanan pengujian mutu dan sertifikasi SNI LSPro PT Penilai Standar Uji",
+    desc_en: "Potassium Sulfate Fertilizer product for quality testing and SNI LSPro certification services",
     is_decorative: false
   },
-  "images/products/18.webp": {
+  "images/products/pupuk-cair-haspramin.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
-    alt_id: "Pulse Oximeter",
-    alt_en: "Pulse Oximeter",
-    desc_id: "Alat pemantau saturasi oksigen darah perifer SpO2 Pulse Oximeter untuk kalibrasi keakuratan sensor fotometrik",
-    desc_en: "Pulse oximeter peripheral blood oxygen SpO2 monitor for photometric sensor accuracy calibration",
+    alt_id: "Pupuk Cair Hasil Samping Proses Asam Amino (Haspramin)",
+    alt_en: "Amino Acid Process By-product Liquid Fertilizer (Haspramin)",
+    desc_id: "Produk Pupuk Cair Hasil Samping Proses Asam Amino (Haspramin) untuk layanan pengujian mutu dan sertifikasi SNI LSPro PT Penilai Standar Uji",
+    desc_en: "Amino Acid Process By-product Liquid Fertilizer (Haspramin) for quality testing and SNI LSPro certification services",
     is_decorative: false
   },
-  "images/products/19.webp": {
+  "images/products/pupuk-super-fosfat-plus-zn.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
-    alt_id: "Sterilisator Kering",
-    alt_en: "Dry Heat Sterilizer",
-    desc_id: "Oven sterilisator panas kering alat medis untuk pengujian dan kalibrasi sebaran distribusi suhu termal",
-    desc_en: "Dry heat sterilizer for medical instruments thermal temperature distribution calibration",
+    alt_id: "Pupuk Super Fosfat Plus-ZN",
+    alt_en: "Super Phosphate Plus-ZN Fertilizer",
+    desc_id: "Produk Pupuk Super Fosfat Plus-ZN untuk layanan pengujian mutu dan sertifikasi SNI LSPro PT Penilai Standar Uji",
+    desc_en: "Super Phosphate Plus-ZN Fertilizer product for quality testing and SNI LSPro certification services",
     is_decorative: false
   },
-  "images/sectors/2.tanaman.webp": {
+  "images/sectors/2-tanaman.webp": {
     width: 2752,
     height: 1536,
     format: "image/webp",
@@ -139,107 +139,27 @@ export const IMAGE_METADATA = {
     desc_en: "Plant-derived and agricultural processed products for SNI quality conformity assessment",
     is_decorative: false
   },
-  "images/products/2.webp": {
+  "images/products/pupuk-fosfat-alam.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
-    alt_id: "Centrifuge",
-    alt_en: "Laboratory Centrifuge",
-    desc_id: "Alat sentrifugasi laboratorium klinis untuk kalibrasi kecepatan putar (RPM) dan waktu putar",
-    desc_en: "Clinical laboratory centrifuge for rotational speed (RPM) and timer calibration",
+    alt_id: "Pupuk Fosfat Alam untuk Pertanian",
+    alt_en: "Natural Phosphate Fertilizer for Agriculture",
+    desc_id: "Produk Pupuk Fosfat Alam untuk Pertanian untuk layanan pengujian mutu dan sertifikasi SNI LSPro PT Penilai Standar Uji",
+    desc_en: "Natural Phosphate Fertilizer for Agriculture product for quality testing and SNI LSPro certification services",
     is_decorative: false
   },
-  "20.webp": {
+  "images/products/pupuk-kalium-klorida.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
-    alt_id: "Ultrasonografi (USG)",
-    alt_en: "Ultrasonography (Ultrasound)",
-    desc_id: "Alat pencitraan ultrasonik USG medis untuk verifikasi keselamatan kelistrikan dan resolusi akustik",
-    desc_en: "Diagnostic medical ultrasound scanner for electrical safety and acoustic output verification",
+    alt_id: "Pupuk Kalium Klorida",
+    alt_en: "Potassium Chloride Fertilizer",
+    desc_id: "Produk Pupuk Kalium Klorida untuk layanan pengujian mutu dan sertifikasi SNI LSPro PT Penilai Standar Uji",
+    desc_en: "Potassium Chloride Fertilizer product for quality testing and SNI LSPro certification services",
     is_decorative: false
   },
-  "21.webp": {
-    width: 2400,
-    height: 1792,
-    format: "image/webp",
-    alt_id: "Ventilator",
-    alt_en: "Medical Ventilator",
-    desc_id: "Ventilator mekanik perawatan intensif paru-paru untuk kalibrasi akurasi volume tidal dan tekanan inspirasi",
-    desc_en: "Intensive care medical mechanical ventilator for tidal volume and inspiratory pressure calibration",
-    is_decorative: false
-  },
-  "22.webp": {
-    width: 2400,
-    height: 1792,
-    format: "image/webp",
-    alt_id: "Mesin Hemodialisis",
-    alt_en: "Hemodialysis Machine",
-    desc_id: "Mesin cuci darah hemodialisis untuk kalibrasi laju alir darah, konduktivitas dialisat, dan temperatur",
-    desc_en: "Hemodialysis machine for blood flow rate, dialysate conductivity, and temperature calibration",
-    is_decorative: false
-  },
-  "23.webp": {
-    width: 2400,
-    height: 1792,
-    format: "image/webp",
-    alt_id: "Treadmill Test",
-    alt_en: "Cardiac Stress Treadmill",
-    desc_id: "Alat uji beban jantung Treadmill Stress Test untuk kalibrasi kecepatan belt dan sudut kemiringan elevasi",
-    desc_en: "Cardiac stress treadmill test system for belt speed and elevation angle calibration",
-    is_decorative: false
-  },
-  "24.webp": {
-    width: 2400,
-    height: 1792,
-    format: "image/webp",
-    alt_id: "X-Ray Radiografi",
-    alt_en: "Radiographic X-Ray System",
-    desc_id: "Pesawat sinar-X radiografi diagnostik medis untuk pengujian kendali mutu dan keselamatan radiasi",
-    desc_en: "Diagnostic radiographic X-ray system for quality control testing and radiation safety verification",
-    is_decorative: false
-  },
-  "25.webp": {
-    width: 2400,
-    height: 1792,
-    format: "image/webp",
-    alt_id: "X-Ray Fluoroskopi",
-    alt_en: "Fluoroscopy X-Ray System",
-    desc_id: "Pesawat sinar-X fluoroskopi panduan citra bergerak medis untuk uji kesesuaian keluaran radiasi",
-    desc_en: "Fluoroscopic moving image X-ray machine for radiation dose output conformity testing",
-    is_decorative: false
-  },
-  "26.webp": {
-    width: 2400,
-    height: 1792,
-    format: "image/webp",
-    alt_id: "Dental X-Ray",
-    alt_en: "Dental Intraoral X-Ray",
-    desc_id: "Pesawat sinar-X dental intraoral radiologi gigi untuk kalibrasi waktu eksposi dan akurasi dosis radiasi",
-    desc_en: "Dental intraoral radiography system for exposure timer and radiation dose accuracy calibration",
-    is_decorative: false
-  },
-  "27.webp": {
-    width: 2400,
-    height: 1792,
-    format: "image/webp",
-    alt_id: "Panoramic Dental X-Ray",
-    alt_en: "Panoramic Dental X-Ray",
-    desc_id: "Pesawat radiografi panoramik sefalometrik gigi untuk kalibrasi tabung generator dan kolimasi berkas sinar-X",
-    desc_en: "Panoramic cephalometric dental X-ray system for X-ray tube and beam collimation calibration",
-    is_decorative: false
-  },
-  "images/products/3.webp": {
-    width: 2400,
-    height: 1792,
-    format: "image/webp",
-    alt_id: "Tensimeter (Sphygmomanometer)",
-    alt_en: "Sphygmomanometer (Blood Pressure Monitor)",
-    desc_id: "Sfigmomanometer pengukur tekanan darah digital/merkuri untuk kalibrasi akurasi tekanan milimeter air raksa (mmHg)",
-    desc_en: "Digital/mercury sphygmomanometer for blood pressure measurement accuracy calibration",
-    is_decorative: false
-  },
-  "images/sectors/4.kimia.webp": {
+  "images/sectors/4-kimia.webp": {
     width: 2752,
     height: 1536,
     format: "image/webp",
@@ -249,67 +169,67 @@ export const IMAGE_METADATA = {
     desc_en: "Laboratory glassware and chemical solutions for chemical composition and physical parameter testing",
     is_decorative: false
   },
-  "images/products/4.webp": {
+  "images/products/pupuk-tsp.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
-    alt_id: "Syringe Pump",
-    alt_en: "Infusion Syringe Pump",
-    desc_id: "Alat pompa syringe penyuntik obat cair presisi tinggi untuk kalibrasi laju aliran mikro per jam",
-    desc_en: "High-precision medical syringe infusion pump for micro-flow rate accuracy calibration",
+    alt_id: "Pupuk Tripel Super Fosfat/TSP",
+    alt_en: "Triple Super Phosphate (TSP) Fertilizer",
+    desc_id: "Produk Pupuk Tripel Super Fosfat/TSP untuk layanan pengujian mutu dan sertifikasi SNI LSPro PT Penilai Standar Uji",
+    desc_en: "Triple Super Phosphate (TSP) Fertilizer product for quality testing and SNI LSPro certification services",
     is_decorative: false
   },
-  "images/products/5.webp": {
+  "images/products/pupuk-npk-padat.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
-    alt_id: "Infusion Pump",
-    alt_en: "Intravenous Infusion Pump",
-    desc_id: "Pompa infus cairan intravena untuk kalibrasi akurasi volume tetesan dan sistem sensor oklusi",
-    desc_en: "Intravenous volumetric infusion pump for delivery rate and occlusion sensor calibration",
+    alt_id: "Pupuk NPK Padat",
+    alt_en: "Solid NPK Fertilizer",
+    desc_id: "Produk Pupuk NPK Padat untuk layanan pengujian mutu dan sertifikasi SNI LSPro PT Penilai Standar Uji",
+    desc_en: "Solid NPK Fertilizer product for quality testing and SNI LSPro certification services",
     is_decorative: false
   },
-  "images/products/6.webp": {
+  "images/products/pupuk-amonium-sulfat-za.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
-    alt_id: "Autoclave Medis",
-    alt_en: "Medical Steam Autoclave",
-    desc_id: "Alat sterilisasi uap bertekanan autoclave medis untuk kalibrasi sensor suhu dan tekanan sterilisasi",
-    desc_en: "Medical pressurized steam autoclave sterilizer for temperature and pressure sensor calibration",
+    alt_id: "Pupuk Amonium Sulfat (ZA)",
+    alt_en: "Ammonium Sulfate (ZA) Fertilizer",
+    desc_id: "Produk Pupuk Amonium Sulfat (ZA) untuk layanan pengujian mutu dan sertifikasi SNI LSPro PT Penilai Standar Uji",
+    desc_en: "Ammonium Sulfate (ZA) Fertilizer product for quality testing and SNI LSPro certification services",
     is_decorative: false
   },
-  "images/products/7.webp": {
+  "images/products/pupuk-urea.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
-    alt_id: "Infant Warmer",
-    alt_en: "Infant Radiant Warmer",
-    desc_id: "Penghangat bayi baru lahir Infant Warmer untuk kalibrasi radiasi termal pemanas dan alarm suhu",
-    desc_en: "Neonatal radiant infant warmer for thermal heat radiation and temperature alarm calibration",
+    alt_id: "Pupuk Urea",
+    alt_en: "Urea Fertilizer",
+    desc_id: "Produk Pupuk Urea untuk layanan pengujian mutu dan sertifikasi SNI LSPro PT Penilai Standar Uji",
+    desc_en: "Urea Fertilizer product for quality testing and SNI LSPro certification services",
     is_decorative: false
   },
-  "images/products/8.webp": {
+  "images/products/pupuk-map.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
-    alt_id: "Phototherapy Unit",
-    alt_en: "Neonatal Phototherapy Unit",
-    desc_id: "Lampu terapi sinar biru fototerapi bayi kuning (hiperbilirubinemia) untuk kalibrasi intensitas spektral radiansi",
-    desc_en: "Neonatal phototherapy blue light unit for spectral irradiance intensity calibration",
+    alt_id: "Pupuk Mono Amonium Fosfat (MAP)",
+    alt_en: "Mono Ammonium Phosphate (MAP) Fertilizer",
+    desc_id: "Produk Pupuk Mono Amonium Fosfat (MAP) untuk layanan pengujian mutu dan sertifikasi SNI LSPro PT Penilai Standar Uji",
+    desc_en: "Mono Ammonium Phosphate (MAP) Fertilizer product for quality testing and SNI LSPro certification services",
     is_decorative: false
   },
-  "images/products/9.webp": {
+  "images/products/pupuk-diamonium-fosfat.webp": {
     width: 2400,
     height: 1792,
     format: "image/webp",
-    alt_id: "Defibrillator",
-    alt_en: "Cardiac Defibrillator",
-    desc_id: "Alat kejut jantung defibrilator eksternal medis untuk kalibrasi energi pelepasan listrik joule",
-    desc_en: "External cardiac defibrillator for delivered electrical shock energy (Joules) calibration",
+    alt_id: "Pupuk Diamonium Fosfat",
+    alt_en: "Diammonium Phosphate Fertilizer",
+    desc_id: "Produk Pupuk Diamonium Fosfat untuk layanan pengujian mutu dan sertifikasi SNI LSPro PT Penilai Standar Uji",
+    desc_en: "Diammonium Phosphate Fertilizer product for quality testing and SNI LSPro certification services",
     is_decorative: false
   },
-  "images/brand/Akreditas LSPro.webp": {
+  "images/brand/akreditas-lspro.webp": {
     width: 1040,
     height: 1472,
     format: "image/webp",
@@ -319,7 +239,7 @@ export const IMAGE_METADATA = {
     desc_en: "Accreditation Certificate for Product Certification Body number LSPr-051-IDN issued by KAN",
     is_decorative: false
   },
-  "images/brand/Akreditas Pengujian.webp": {
+  "images/brand/akreditas-pengujian.webp": {
     width: 1040,
     height: 1472,
     format: "image/webp",
@@ -339,7 +259,7 @@ export const IMAGE_METADATA = {
     desc_en: "Workflow diagram of laboratory analysis from sample reception, testing preparation, to test report issuance",
     is_decorative: false
   },
-  "images/workflows/Alur_Proses_Kalibrasi.webp": {
+  "images/workflows/alur-proses-kalibrasi.webp": {
     width: 1200,
     height: 800,
     format: "image/webp",
@@ -349,7 +269,7 @@ export const IMAGE_METADATA = {
     desc_en: "Process flow diagram of measuring instrument calibration services from request review to calibration certificate issuance",
     is_decorative: false
   },
-  "images/workflows/Alur_Proses_Sertifikasi_Produk.webp": {
+  "images/workflows/alur-proses-sertifikasi-produk.webp": {
     width: 1200,
     height: 800,
     format: "image/webp",
@@ -369,7 +289,7 @@ export const IMAGE_METADATA = {
     desc_en: "Visual banner asset showing the operational office of PT Penilai Standar Uji",
     is_decorative: false
   },
-  "images/banners/Banner_Jasa.webp": {
+  "images/banners/banner-jasa.webp": {
     width: 1920,
     height: 600,
     format: "image/webp",
@@ -379,7 +299,7 @@ export const IMAGE_METADATA = {
     desc_en: "Visual representation banner for conformity assessment and certification across diverse service sectors",
     is_decorative: false
   },
-  "images/products/Beras.webp": {
+  "images/products/beras.webp": {
     width: 1472,
     height: 832,
     format: "image/webp",
@@ -389,7 +309,7 @@ export const IMAGE_METADATA = {
     desc_en: "Selected agricultural rice grains for physical quality evaluation, milling degree, and SNI rice compliance testing",
     is_decorative: false
   },
-  "images/banners/bg_header.webp": {
+  "images/banners/bg-header.webp": {
     width: 1920,
     height: 400,
     format: "image/webp",
@@ -399,7 +319,7 @@ export const IMAGE_METADATA = {
     desc_en: "Decorative header background for navigation bar",
     is_decorative: true
   },
-  "images/products/Biji Kakao.webp": {
+  "images/products/biji-kakao.webp": {
     width: 1472,
     height: 832,
     format: "image/webp",
@@ -409,7 +329,7 @@ export const IMAGE_METADATA = {
     desc_en: "Fermented cocoa beans for moisture content analysis, physical quality evaluation, and SNI cocoa certification",
     is_decorative: false
   },
-  "images/products/Biji Kopi.webp": {
+  "images/products/biji-kopi.webp": {
     width: 1472,
     height: 832,
     format: "image/webp",
@@ -419,7 +339,7 @@ export const IMAGE_METADATA = {
     desc_en: "Roasted and green coffee beans for quality assessment, sensory evaluation, and SNI coffee certification",
     is_decorative: false
   },
-  "images/products/Biskuit.webp": {
+  "images/products/biskuit.webp": {
     width: 1472,
     height: 832,
     format: "image/webp",
@@ -429,7 +349,7 @@ export const IMAGE_METADATA = {
     desc_en: "Baked biscuit products for nutritional content, microbiological testing, and SNI biscuit certification",
     is_decorative: false
   },
-  "images/products/Cookware.webp": {
+  "images/products/cookware.webp": {
     width: 1472,
     height: 832,
     format: "image/webp",
@@ -439,7 +359,7 @@ export const IMAGE_METADATA = {
     desc_en: "Stainless steel metallic cookware utensils for heavy metal migration testing and SNI certification",
     is_decorative: false
   },
-  "favicon.png": {
+  "images/brand/favicon.png": {
     width: 512,
     height: 512,
     format: "image/webp",
@@ -469,7 +389,7 @@ export const IMAGE_METADATA = {
     desc_en: "Indonesian language interface selector flag icon",
     is_decorative: false
   },
-  "images/products/Flatware.webp": {
+  "images/products/flatware.webp": {
     width: 1472,
     height: 832,
     format: "image/webp",
@@ -479,7 +399,7 @@ export const IMAGE_METADATA = {
     desc_en: "Stainless steel flatware spoons and forks cutlery for durability and food contact safety testing",
     is_decorative: false
   },
-  "images/products/Foodtray.webp": {
+  "images/products/foodtray.webp": {
     width: 1472,
     height: 832,
     format: "image/webp",
@@ -489,7 +409,7 @@ export const IMAGE_METADATA = {
     desc_en: "Stainless steel food tray container for corrosion resistance and food contact compliance testing",
     is_decorative: false
   },
-  "images/products/Gula kristal.webp": {
+  "images/products/gula-kristal.webp": {
     width: 1472,
     height: 832,
     format: "image/webp",
@@ -499,7 +419,7 @@ export const IMAGE_METADATA = {
     desc_en: "Refined crystal sugar for polarization value, grain size, and SNI sugar certification testing",
     is_decorative: false
   },
-  "images/sectors/Jasa_Lainnya.webp": {
+  "images/sectors/jasa-lainnya.webp": {
     width: 2752,
     height: 1536,
     format: "image/webp",
@@ -509,7 +429,7 @@ export const IMAGE_METADATA = {
     desc_en: "Representation of services sector certification activities for enhancing public service quality standards",
     is_decorative: false
   },
-  "images/products/Kakao Bubuk.webp": {
+  "images/products/kakao-bubuk.webp": {
     width: 1472,
     height: 832,
     format: "image/webp",
@@ -519,7 +439,7 @@ export const IMAGE_METADATA = {
     desc_en: "Processed cocoa powder for fineness analysis, fat content, and SNI cocoa powder testing",
     is_decorative: false
   },
-  "images/products/Kopi Gula Krimer.webp": {
+  "images/products/kopi-gula-krimer.webp": {
     width: 1472,
     height: 832,
     format: "image/webp",
@@ -529,7 +449,7 @@ export const IMAGE_METADATA = {
     desc_en: "Packaged 3-in-1 coffee with sugar and creamer for quality and safety certification testing",
     is_decorative: false
   },
-  "images/products/Kopi Instan.webp": {
+  "images/products/kopi-instan.webp": {
     width: 1472,
     height: 832,
     format: "image/webp",
@@ -539,7 +459,7 @@ export const IMAGE_METADATA = {
     desc_en: "Instant soluble coffee powder for caffeine content, moisture, and SNI coffee certification",
     is_decorative: false
   },
-  "images/products/kopi sangrai dan kopi bubuk.webp": {
+  "images/products/kopi-sangrai-dan-kopi-bubuk.webp": {
     width: 1472,
     height: 832,
     format: "image/webp",
@@ -549,7 +469,7 @@ export const IMAGE_METADATA = {
     desc_en: "Roasted coffee beans and ground coffee powder for sensory profiling and contaminant testing",
     is_decorative: false
   },
-  "images/services/lab_kalibrasi.webp": {
+  "images/services/lab-kalibrasi.webp": {
     width: 1280,
     height: 853,
     format: "image/webp",
@@ -559,7 +479,7 @@ export const IMAGE_METADATA = {
     desc_en: "Precision measuring instrument and medical equipment calibration laboratory of PT Penilai Standar Uji",
     is_decorative: false
   },
-  "images/services/lab_pengujian.webp": {
+  "images/services/lab-pengujian.webp": {
     width: 1280,
     height: 853,
     format: "image/webp",
@@ -569,7 +489,7 @@ export const IMAGE_METADATA = {
     desc_en: "Laboratory testing activities for product and chemical sample analysis at PT Penilai Standar Uji",
     is_decorative: false
   },
-  "images/brand/Logo_PSU.webp": {
+  "images/brand/logo-psu-kotak.webp": {
     width: 512,
     height: 512,
     format: "image/webp",
@@ -579,7 +499,7 @@ export const IMAGE_METADATA = {
     desc_en: "Official corporate logo of PT PENILAI STANDAR UJI (PSU)",
     is_decorative: false
   },
-  "images/brand/Logo_PSU1.webp": {
+  "images/brand/logo-psu-lanscape.webp": {
     width: 512,
     height: 512,
     format: "image/webp",
@@ -589,7 +509,7 @@ export const IMAGE_METADATA = {
     desc_en: "Horizontal navigation logo variant of PT PENILAI STANDAR UJI for website header",
     is_decorative: false
   },
-  "images/banners/Logo_PSU_banner1.webp": {
+  "images/banners/logo-psu-banner1.webp": {
     width: 1920,
     height: 800,
     format: "image/webp",
@@ -599,7 +519,7 @@ export const IMAGE_METADATA = {
     desc_en: "Main banner featuring the operational headquarters and professionals of PT PSU",
     is_decorative: false
   },
-  "images/banners/Logo_PSU_banner2.webp": {
+  "images/banners/logo-psu-banner2.webp": {
     width: 1920,
     height: 800,
     format: "image/webp",
@@ -609,7 +529,7 @@ export const IMAGE_METADATA = {
     desc_en: "Operational banner illustrating quality auditors conducting technical surveillance and conformity verification",
     is_decorative: false
   },
-  "images/banners/Logo_PSU_banner3.webp": {
+  "images/banners/logo-psu-banner3.webp": {
     width: 1920,
     height: 800,
     format: "image/webp",
@@ -619,7 +539,7 @@ export const IMAGE_METADATA = {
     desc_en: "Banner of analytical instruments in accredited food and environmental testing laboratory",
     is_decorative: false
   },
-  "images/banners/Logo_PSU_banner4.webp": {
+  "images/banners/logo-psu-banner4.webp": {
     width: 1920,
     height: 800,
     format: "image/webp",
@@ -629,7 +549,7 @@ export const IMAGE_METADATA = {
     desc_en: "Banner depicting human resource training in management systems and standard auditing",
     is_decorative: false
   },
-  "images/banners/Logo_PSU_banner5.webp": {
+  "images/banners/logo-psu-banner5.webp": {
     width: 1920,
     height: 800,
     format: "image/webp",
@@ -639,7 +559,7 @@ export const IMAGE_METADATA = {
     desc_en: "Metrology technician performing calibration for industrial precision measuring instruments",
     is_decorative: false
   },
-  "images/banners/Logo_PSU_banner6.webp": {
+  "images/banners/logo-psu-banner6.webp": {
     width: 1920,
     height: 800,
     format: "image/webp",
@@ -649,7 +569,7 @@ export const IMAGE_METADATA = {
     desc_en: "Conformity assessment and testing banner for industrial cookware, flatware, and food trays",
     is_decorative: false
   },
-  "images/services/LSPro.webp": {
+  "images/services/lspro.webp": {
     width: 1280,
     height: 853,
     format: "image/webp",
@@ -659,7 +579,7 @@ export const IMAGE_METADATA = {
     desc_en: "Product Certification Body LSPro services of PT Penilai Standar Uji for SNI conformity certification",
     is_decorative: false
   },
-  "images/products/Minyak Goreng Sawit.webp": {
+  "images/products/minyak-goreng-sawit.webp": {
     width: 1472,
     height: 832,
     format: "image/webp",
@@ -669,7 +589,7 @@ export const IMAGE_METADATA = {
     desc_en: "Packaged palm cooking oil for acid value, moisture, vitamin A, and SNI certification testing",
     is_decorative: false
   },
-  "images/products/Minyak Goreng.webp": {
+  "images/products/minyak-goreng.webp": {
     width: 1472,
     height: 832,
     format: "image/webp",
@@ -679,7 +599,7 @@ export const IMAGE_METADATA = {
     desc_en: "Edible cooking oil products for purity analysis and food consumption safety assurance",
     is_decorative: false
   },
-  "images/brand/NIB.webp": {
+  "images/brand/nib.webp": {
     width: 1040,
     height: 1472,
     format: "image/webp",
@@ -689,7 +609,7 @@ export const IMAGE_METADATA = {
     desc_en: "Official copy of the Business Identification Number (NIB) document for PT PENILAI STANDAR UJI",
     is_decorative: false
   },
-  "images/services/_pelatihan.webp": {
+  "images/services/pelatihan.webp": {
     width: 1280,
     height: 853,
     format: "image/webp",
@@ -699,7 +619,7 @@ export const IMAGE_METADATA = {
     desc_en: "Training session and quality management personnel competency development by PSU Training Institution",
     is_decorative: false
   },
-  "images/services/sistem_manajemen_mutu.webp": {
+  "images/services/sistem-manajemen-mutu.webp": {
     width: 1280,
     height: 853,
     format: "image/webp",
@@ -709,7 +629,7 @@ export const IMAGE_METADATA = {
     desc_en: "Assessment and certification services for ISO 9001, ISO 14001, and ISO 22000 quality management systems",
     is_decorative: false
   },
-  "images/sectors/Stainless.webp": {
+  "images/sectors/stainless.webp": {
     width: 2752,
     height: 1536,
     format: "image/webp",

@@ -1,5 +1,6 @@
 import { Link, useLocation } from "react-router-dom";
 import PageHeader from "../../../components/PageHeader";
+import SeoHead from "../../../components/SeoHead";
 import "./Proses_sertif_sistem.css";
 import LocalizedText from "../../../components/LocalizedText";
 import { useLanguage } from "../../../context/useLanguage";
@@ -96,7 +97,29 @@ export default function Prosessertifsistem() {
 
   return (
     <>
+      <SeoHead
+        title={lang === "en" ? "Management System Certification Process" : "Proses Sertifikasi Sistem Manajemen (ISO/IEC 17021-1)"}
+        description={
+          lang === "en"
+            ? "Systematic audit stages from application review, Stage 1 document audit, Stage 2 on-site audit, certification decision, to 3-year surveillance."
+            : "Tahapan proses sertifikasi sistem manajemen LSSM PT Penilai Standar Uji mulai dari permohonan, Audit Tahap 1, Audit Tahap 2, keputusan, hingga surveilen 3 tahun."
+        }
+        canonical="/layanan/sertif-manajemen/proses-sertifikasi"
+        type="service"
+        breadcrumbs={[
+          { label: "Layanan", href: "/layanan/sertif-manajemen" },
+          { label: "Lembaga Sertifikasi Sistem Manajemen", href: "/layanan/sertif-manajemen" },
+          { label: "Proses Sertifikasi", href: "/layanan/sertif-manajemen/proses-sertifikasi" },
+        ]}
+        serviceData={{
+          name: lang === "en" ? "Management System Certification Process" : "Proses Sertifikasi Sistem Manajemen",
+          serviceType: "ISO/IEC 17021-1 Certification Process",
+        }}
+        primaryImage="/images/services/sistem-manajemen-mutu.webp"
+        lang={lang}
+      />
       <PageHeader
+        headingAs="p"
         title="Proses Sertifikasi"
         breadcrumbs={[
           { label: "Layanan" },

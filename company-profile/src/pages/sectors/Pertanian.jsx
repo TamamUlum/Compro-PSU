@@ -11,7 +11,7 @@ const COMMODITIES = [
     slug: "beras",
     id: "Beras",
     en: "Rice",
-    image: "/images/products/Beras.webp",
+    image: "/images/products/beras.webp",
     descId: "Rasakan keaslian bulir beras pilihan yang ditanam dengan penuh dedikasi oleh petani lokal. Pulen, harum, dan kaya nutrisi untuk sajian istimewa keluarga Anda.",
     descEn: "Experience the authenticity of selected rice grains grown with dedication by local farmers. Fluffy, fragrant, and rich in nutrients for your family's special meals.",
   },
@@ -19,7 +19,7 @@ const COMMODITIES = [
     slug: "biji-kakao",
     id: "Biji Kakao",
     en: "Cocoa Beans",
-    image: "/images/products/Biji Kakao.webp",
+    image: "/images/products/biji-kakao.webp",
     descId: "Ekstrak cita rasa cokelat sejati dari biji kakao hasil fermentasi sempurna. Menghadirkan aroma pekat dan kualitas premium untuk mahakarya kuliner Anda.",
     descEn: "Extract the true chocolate flavor from perfectly fermented cocoa beans. Delivering a rich aroma and premium quality for your culinary masterpieces.",
   },
@@ -27,7 +27,7 @@ const COMMODITIES = [
     slug: "biji-kopi",
     id: "Biji Kopi",
     en: "Coffee Beans",
-    image: "/images/products/Biji Kopi.webp",
+    image: "/images/products/biji-kopi.webp",
     descId: "Bangkitkan semangat dengan seduhan biji kopi nusantara. Dipanen dari dataran tinggi terbaik, menyimpan profil rasa yang khas dan aroma yang tak terlupakan.",
     descEn: "Awaken your spirit with a brew of archipelago coffee beans. Harvested from the best highlands, retaining a distinct flavor profile and unforgettable aroma.",
   }
@@ -62,11 +62,15 @@ export default function Pertanian() {
     <section className="sector-detail-page">
       <SeoHead
         title={title}
-        description="Layanan pengujian dan sertifikasi SNI komoditas pertanian dan perkebunan (beras, biji kakao, biji kopi) oleh PT Penilai Standar Uji."
+        description={
+          lang === "en"
+            ? "SNI testing and product certification services for agriculture and plantation commodities (rice, cocoa beans, coffee beans) by PT Penilai Standar Uji."
+            : "Layanan pengujian dan sertifikasi SNI komoditas pertanian dan perkebunan (beras, biji kakao, biji kopi) oleh PT Penilai Standar Uji."
+        }
         canonical="/pertanian"
         type="service"
         breadcrumbs={[{ label: title, href: "/pertanian" }]}
-        primaryImage="/images/sectors/1.pertanian.webp"
+        primaryImage="/images/sectors/1-pertanian.webp"
         lang={lang}
       />
       <PageHeader

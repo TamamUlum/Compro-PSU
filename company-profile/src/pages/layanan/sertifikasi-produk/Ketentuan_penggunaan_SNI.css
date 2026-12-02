@@ -54,7 +54,7 @@
   color: #4c5b70;
   font-size: var(--content-font-size, 0.95rem);
   line-height: var(--content-line-height, 1.7);
-  text-align: left;
+  text-align: justify;
 }
 
 .ketentuan-sni__document {
@@ -144,6 +144,6 @@
   }
 
   .ketentuan-sni__content>p {
-    text-align: left;
+    text-align: justify;
   }
 }

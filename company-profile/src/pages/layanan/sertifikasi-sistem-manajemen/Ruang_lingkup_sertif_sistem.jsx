@@ -1,5 +1,6 @@
 import { Link, useLocation } from "react-router-dom";
 import PageHeader from "../../../components/PageHeader";
+import SeoHead from "../../../components/SeoHead";
 import "./Ruang_lingkup_sertif_sistem.css";
 import LocalizedText from "../../../components/LocalizedText";
 import { useLanguage } from "../../../context/useLanguage";
@@ -80,7 +81,29 @@ export default function Ruanglingkupsertifsistem() {
 
   return (
     <>
+      <SeoHead
+        title={lang === "en" ? "Management System Certification Scope (LSSM)" : "Ruang Lingkup Sertifikasi Sistem Manajemen (LSSM)"}
+        description={
+          lang === "en"
+            ? "Audit and certification scopes at LSSM PT Penilai Standar Uji including ISO 9001:2015, ISO 14001:2015, ISO 22000:2018, ISO 45001:2018, and ISO/IEC 27001:2022."
+            : "Cakupan layanan sertifikasi sistem manajemen LSSM PT Penilai Standar Uji meliputi ISO 9001:2015, ISO 14001:2015, ISO 22000:2018, ISO 45001:2018, dan ISO/IEC 27001:2022."
+        }
+        canonical="/layanan/sertif-manajemen/ruang-lingkup"
+        type="service"
+        breadcrumbs={[
+          { label: "Layanan", href: "/layanan/sertif-manajemen" },
+          { label: "Lembaga Sertifikasi Sistem Manajemen", href: "/layanan/sertif-manajemen" },
+          { label: "Ruang Lingkup", href: "/layanan/sertif-manajemen/ruang-lingkup" },
+        ]}
+        serviceData={{
+          name: lang === "en" ? "Management System Certification Scope" : "Ruang Lingkup Sertifikasi Sistem Manajemen",
+          serviceType: "Management System Certification Scope",
+        }}
+        primaryImage="/images/services/sistem-manajemen-mutu.webp"
+        lang={lang}
+      />
       <PageHeader
+        headingAs="p"
         title="Ruang Lingkup"
         breadcrumbs={[
           { label: "Layanan" },

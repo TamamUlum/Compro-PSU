@@ -3,7 +3,7 @@ import { useLanguage } from "../context/useLanguage";
 import "./LegalitasButtons.css";
 
 const legalitasDocuments = [
-  "Sertifikasi Akreditasi",
+  "Sertifikat Akreditasi",
   "Lampiran Ruang Lingkup",
   "NIB",
 ];
@@ -12,14 +12,14 @@ const nibContent = (t) => (
   <figure className="legalitas-document">
     <a
       className="legalitas-document__link"
-      href={`${import.meta.env.BASE_URL}images/brand/NIB.webp`}
+      href={`${import.meta.env.BASE_URL}images/brand/nib.webp`}
       target="_blank"
       rel="noreferrer"
       aria-label={t("Buka gambar NIB ukuran penuh di tab baru")}
     >
       <img
         className="legalitas-document__image"
-        src={`${import.meta.env.BASE_URL}images/brand/NIB.webp`}
+        src={`${import.meta.env.BASE_URL}images/brand/nib.webp`}
         alt={t("Dokumen Nomor Induk Berusaha PT PENILAI STANDAR UJI")}
       />
     </a>
@@ -48,12 +48,12 @@ export default function LegalitasButtons({
     selectedDocument === "NIB"
       ? nibContent(t)
       : documentContent[selectedDocument] ??
-        additionalDocuments.find(({ label }) => label === selectedDocument)
-          ?.content ?? (
-          <p className="legalitas-document__unavailable">
-            {t("Dokumen untuk bagian ini belum tersedia.")}
-          </p>
-        );
+      additionalDocuments.find(({ label }) => label === selectedDocument)
+        ?.content ?? (
+        <p className="legalitas-document__unavailable">
+          {t("Dokumen untuk bagian ini belum tersedia.")}
+        </p>
+      );
 
   return (
     <>

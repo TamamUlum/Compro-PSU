@@ -1,5 +1,6 @@
 import { Link, useLocation } from "react-router-dom";
 import PageHeader from "../../../components/PageHeader";
+import SeoHead from "../../../components/SeoHead";
 import "./General_training.css";
 import LocalizedText from "../../../components/LocalizedText";
 import { useLanguage } from "../../../context/useLanguage";
@@ -12,7 +13,29 @@ export default function Generaltraining() {
 
   return (
     <>
+      <SeoHead
+        title={lang === "en" ? "General Training Program" : "Program General Training"}
+        description={
+          lang === "en"
+            ? "Public industrial quality, SNI/ISO standard implementation, internal audit, and laboratory competency training programs at PT Penilai Standar Uji."
+            : "Program pelatihan umum (General Training) PT Penilai Standar Uji untuk peningkatan kompetensi sistem manajemen ISO, SNI, audit internal, dan pengujian laboratorium."
+        }
+        canonical="/layanan/pelatihan/general-training"
+        type="service"
+        breadcrumbs={[
+          { label: "Layanan", href: "/layanan/pelatihan" },
+          { label: "Lembaga Pelatihan", href: "/layanan/pelatihan" },
+          { label: "General Training", href: "/layanan/pelatihan/general-training" },
+        ]}
+        serviceData={{
+          name: "General Training",
+          serviceType: "Industrial Quality Training",
+        }}
+        primaryImage="/images/services/pelatihan.webp"
+        lang={lang}
+      />
       <PageHeader
+        headingAs="p"
         title="General Training"
         breadcrumbs={[
           { label: "Layanan" },
@@ -156,27 +179,27 @@ export default function Generaltraining() {
         <aside className="training-sub__consultation">
           <div className="training-sub__consultation-text">
             <div className="training-sub__consultation-heading">
-            <svg
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-              focusable="false"
-              className="training-sub__consultation-icon"
-            >
-              <path
-                d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm14 10v-2a4 4 0 0 0-3-3.87m-4-12a4 4 0 0 1 0 7.75"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.8"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-            </svg>
-            <LocalizedText as="h2">
-              {lang === "en"
-                ? "Inquire Upcoming Schedule & Registration"
-                : "Informasi Jadwal Terdekat & Pendaftaran"}
-            </LocalizedText>
-          </div>
+              <svg
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+                className="training-sub__consultation-icon"
+              >
+                <path
+                  d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm14 10v-2a4 4 0 0 0-3-3.87m-4-12a4 4 0 0 1 0 7.75"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.8"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+              <LocalizedText as="h2">
+                {lang === "en"
+                  ? "Inquire Upcoming Schedule & Registration"
+                  : "Informasi Jadwal Terdekat & Pendaftaran"}
+              </LocalizedText>
+            </div>
             <p>
               {lang === "en"
                 ? "Contact our training coordinator to obtain the upcoming course schedule, syllabus details, and registration procedure for your team."

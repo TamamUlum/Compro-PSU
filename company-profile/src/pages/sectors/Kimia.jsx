@@ -11,111 +11,111 @@ const FERTILIZERS = [
     slug: "pupuk-sp-36",
     id: "Pupuk Super Fosfat SP-36",
     en: "Super Phosphate SP-36 Fertilizer",
-    image: "/images/products/1.webp",
+    image: "/images/products/pupuk-sp-36.webp",
   },
   {
     slug: "pupuk-fosfat-alam",
     id: "Pupuk Fosfat Alam untuk Pertanian",
     en: "Natural Phosphate Fertilizer for Agriculture",
-    image: "/images/products/2.webp",
+    image: "/images/products/pupuk-fosfat-alam.webp",
   },
   {
     slug: "pupuk-kalium-klorida",
     id: "Pupuk Kalium Klorida",
     en: "Potassium Chloride Fertilizer",
-    image: "/images/products/3.webp",
+    image: "/images/products/pupuk-kalium-klorida.webp",
   },
   {
     slug: "pupuk-tsp",
     id: "Pupuk Tripel Super Fosfat/TSP",
     en: "Triple Super Phosphate (TSP) Fertilizer",
-    image: "/images/products/4.webp",
+    image: "/images/products/pupuk-tsp.webp",
   },
   { slug: "pupuk-npk-padat",
     id: "Pupuk NPK Padat", 
     en: "Solid NPK Fertilizer", 
-    image: "/images/products/5.webp" 
+    image: "/images/products/pupuk-npk-padat.webp" 
   },
   {
     slug: "pupuk-amonium-sulfat-za",
     id: "Pupuk Amonium Sulfat (ZA)",
     en: "Ammonium Sulfate (ZA) Fertilizer",
-    image: "/images/products/6.webp",
+    image: "/images/products/pupuk-amonium-sulfat-za.webp",
   },
   { slug: "pupuk-urea",
     id: "Pupuk Urea", 
     en: "Urea Fertilizer", 
-    image: "/images/products/7.webp" 
+    image: "/images/products/pupuk-urea.webp" 
   },
   {
     slug: "pupuk-map",
     id: "Pupuk Mono Amonium Fosfat (MAP)",
     en: "Mono Ammonium Phosphate (MAP) Fertilizer",
-    image: "/images/products/8.webp",
+    image: "/images/products/pupuk-map.webp",
   },
   {
     slug: "pupuk-diamonium-fosfat",
     id: "Pupuk Diamonium Fosfat",
     en: "Diammonium Phosphate Fertilizer",
-    image: "/images/products/9.webp",
+    image: "/images/products/pupuk-diamonium-fosfat.webp",
   },
   {
     slug: "pupuk-urea-amonium-fosfat",
     id: "Pupuk Urea Amonium Fosfat",
     en: "Urea Ammonium Phosphate Fertilizer",
-    image: "/images/products/10.webp",
+    image: "/images/products/pupuk-urea-amonium-fosfat.webp",
   },
   {
     slug: "pupuk-tripel-super-fosfat-plus-zn",
     id: "Pupuk Tripel Super Fosfat Plus-ZN",
     en: "Triple Super Phosphate Plus-ZN Fertilizer",
-    image: "/images/products/11.webp",
+    image: "/images/products/pupuk-tripel-super-fosfat-plus-zn.webp",
   },
   {
     slug: "pupuk-super-fosfat-plus-zn",
     id: "Pupuk Super Fosfat Plus-ZN",
     en: "Super Phosphate Plus-ZN Fertilizer",
-    image: "/images/products/19.webp",
+    image: "/images/products/pupuk-super-fosfat-plus-zn.webp",
   },
   {
     slug: "pupuk-super-fosfat-tunggal",
     id: "Pupuk Super Fosfat Tunggal",
     en: "Single Super Phosphate Fertilizer",
-    image: "/images/products/12.webp",
+    image: "/images/products/pupuk-super-fosfat-tunggal.webp",
   },
   { slug: "pupuk-dolomit",
     id: "Pupuk Dolomit", 
     en: "Dolomite Fertilizer", 
-    image: "/images/products/13.webp" 
+    image: "/images/products/pupuk-dolomit.webp" 
   },
   {
     slug: "pupuk-borat",
     id: "Pupuk Borat",
     en: "Borate Fertilizer",
-    image: "/images/products/14.webp",
+    image: "/images/products/pupuk-borat.webp",
   },
   {
     slug: "pupuk-amonium-klorida",
     id: "Pupuk Amonium Klorida",
     en: "Ammonium Chloride Fertilizer",
-    image: "/images/products/15.webp",
+    image: "/images/products/pupuk-amonium-klorida.webp",
   },
   { slug: "pupuk-kiseret",
     id: "Pupuk Kiseret", 
     en: "Kieserite Fertilizer", 
-    image: "/images/products/16.webp" 
+    image: "/images/products/pupuk-kiseret.webp" 
   },
   {
     slug: "pupuk-kalium-sulfat",
     id: "Pupuk Kalium Sulfat",
     en: "Potassium Sulfate Fertilizer",
-    image: "/images/products/17.webp",
+    image: "/images/products/pupuk-kalium-sulfat.webp",
   },
   {
     slug: "pupuk-cair-haspramin",
     id: "Pupuk Cair Hasil Samping Proses Asam Amino (Haspramin)",
     en: "Amino Acid Process By-product Liquid Fertilizer (Haspramin)",
-    image: "/images/products/18.webp",
+    image: "/images/products/pupuk-cair-haspramin.webp",
   },
 ];
 
@@ -173,12 +173,16 @@ export default function Kimia() {
   return (
     <section className="sector-detail-page">
       <SeoHead
-        title="Bahan dan Produk Kimia"
-        description="Layanan pengujian dan sertifikasi SNI pupuk pertanian dan bahan kimia industri (Urea, NPK, SP-36, TSP, ZA, MAP, DAP) oleh PT Penilai Standar Uji."
+        title={lang === "en" ? "Chemical Materials and Products" : "Bahan dan Produk Kimia"}
+        description={
+          lang === "en"
+            ? "SNI laboratory testing and certification services for agricultural fertilizers and industrial chemicals (Urea, NPK, SP-36, TSP, ZA, MAP, DAP) by PT Penilai Standar Uji."
+            : "Layanan pengujian dan sertifikasi SNI pupuk pertanian dan bahan kimia industri (Urea, NPK, SP-36, TSP, ZA, MAP, DAP) oleh PT Penilai Standar Uji."
+        }
         canonical="/kimia"
         type="service"
         breadcrumbs={[{ label: "Bahan dan Produk Kimia", href: "/kimia" }]}
-        primaryImage="/images/sectors/4.kimia.webp"
+        primaryImage="/images/sectors/4-kimia.webp"
         lang={lang}
       />
       <PageHeader

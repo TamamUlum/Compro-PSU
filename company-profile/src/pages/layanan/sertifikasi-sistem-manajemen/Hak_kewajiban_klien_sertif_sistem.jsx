@@ -1,5 +1,6 @@
 import { Link, useLocation } from "react-router-dom";
 import PageHeader from "../../../components/PageHeader";
+import SeoHead from "../../../components/SeoHead";
 import "./Hak_kewajiban_klien_sertif_sistem.css";
 import LocalizedText from "../../../components/LocalizedText";
 import { useLanguage } from "../../../context/useLanguage";
@@ -74,7 +75,29 @@ export default function Hakkewajibankliensertifsistem() {
 
   return (
     <>
+      <SeoHead
+        title={lang === "en" ? "Client Rights & Obligations (LSSM)" : "Hak dan Kewajiban Klien (LSSM)"}
+        description={
+          lang === "en"
+            ? "Client rights, obligations, certification mark governance, and audit compliance terms for certified organizations at PT Penilai Standar Uji LSSM."
+            : "Hak dan kewajiban klien sertifikasi sistem manajemen LSSM PT Penilai Standar Uji meliputi penggunaan logo, kerahasiaan, dan kewajiban audit."
+        }
+        canonical="/layanan/sertif-manajemen/hak-kewajiban-klien"
+        type="service"
+        breadcrumbs={[
+          { label: "Layanan", href: "/layanan/sertif-manajemen" },
+          { label: "Lembaga Sertifikasi Sistem Manajemen", href: "/layanan/sertif-manajemen" },
+          { label: "Hak dan Kewajiban Klien", href: "/layanan/sertif-manajemen/hak-kewajiban-klien" },
+        ]}
+        serviceData={{
+          name: lang === "en" ? "Client Rights & Obligations (LSSM)" : "Hak dan Kewajiban Klien LSSM",
+          serviceType: "Management System Client Terms",
+        }}
+        primaryImage="/images/services/sistem-manajemen-mutu.webp"
+        lang={lang}
+      />
       <PageHeader
+        headingAs="p"
         title="Hak dan Kewajiban Klien"
         breadcrumbs={[
           { label: "Layanan" },

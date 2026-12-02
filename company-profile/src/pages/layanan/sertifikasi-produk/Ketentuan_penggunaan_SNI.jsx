@@ -1,16 +1,41 @@
 import PageHeader from "../../../components/PageHeader";
+import SeoHead from "../../../components/SeoHead";
 import "./Ketentuan_penggunaan_SNI.css";
 import LocalizedText from "../../../components/LocalizedText";
+import { useLanguage } from "../../../context/useLanguage";
 import { FaDownload, FaRegFileAlt } from "react-icons/fa";
 
 const dokumenSni =
-  "/pdf/Tata_Cara_Penggunaan_Tanda_SNI_dan_Tanda_Kesesuaian_Berbasis_SNI.pdf";
+  "/pdf/tata-cara-penggunaan-tanda-sni-dan-tanda-kesesuaian-berbasis-sni.pdf";
 
 export default function KetentuanpenggunaanSNI() {
+  const { lang } = useLanguage();
+
   return (
     <>
+      <SeoHead
+        title={lang === "en" ? "Terms & Procedures for SNI Mark Usage" : "Ketentuan dan Tata Cara Penggunaan Tanda SNI"}
+        description={
+          lang === "en"
+            ? "Official regulatory terms, requirements, and downloadable guideline PDF for using the SNI mark and conformity mark on products and packaging."
+            : "Informasi ketentuan, persyaratan, dan dokumen resmi tata cara penggunaan Tanda SNI dan Tanda Kesesuaian berbasis SNI dari LSPro PT Penilai Standar Uji."
+        }
+        canonical="/layanan/sertif-produk/penggunaan-sni"
+        type="service"
+        breadcrumbs={[
+          { label: "Layanan", href: "/lspro" },
+          { label: "Lembaga Sertifikasi Produk", href: "/lspro" },
+          { label: "Ketentuan dan Tata Cara Penggunaan SNI", href: "/layanan/sertif-produk/penggunaan-sni" },
+        ]}
+        serviceData={{
+          name: lang === "en" ? "SNI Mark Usage Rules" : "Ketentuan Penggunaan Tanda SNI",
+          serviceType: "SNI Mark Compliance Guidelines",
+        }}
+        primaryImage="/images/services/lspro.webp"
+        lang={lang}
+      />
       <PageHeader
-        title="Ketentuan dan Tata Cara Penggunaan SNI"
+                title="Ketentuan dan Tata Cara Penggunaan SNI"
         breadcrumbs={[
           { label: "Layanan" },
           { label: "Lembaga Sertifikasi Produk" },

@@ -1,5 +1,6 @@
 import { Link, useLocation } from "react-router-dom";
 import PageHeader from "../../../components/PageHeader";
+import SeoHead from "../../../components/SeoHead";
 import "./Exhouse_training.css";
 import LocalizedText from "../../../components/LocalizedText";
 import { useLanguage } from "../../../context/useLanguage";
@@ -12,7 +13,29 @@ export default function ExhouseTraining() {
 
   return (
     <>
+      <SeoHead
+        title={lang === "en" ? "Exhouse Training & Lab Workshop" : "Program Exhouse Training & Workshop"}
+        description={
+          lang === "en"
+            ? "Intensive off-site laboratory workshop and practical instrumentation training at accredited testing facilities by PT Penilai Standar Uji."
+            : "Program Exhouse Training praktik langsung pengujian laboratorium, kalibrasi instrumen, dan verifikasi metode uji bersama PT Penilai Standar Uji."
+        }
+        canonical="/layanan/pelatihan/exhouse-training"
+        type="service"
+        breadcrumbs={[
+          { label: "Layanan", href: "/layanan/pelatihan" },
+          { label: "Lembaga Pelatihan", href: "/layanan/pelatihan" },
+          { label: "Exhouse Training", href: "/layanan/pelatihan/exhouse-training" },
+        ]}
+        serviceData={{
+          name: "Exhouse Training",
+          serviceType: "Practical Laboratory Workshop",
+        }}
+        primaryImage="/images/services/pelatihan.webp"
+        lang={lang}
+      />
       <PageHeader
+        headingAs="p"
         title="Exhouse Training"
         breadcrumbs={[
           { label: "Layanan" },
@@ -179,25 +202,25 @@ export default function ExhouseTraining() {
           <div className="exhouse-sub__consultation">
             <div className="exhouse-sub__consultation-text">
               <div className="exhouse-sub__consultation-heading">
-              <svg
-                className="exhouse-sub__consultation-icon"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                aria-hidden="true"
-                focusable="false"
-              >
-                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-              </svg>
-              <h3>
-                {lang === "en"
-                  ? "Register or Inquire for Upcoming Exhouse Workshops"
-                  : "Konsultasi & Pendaftaran Jadwal Exhouse Training"}
-              </h3>
-            </div>
+                <svg
+                  className="exhouse-sub__consultation-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+                <h3>
+                  {lang === "en"
+                    ? "Register or Inquire for Upcoming Exhouse Workshops"
+                    : "Konsultasi & Pendaftaran Jadwal Exhouse Training"}
+                </h3>
+              </div>
               <p>
                 {lang === "en"
                   ? "Exhouse training batches have limited seats to guarantee hands-on laboratory time for each participant. Connect with our training coordinator to check schedule availability, lab facility locations, and course syllabi."

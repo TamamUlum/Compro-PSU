@@ -1,5 +1,6 @@
 import { Link, useLocation } from "react-router-dom";
 import PageHeader from "../../../components/PageHeader";
+import SeoHead from "../../../components/SeoHead";
 import "./Biaya_penawaran_kalibrasi.css";
 import LocalizedText from "../../../components/LocalizedText";
 import { useLanguage } from "../../../context/useLanguage";
@@ -12,7 +13,29 @@ export default function Biayapenawarankalibrasi() {
 
   return (
     <>
+      <SeoHead
+        title={lang === "en" ? "Calibration Fees & Quotation" : "Biaya dan Penawaran Kalibrasi"}
+        description={
+          lang === "en"
+            ? "Transparent fee structure and quotation request procedure for medical equipment and industrial instrument calibration at PT Penilai Standar Uji."
+            : "Informasi tarif jasa kalibrasi peralatan medis dan instrumen ukur presisi serta prosedur permintaan penawaran resmi PT Penilai Standar Uji."
+        }
+        canonical="/layanan/kalibrasi/biaya-sertif"
+        type="service"
+        breadcrumbs={[
+          { label: "Layanan", href: "/layanan/kalibrasi" },
+          { label: "Lembaga Kalibrasi", href: "/layanan/kalibrasi" },
+          { label: "Biaya dan Penawaran Kalibrasi", href: "/layanan/kalibrasi/biaya-sertif" },
+        ]}
+        serviceData={{
+          name: lang === "en" ? "Calibration Fees & Quotation" : "Biaya dan Penawaran Kalibrasi",
+          serviceType: "Calibration Quotation",
+        }}
+        primaryImage="/images/services/lab-kalibrasi.webp"
+        lang={lang}
+      />
       <PageHeader
+        headingAs="p"
         title="Biaya dan Penawaran Kalibrasi"
         breadcrumbs={[
           { label: "Layanan" },

@@ -55,7 +55,7 @@
   color: var(--service-muted);
   font-size: var(--content-font-size, 1rem);
   line-height: var(--content-line-height, 1.75);
-  text-align: left;
+  text-align: justify;
 }
 
 .permohonan-sertifikasi__steps {
@@ -91,7 +91,7 @@
   color: var(--service-text);
   font-size: var(--content-font-size, 1rem);
   line-height: var(--content-line-height, 1.75);
-  text-align: left;
+  text-align: justify;
 }
 
 .permohonan-sertifikasi__step p + p {

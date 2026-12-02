@@ -1,5 +1,6 @@
 import { Link, useLocation } from "react-router-dom";
 import PageHeader from "../../../components/PageHeader";
+import SeoHead from "../../../components/SeoHead";
 import "./Inhouse_training.css";
 import LocalizedText from "../../../components/LocalizedText";
 import { useLanguage } from "../../../context/useLanguage";
@@ -12,7 +13,29 @@ export default function Inhousetraining() {
 
   return (
     <>
+      <SeoHead
+        title={lang === "en" ? "Inhouse Training Program" : "Program Inhouse Training"}
+        description={
+          lang === "en"
+            ? "Customized on-site corporate training for quality management systems, SNI compliance, and laboratory operations delivered at your facility by PT Penilai Standar Uji."
+            : "Layanan Inhouse Training tercustomized di lokasi perusahaan oleh instruktur praktisi PT Penilai Standar Uji untuk sistem manajemen mutu, SNI, dan operasional laboratorium."
+        }
+        canonical="/layanan/pelatihan/inhouse-training"
+        type="service"
+        breadcrumbs={[
+          { label: "Layanan", href: "/layanan/pelatihan" },
+          { label: "Lembaga Pelatihan", href: "/layanan/pelatihan" },
+          { label: "Inhouse Training", href: "/layanan/pelatihan/inhouse-training" },
+        ]}
+        serviceData={{
+          name: "Inhouse Training",
+          serviceType: "On-Site Corporate Training",
+        }}
+        primaryImage="/images/services/pelatihan.webp"
+        lang={lang}
+      />
       <PageHeader
+        headingAs="p"
         title="Inhouse Training"
         breadcrumbs={[
           { label: "Layanan" },
@@ -162,27 +185,27 @@ export default function Inhousetraining() {
         <aside className="training-sub__consultation">
           <div className="training-sub__consultation-text">
             <div className="training-sub__consultation-heading">
-            <svg
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-              focusable="false"
-              className="training-sub__consultation-icon"
-            >
-              <path
-                d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm14 10v-2a4 4 0 0 0-3-3.87m-4-12a4 4 0 0 1 0 7.75"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.8"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-            </svg>
-            <LocalizedText as="h2">
-              {lang === "en"
-                ? "Discuss Your Inhouse Training Needs"
-                : "Konsultasikan Kebutuhan Inhouse Training Perusahaan Anda"}
-            </LocalizedText>
-          </div>
+              <svg
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+                className="training-sub__consultation-icon"
+              >
+                <path
+                  d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm14 10v-2a4 4 0 0 0-3-3.87m-4-12a4 4 0 0 1 0 7.75"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.8"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+              <LocalizedText as="h2">
+                {lang === "en"
+                  ? "Discuss Your Inhouse Training Needs"
+                  : "Konsultasikan Kebutuhan Inhouse Training Perusahaan Anda"}
+              </LocalizedText>
+            </div>
             <p>
               {lang === "en"
                 ? "Connect with our training specialists to discuss course customization, participant batch sizing, and formal corporate quotation."

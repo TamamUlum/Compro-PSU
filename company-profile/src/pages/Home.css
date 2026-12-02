@@ -159,6 +159,7 @@
 
 .home__hero-subtitle {
   display: block;
+  font-family: inherit;
   color: #fff;
   font-size: clamp(2rem, 5vw, 3.8rem);
   font-weight: 800;
@@ -586,6 +587,7 @@
   transform: translateY(0);
 }
 
+.tracking-banner__content h2,
 .tracking-banner__content h3 {
   margin: 0;
   color: #fff;
@@ -840,7 +842,7 @@
   z-index: 2;
 }
 
-.main-services__card-content h4 {
+.main-services__card-content h3 {
   font-size: 1.25rem;
   font-weight: 750;
   margin: 0 0 12px 0;

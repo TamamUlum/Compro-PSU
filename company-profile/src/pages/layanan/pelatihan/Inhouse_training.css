@@ -51,7 +51,7 @@
   font-size: var(--content-font-size, 1.05rem);
   line-height: var(--content-line-height, 1.75);
   color: #334155;
-  text-align: left;
+  text-align: justify;
 }
 
 .training-sub__subheading {

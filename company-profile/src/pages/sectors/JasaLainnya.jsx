@@ -34,11 +34,15 @@ export default function JasaLainnya() {
     <section className="sector-detail-page">
       <SeoHead
         title={title}
-        description="Layanan sertifikasi SNI Pasar Rakyat dan sektor jasa lainnya oleh PT Penilai Standar Uji untuk meningkatkan mutu pelayanan publik."
+        description={
+          lang === "en"
+            ? "SNI People's Market and other service sector conformity certification services by PT Penilai Standar Uji."
+            : "Layanan sertifikasi SNI Pasar Rakyat dan sektor jasa lainnya oleh PT Penilai Standar Uji untuk meningkatkan mutu pelayanan publik."
+        }
         canonical="/jasa-lainnya"
         type="service"
         breadcrumbs={[{ label: title, href: "/jasa-lainnya" }]}
-        primaryImage="/images/sectors/Jasa_Lainnya.webp"
+        primaryImage="/images/sectors/jasa-lainnya.webp"
         lang={lang}
       />
       <PageHeader
@@ -56,7 +60,7 @@ export default function JasaLainnya() {
           style={{ textDecoration: "none", display: "block", cursor: "pointer" }}
         >
           <LoadingImage
-            src="/images/banners/Banner_Jasa.webp"
+            src="/images/banners/banner-jasa.webp"
             alt="Pasar Rakyat"
             className="jasa-card__img"
           />

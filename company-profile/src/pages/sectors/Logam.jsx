@@ -11,19 +11,19 @@ const COMMODITIES = [
     slug: "cookware",
     id: "Peralatan Masak (Cookware) dari Logam Tahan Karat",
     en: "Cookware Made of Corrosion-Resistant Metal",
-    image: "/images/products/Cookware.webp",
+    image: "/images/products/cookware.webp",
   },
   {
     slug: "flatware",
     id: "Peralatan Makan dan perlengkapan masak dari Baja Tahan Karat (Stainless Steel Flatware)",
     en: "Cutlery and Cooking Utensils Made of Stainless Steel (Stainless Steel Flatware)",
-    image: "/images/products/Flatware.webp",
+    image: "/images/products/flatware.webp",
   },
   {
     slug: "food-tray",
     id: "Wadah Bersekat (FOODTRAY) dari Baja Tahan Karat untuk Makanan",
     en: "Compartmented Containers (FOODTRAY) Made of Stainless Steel for Food",
-    image: "/images/products/Foodtray.webp",
+    image: "/images/products/foodtray.webp",
   }
 ];
 
@@ -53,12 +53,16 @@ export default function Logam() {
   return (
     <section className="sector-detail-page">
       <SeoHead
-        title="Logam dan Produk Logam"
-        description="Layanan pengujian migrasi kimia, ketahanan mekanik, dan sertifikasi SNI produk logam, cookware, flatware, dan foodtray oleh PT Penilai Standar Uji."
+        title={lang === "en" ? "Metal and Metal Products" : "Logam dan Produk Logam"}
+        description={
+          lang === "en"
+            ? "Chemical migration testing, mechanical durability testing, and SNI product certification for cookware, flatware, and food trays by PT Penilai Standar Uji."
+            : "Layanan pengujian migrasi kimia, ketahanan mekanik, dan sertifikasi SNI produk logam, cookware, flatware, dan foodtray oleh PT Penilai Standar Uji."
+        }
         canonical="/logam"
         type="service"
         breadcrumbs={[{ label: "Logam dan Produk Logam", href: "/logam" }]}
-        primaryImage="/images/sectors/Stainless.webp"
+        primaryImage="/images/sectors/stainless.webp"
         lang={lang}
       />
       <PageHeader

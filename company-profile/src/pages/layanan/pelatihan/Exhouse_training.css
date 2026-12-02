@@ -49,7 +49,7 @@
   font-size: var(--content-font-size, 1.05rem);
   line-height: var(--content-line-height, 1.75);
   color: #334155;
-  text-align: left;
+  text-align: justify;
 }
 
 .exhouse-sub__subheading {
@@ -120,7 +120,7 @@
   font-size: 0.95rem;
   line-height: 1.6;
   color: #475569;
-  text-align: left;
+  text-align: justify;
 }
 
 /* Consultation & CTA Box */
@@ -319,7 +319,7 @@
   }
 
   .exhouse-sub__content-body p {
-    text-align: left;
+    text-align: justify;
   }
 
   .exhouse-sub__cta-actions {

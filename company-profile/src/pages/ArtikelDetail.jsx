@@ -74,6 +74,7 @@ export default function ArtikelDetail() {
     return (
       <>
         <PageHeader
+          headingAs="p"
           title="Artikel"
           breadcrumbs={[{ label: "Artikel", href: "/artikel" }]}
         />
@@ -111,7 +112,11 @@ export default function ArtikelDetail() {
     <>
       <SeoHead
         title={title}
-        description={article.excerpt_id}
+        description={
+          lang === "en"
+            ? article.excerpt_en || article.excerpt_id
+            : article.excerpt_id
+        }
         canonical={`/artikel/${article.slug}`}
         type="article"
         breadcrumbs={[
@@ -123,6 +128,7 @@ export default function ArtikelDetail() {
         lang={lang}
       />
       <PageHeader
+        headingAs="p"
         title={title}
         breadcrumbs={[
           { label: "Artikel", href: "/artikel" },
@@ -224,8 +230,8 @@ export default function ArtikelDetail() {
               <div>{lang === "en" ? "Conformity Assessment Body (CAB)" : "Lembaga Penilaian Kesesuaian (LPK)"}</div>
               <div>
                 {lang === "en"
-                  ? "Jalan Cipinang Muara 1 No. 21 RT.006 / RW.03, Pondok Bambu Urban Village, Duren Sawit District, East Jakarta - 13430"
-                  : "Jalan Cipinang Muara 1 No. 21 RT.006 / RW.03, Kel. Pondok Bambu, Kec. Duren Sawit, Jakarta Timur - 13430"}
+                  ? "Jl. Cipinang Muara I No.21, RT.006/RW.3, Pd. Bambu, Duren Sawit, East Jakarta, Jakarta Special Capital Region 13430"
+                  : "Jl. Cipinang Muara I No.21, RT.006/RW.3, Pd. Bambu, Kec. Duren Sawit, Kota Jakarta Timur, Daerah Khusus Ibukota Jakarta 13430"}
               </div><div>
                 {lang === "en" ? "Email:" : "Email :"}{" "}
                 <a href="mailto:psuindonesia.info@gmail.com">

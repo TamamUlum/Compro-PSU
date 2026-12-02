@@ -1,6 +1,9 @@
+.ruang-lingkup,
 .service-detail--ruang-lingkup-sertif {
   --service-navy: #0b2a5b;
+  --service-gold: #c49a3c;
   --service-text: #1d2733;
+  --service-muted: #475569;
   --service-border: #d9e1ec;
   --service-row-alt: #f5f8fc;
   width: min(100% - 2 * var(--site-gutter), var(--site-max-width));
@@ -8,151 +11,319 @@
   margin: 0 auto;
   padding: 48px 0 88px;
   color: var(--service-text);
-  font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font-family: "Public Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  text-align: left;
 }
 
+.ruang-lingkup .ruang-lingkup__header {
+  margin-bottom: 24px;
+}
+
+.ruang-lingkup .ruang-lingkup__header h1,
 .service-detail--ruang-lingkup-sertif h1 {
-  margin: 0 0 24px;
+  margin: 0;
   color: var(--service-navy);
-  font-size: 2rem;
+  font-family: "Public Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  font-size: clamp(1.5rem, 2.8vw, 2rem);
+  font-weight: 700;
   line-height: 1.25;
+  letter-spacing: -0.015em;
+  text-align: left;
 }
 
+.ruang-lingkup .ruang-lingkup__scroll-hint {
+  display: none;
+  margin: 8px 0 0;
+  color: var(--service-muted);
+  font-size: 0.85rem;
+  font-weight: 500;
+  line-height: 1.45;
+  text-align: left;
+}
+
+.ruang-lingkup .ruang-lingkup__table-wrapper,
 .service-detail--ruang-lingkup-sertif .ruang-lingkup__table-wrapper {
   width: 100%;
   overflow-x: auto;
   overflow-y: visible;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: #94a3b8 #f1f5f9;
   border: 1px solid var(--service-border);
   border-radius: 10px;
-  background: #fff;
+  background: #ffffff;
   box-shadow: 0 8px 24px rgb(11 42 91 / 8%);
-  -webkit-overflow-scrolling: touch;
 }
 
+.ruang-lingkup .ruang-lingkup__table-wrapper:focus-visible {
+  outline: 3px solid #1d4ed8;
+  outline-offset: 2px;
+}
+
+.ruang-lingkup .ruang-lingkup__table,
 .service-detail--ruang-lingkup-sertif .ruang-lingkup__table {
   width: 100%;
-  min-width: 1100px;
+  min-width: 1120px;
   border-collapse: collapse;
-  background: #fff;
-}
-
-.ruang-lingkup .ruang-lingkup__table[lang="en"] {
-  width: 100%;
-  min-width: 1180px;
+  background: #ffffff;
+  color: var(--service-text);
   table-layout: auto;
 }
 
-.service-detail--ruang-lingkup-sertif .ruang-lingkup__table th,
-.service-detail--ruang-lingkup-sertif .ruang-lingkup__table td {
-  padding: 13px 14px;
-  border: 1px solid var(--service-border);
-  text-align: left;
-  vertical-align: top;
-  line-height: 1.5;
+.ruang-lingkup .ruang-lingkup__table[lang="en"] {
+  min-width: 1180px;
 }
 
-.service-detail--ruang-lingkup-sertif .ruang-lingkup__table thead th,
-.service-detail--ruang-lingkup-sertif .ruang-lingkup__table th {
+.ruang-lingkup .ruang-lingkup__table th,
+.ruang-lingkup .ruang-lingkup__table td {
+  padding: 12px 14px;
+  border: 1px solid var(--service-border);
+  text-align: left;
+  vertical-align: middle;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--service-text);
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+
+.ruang-lingkup .ruang-lingkup__table thead th {
   position: sticky;
   top: 0;
   z-index: 3;
-  color: #fff;
+  color: #ffffff;
   background: var(--service-navy);
-  white-space: nowrap;
-  font-size: 0.9rem;
+  font-size: 0.88rem;
   font-weight: 700;
-}
-
-.ruang-lingkup .ruang-lingkup__table[lang="en"] th {
+  line-height: 1.35;
   white-space: normal;
-  overflow-wrap: break-word;
 }
 
-.service-detail--ruang-lingkup-sertif .ruang-lingkup__table tbody tr:nth-child(even) {
-  background: var(--service-row-alt);
+.ruang-lingkup .ruang-lingkup__table thead th.ruang-lingkup__col-no,
+.ruang-lingkup .ruang-lingkup__table thead th.ruang-lingkup__col-cert {
+  text-align: center;
+  white-space: nowrap;
 }
 
-.service-detail--ruang-lingkup-sertif .ruang-lingkup__table tbody tr:hover {
-  background: #edf4ff;
+.ruang-lingkup .ruang-lingkup__table thead th.ruang-lingkup__col-skema {
+  white-space: nowrap;
 }
 
-.service-detail--ruang-lingkup-sertif .ruang-lingkup__certification {
+.ruang-lingkup .ruang-lingkup__table th.ruang-lingkup__col-no,
+.ruang-lingkup .ruang-lingkup__table td.ruang-lingkup__no {
+  width: 56px;
+  min-width: 56px;
+  text-align: center;
+  font-weight: 700;
+  color: var(--service-navy);
+  white-space: nowrap;
+}
+
+.ruang-lingkup .ruang-lingkup__table th.ruang-lingkup__col-skema,
+.ruang-lingkup .ruang-lingkup__table td.ruang-lingkup__col-skema {
+  width: 82px;
+  white-space: nowrap;
+}
+
+.ruang-lingkup .ruang-lingkup__table th.ruang-lingkup__col-kategori,
+.ruang-lingkup .ruang-lingkup__table td.ruang-lingkup__col-kategori {
+  min-width: 165px;
+}
+
+.ruang-lingkup .ruang-lingkup__table th.ruang-lingkup__col-subkategori,
+.ruang-lingkup .ruang-lingkup__table td.ruang-lingkup__col-subkategori {
+  min-width: 210px;
+}
+
+.ruang-lingkup .ruang-lingkup__table th.ruang-lingkup__col-jenis,
+.ruang-lingkup .ruang-lingkup__table td.ruang-lingkup__col-jenis {
+  min-width: 190px;
+  font-weight: 500;
+}
+
+.ruang-lingkup .ruang-lingkup__jenis-cell {
   display: flex;
-  width: max-content;
-  margin-inline: auto;
-  min-height: 34px;
-  align-items: center;
-  justify-content: center;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
 }
 
-.service-detail--ruang-lingkup-sertif .ruang-lingkup__table {
+.ruang-lingkup .ruang-lingkup__status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border: 1px solid #f59e0b;
+  border-left: 3px solid var(--service-gold);
+  border-radius: 6px;
+  background: #fffbeb;
+  color: #78350f;
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+
+.ruang-lingkup .ruang-lingkup__table th.ruang-lingkup__col-sni,
+.ruang-lingkup .ruang-lingkup__table td.ruang-lingkup__col-sni {
+  min-width: 245px;
+}
+
+.ruang-lingkup .ruang-lingkup__table th.ruang-lingkup__col-judul,
+.ruang-lingkup .ruang-lingkup__table td.ruang-lingkup__col-judul {
+  min-width: 205px;
+}
+
+.ruang-lingkup .ruang-lingkup__table th.ruang-lingkup__col-cert,
+.ruang-lingkup .ruang-lingkup__table td.ruang-lingkup__certification-cell {
+  width: 158px;
+  min-width: 158px;
   text-align: center;
   vertical-align: middle;
 }
 
-.service-detail--ruang-lingkup-sertif .ruang-lingkup__download {
-  display: inline-flex;
-  flex: 0 0 auto;
-  align-items: center;
-  justify-content: center;
-  width: 34px;
-  height: 34px;
-  color: #fff;
-  background: #4bcda7;
-  border: 0;
-  border-radius: 8px;
-  text-decoration: none;
-  font-size: 0.95rem;
-  transition: background-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
+.ruang-lingkup .ruang-lingkup__table tbody tr:nth-child(even) {
+  background: var(--service-row-alt);
 }
 
-.service-detail--ruang-lingkup-sertif .ruang-lingkup__download:hover {
-  background: #30b991;
-  box-shadow: 0 4px 10px rgb(48 185 145 / 28%);
+.ruang-lingkup .ruang-lingkup__table tbody tr:hover {
+  background: #edf4ff;
+}
+
+.ruang-lingkup .ruang-lingkup__sni-cell {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  min-width: 0;
+}
+
+.ruang-lingkup .ruang-lingkup__sni-code {
+  flex: 1 1 auto;
+  min-width: 0;
+  text-align: left;
+  font-weight: 600;
+  color: var(--service-navy);
+  white-space: nowrap;
+}
+
+.ruang-lingkup .ruang-lingkup__eye-link,
+.ruang-lingkup .ruang-lingkup__eye-link:link,
+.ruang-lingkup .ruang-lingkup__eye-link:visited {
+  display: inline-flex;
+  flex: 0 0 32px;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  margin-left: auto;
+  border: 1px solid #c5d6ee;
+  border-radius: 6px;
+  color: var(--service-navy);
+  background: #eef4ff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
+}
+
+.ruang-lingkup .ruang-lingkup__eye-link:hover,
+.ruang-lingkup .ruang-lingkup__eye-link:focus-visible,
+.ruang-lingkup .ruang-lingkup__eye-link:active {
+  color: #ffffff;
+  background: var(--service-navy);
+  border-color: var(--service-navy);
+  box-shadow: 0 3px 8px rgb(11 42 91 / 22%);
   transform: translateY(-1px);
 }
 
-.service-detail--ruang-lingkup-sertif .ruang-lingkup__download:focus-visible {
-  outline: 3px solid #a4efda;
+.ruang-lingkup .ruang-lingkup__eye-link:focus-visible {
+  outline: 3px solid #1d4ed8;
   outline-offset: 2px;
 }
 
-
-
-
-.ruang-lingkup__certification-cell {
-  text-align: center !important;
-  vertical-align: middle !important;
-}
-
-.ruang-lingkup__certification {
+.ruang-lingkup .ruang-lingkup__certification {
   display: flex;
   justify-content: center;
   align-items: center;
   width: 100%;
-  min-height: 44px;
+  min-height: 40px;
 }
 
-.ruang-lingkup__download {
+.ruang-lingkup .ruang-lingkup__download,
+.ruang-lingkup .ruang-lingkup__download:link,
+.ruang-lingkup .ruang-lingkup__download:visited {
   display: inline-flex;
-  justify-content: center;
+  flex: 0 0 auto;
   align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 36px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid #c5d6ee;
+  background: #f4f8ff;
+  color: var(--service-navy);
+  font-size: 0.88rem;
+  font-weight: 600;
+  line-height: 1.35;
+  white-space: nowrap;
+  text-decoration: none;
+  box-sizing: border-box;
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
 }
 
+.ruang-lingkup .ruang-lingkup__download-icon {
+  flex: 0 0 auto;
+  font-size: 0.95rem;
+  color: #c62828;
+  transition: color 160ms ease;
+}
 
+.ruang-lingkup .ruang-lingkup__download:hover,
+.ruang-lingkup .ruang-lingkup__download:focus-visible,
+.ruang-lingkup .ruang-lingkup__download:active {
+  background: var(--service-navy);
+  border-color: var(--service-navy);
+  color: #ffffff;
+  box-shadow: 0 3px 8px rgb(11 42 91 / 22%);
+  transform: translateY(-1px);
+}
+
+.ruang-lingkup .ruang-lingkup__download:hover .ruang-lingkup__download-icon,
+.ruang-lingkup .ruang-lingkup__download:focus-visible .ruang-lingkup__download-icon,
+.ruang-lingkup .ruang-lingkup__download:active .ruang-lingkup__download-icon {
+  color: #ffffff;
+}
+
+.ruang-lingkup .ruang-lingkup__download:focus-visible {
+  outline: 3px solid #1d4ed8;
+  outline-offset: 2px;
+}
+
+@media (max-width: 1200px) {
+  .ruang-lingkup .ruang-lingkup__scroll-hint {
+    display: block;
+  }
+}
 
 @media (max-width: 720px) {
+  .ruang-lingkup,
   .service-detail--ruang-lingkup-sertif {
     padding: 32px 0 56px;
   }
 
+  .ruang-lingkup .ruang-lingkup__header {
+    margin-bottom: 18px;
+  }
+
+  .ruang-lingkup .ruang-lingkup__header h1,
   .service-detail--ruang-lingkup-sertif h1 {
     font-size: 1.5rem;
   }
 
-  .service-detail--ruang-lingkup-sertif .ruang-lingkup__table th,
-  .service-detail--ruang-lingkup-sertif .ruang-lingkup__table td {
-    padding: 10px;
-    font-size: 0.9rem;
+  .ruang-lingkup .ruang-lingkup__table th,
+  .ruang-lingkup .ruang-lingkup__table td {
+    padding: 10px 12px;
+    font-size: 0.88rem;
   }
 }

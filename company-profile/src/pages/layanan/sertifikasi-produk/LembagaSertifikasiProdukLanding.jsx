@@ -159,13 +159,14 @@ export default function LembagaSertifikasiProdukLanding() {
           name: title,
           description: description,
           serviceType: "Product Certification Body (LSPro - SPPT SNI)",
-          image: "/images/services/LSPro.webp",
+          image: "/images/services/lspro.webp",
         }}
-        primaryImage="/images/services/LSPro.webp"
+        primaryImage="/images/services/lspro.webp"
         lang={lang}
       />
 
       <PageHeader
+        headingAs="p"
         fullWidth
         title={title}
         breadcrumbs={[
@@ -200,7 +201,7 @@ export default function LembagaSertifikasiProdukLanding() {
           </div>
           <div className="service-landing__hero-media">
             <img
-              src="/images/services/LSPro.webp"
+              src="/images/services/lspro.webp"
               alt={title}
               className="service-landing__hero-img"
               loading="eager"
@@ -279,7 +280,7 @@ export default function LembagaSertifikasiProdukLanding() {
               className="service-landing__btn-secondary"
               aria-label={lang === "en" ? "Contact Admin" : "Hubungi Admin"}
             >
-              <span>{lang === "en" ? "Hubungi Admin" : "Hubungi Admin"}</span>
+              <span>{lang === "en" ? "Contact Admin" : "Hubungi Admin"}</span>
             </Link>
           </div>
         </div>

@@ -25,8 +25,6 @@ const VALID_PAGE_ROUTES = new Set([
   "/client/kalibrasi",
   "/client/sertifikasi-sistem-manajemen",
   "/artikel",
-  "/artikel/tambah",
-  "/artikel/edit",
   "/kontak",
   "/layanan/sertif-produk/legalitas",
   "/layanan/sertif-produk/ruang-lingkup",
@@ -67,9 +65,11 @@ export default function PageHeader({
   breadcrumbs = [],
   fullWidth = false,
   className = "",
+  headingAs = "h1",
 }) {
   const { t } = useLanguage();
   const { pathname } = useLocation();
+  const HeadingTag = headingAs;
 
   const trail =
     Array.isArray(breadcrumbs) && breadcrumbs.length > 0
@@ -87,7 +87,7 @@ export default function PageHeader({
       <header className="page-header">
         <div className="page-header__overlay" aria-hidden="true" />
         <div className="page-header__inner">
-          <h1 className="page-header__title">{t(title)}</h1>
+          <HeadingTag className="page-header__title">{t(title)}</HeadingTag>
         </div>
       </header>
 

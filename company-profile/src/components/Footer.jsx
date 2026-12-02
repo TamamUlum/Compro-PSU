@@ -4,7 +4,7 @@ import { useLanguage } from "../context/useLanguage";
 import "./Footer.css";
 
 const kontak = {
-  alamat: "Jalan Cipinang Muara 1 No. 21 RT.006 / RW.03, Kel. Pondok Bambu, Kec. Duren Sawit, Jakarta Timur - 13430",
+  alamat: "Jl. Cipinang Muara I No.21, RT.006/RW.3, Pd. Bambu, Kec. Duren Sawit, Kota Jakarta Timur, Daerah Khusus Ibukota Jakarta 13430",
   email: "psuindonesia.info@gmail.com",
   telepon: "021 - 8602367",
   whatsapp: "+6281908344114",
@@ -159,7 +159,7 @@ export default function Footer() {
               aria-label={t("Kembali ke beranda")}
               style={logoLinkStyle}
             >
-              <img src="/images/brand/Logo_PSU.webp" alt="Logo" className="footer__logo" />
+              <img src="/images/brand/logo-psu-kotak.webp" alt="Logo" className="footer__logo" />
             </Link>
 
             <div className="footer__brand-text" style={brandTextStyle}>
@@ -179,11 +179,11 @@ export default function Footer() {
             <address className="footer__list" style={addressStyle}>
               <p>
                 {lang === "en"
-                  ? "Jalan Cipinang Muara 1 No. 21 RT.006 / RW.03, Pondok Bambu Urban Village, Duren Sawit District, East Jakarta - 13430"
+                  ? "Jl. Cipinang Muara I No.21, RT.006/RW.3, Pd. Bambu, Duren Sawit, East Jakarta, Jakarta Special Capital Region 13430"
                   : kontak.alamat}
               </p>
               <a
-                href="https://maps.app.goo.gl/hZR7pMaM6CGjFMZQ7"
+                href="https://maps.app.goo.gl/wXCtNo121irZwkw57"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-blue-600 hover:underline"

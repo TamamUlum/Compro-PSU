@@ -185,7 +185,7 @@
   color: var(--service-text);
   font-size: 0.9375rem;
   line-height: 1.6;
-  text-align: left;
+  text-align: justify;
 }
 
 .tipe-1b__table-wrap {
@@ -234,7 +234,7 @@
   color: #536174;
   font-size: 0.975rem;
   line-height: var(--content-line-height, 1.75);
-  text-align: left;
+  text-align: justify;
 }
 
 .tipe-1b__documents .tipe-1b__documents-list {
@@ -395,7 +395,7 @@
   color: #000;
   font-size: 0.9rem;
   line-height: var(--content-line-height, 1.7);
-  text-align: left;
+  text-align: justify;
 }
 
 .tipe-1b__siinas-decision {
@@ -496,7 +496,7 @@
   margin: 6px 0 0;
   font-size: 0.9rem;
   line-height: var(--content-line-height, 1.7);
-  text-align: left;
+  text-align: justify;
 }
 
 .service-detail--tipe-1b ul,

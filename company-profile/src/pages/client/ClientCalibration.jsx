@@ -92,9 +92,10 @@ export default function ClientCalibration() {
           { label: "Client", href: "/client/kalibrasi" },
           { label: "Lembaga Kalibrasi", href: "/client/kalibrasi" },
         ]}
-        primaryImage="/images/services/lab_kalibrasi.webp"
+        primaryImage="/images/services/lab-kalibrasi.webp"
       />
       <PageHeader
+        headingAs="p"
         title="Lembaga Kalibrasi"
         breadcrumbs={[
           { label: "Client" },

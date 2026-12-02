@@ -1,4 +1,5 @@
 import PageHeader from "../../../components/PageHeader";
+import SeoHead from "../../../components/SeoHead";
 import "./Permohonan_sertifikasi.css";
 import LocalizedText from "../../../components/LocalizedText";
 import { useLanguage } from "../../../context/useLanguage";
@@ -117,12 +118,33 @@ const tahapanPermohonan = [
 ];
 
 export default function Permohonansertifikasi() {
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
 
   return (
     <>
+      <SeoHead
+        title={lang === "en" ? "Product Certification Application Procedure" : "Tata Cara Permohonan Sertifikasi Produk SNI"}
+        description={
+          lang === "en"
+            ? "16-stage guide to applying for SNI product certification at LSPro PT Penilai Standar Uji (PSU), including SIINas submission, sampling, audit, and surveillance."
+            : "Panduan lengkap 16 tahapan tata cara permohonan sertifikasi produk SNI di LSPro PT Penilai Standar Uji (PSU), mulai dari SIINas hingga penerbitan sertifikat."
+        }
+        canonical="/layanan/sertif-produk/permohonan-sertifikasi"
+        type="service"
+        breadcrumbs={[
+          { label: "Layanan", href: "/lspro" },
+          { label: "Lembaga Sertifikasi Produk", href: "/lspro" },
+          { label: "Permohonan Sertifikasi", href: "/layanan/sertif-produk/permohonan-sertifikasi" },
+        ]}
+        serviceData={{
+          name: lang === "en" ? "Certification Application Procedure" : "Tata Cara Permohonan Sertifikasi Produk",
+          serviceType: "SNI Product Certification Application",
+        }}
+        primaryImage="/images/workflows/alur-proses-sertifikasi-produk.webp"
+        lang={lang}
+      />
       <PageHeader
-        title="Permohonan Sertifikasi"
+                title="Permohonan Sertifikasi"
         breadcrumbs={[
           { label: "Layanan" },
           { label: "Lembaga Sertifikasi Produk" },
@@ -143,7 +165,7 @@ export default function Permohonansertifikasi() {
             </LocalizedText>
             <img
               className="permohonan-sertifikasi__process-image"
-              src={`${import.meta.env.BASE_URL}images/workflows/Alur_Proses_Sertifikasi_Produk.webp`}
+              src={`${import.meta.env.BASE_URL}images/workflows/alur-proses-sertifikasi-produk.webp`}
               alt={t("Alur Proses Sertifikasi Produk")}
             />
           </header>

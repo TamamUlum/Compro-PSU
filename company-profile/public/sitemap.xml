@@ -51,11 +51,6 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://penilaistandaruji.com/client</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://penilaistandaruji.com/client/sertifikasi-produk</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -82,11 +77,6 @@
   </url>
   <url>
     <loc>https://penilaistandaruji.com/lspro</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/layanan/sertif-produk</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -241,12 +231,318 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://penilaistandaruji.com/produk/beras</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/products/beras.webp</image:loc>
+      <image:title>Sertifikasi Produk Beras (SNI 6128:2020): Ruang Lingkup, Persyaratan, dan Alur Penilaian Kesesuaian</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penilaistandaruji.com/produk/biji-kakao</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/products/biji-kakao.webp</image:loc>
+      <image:title>Sertifikasi Produk Biji Kakao (SNI 2323:2008 &amp; Amd 1:2010): Acuan Skema dan Tahapan Evaluasi</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penilaistandaruji.com/produk/biji-kopi</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/products/biji-kopi.webp</image:loc>
+      <image:title>Sertifikasi Produk Biji Kopi (SNI 01-2907:2008): Persyaratan Acuan dan Prosedur Penilaian Kesesuaian</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penilaistandaruji.com/produk/biskuit</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/products/biskuit.webp</image:loc>
+      <image:title>Standar dan Ketentuan Industri Biskuit (Permenperin No. 11 Tahun 2020 &amp; SNI 2973:2022)</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penilaistandaruji.com/produk/gula-kristal</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/products/gula-kristal.webp</image:loc>
+      <image:title>Sertifikasi Produk Gula Kristal (Putih, Rafinasi, dan Mentah): Klasifikasi SNI 3140 dan Skema Evaluasi</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penilaistandaruji.com/produk/kopi-instan</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/products/kopi-instan.webp</image:loc>
+      <image:title>Sertifikasi Wajib Kopi Instan (SNI 2983:2024): Ruang Lingkup, Persyaratan SIINas, dan SPPT SNI</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penilaistandaruji.com/produk/kopi-sangrai-dan-kopi-bubuk</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/products/kopi-sangrai-dan-kopi-bubuk.webp</image:loc>
+      <image:title>Persyaratan Acuan dan Tahapan Kritis Produksi Kopi Sangrai dan Kopi Bubuk (SNI 8964:2021)</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penilaistandaruji.com/produk/kopi-gula-krimer</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/products/kopi-gula-krimer.webp</image:loc>
+      <image:title>Sertifikasi Produk Kopi Gula Krimer Dalam Kemasan (SNI 7708:2011): Skema dan Persyaratan Pangan</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penilaistandaruji.com/produk/kakao-bubuk</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/products/kakao-bubuk.webp</image:loc>
+      <image:title>Sertifikasi Wajib Kakao Bubuk (SNI 3747:2024): Ruang Lingkup HS 1805.00.00 dan Skema Permenperin</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penilaistandaruji.com/produk/minyak-goreng-sawit</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/products/minyak-goreng-sawit.webp</image:loc>
+      <image:title>Sertifikasi Wajib Minyak Goreng Sawit (SNI 7709:2019): Skema Tipe 5 Sesuai Permenperin No. 14 Tahun 2026</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penilaistandaruji.com/produk/minyak-goreng</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/products/minyak-goreng.webp</image:loc>
+      <image:title>Sertifikasi Produk Minyak Goreng (SNI 3741:2013): Definisi, Regulasi Teknis, dan Skema Evaluasi</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penilaistandaruji.com/produk/pupuk-sp-36</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/products/pupuk-sp-36.webp</image:loc>
+      <image:title>Sertifikasi Pupuk Super Fosfat SP-36 (SNI 02-3769-2005): Persyaratan, Skema Tipe 5, dan Alur Evaluasi</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penilaistandaruji.com/produk/pupuk-fosfat-alam</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/products/pupuk-fosfat-alam.webp</image:loc>
+      <image:title>Sertifikasi Pupuk Fosfat Alam untuk Pertanian (SNI 02-3776-2005): Ketentuan Skema dan Evaluasi</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penilaistandaruji.com/produk/pupuk-kalium-klorida</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/products/pupuk-kalium-klorida.webp</image:loc>
+      <image:title>Sertifikasi Pupuk Kalium Klorida / MOP (SNI 02-2805-2005): Ruang Lingkup dan Tahapan Penilaian</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penilaistandaruji.com/produk/pupuk-tsp</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/products/pupuk-tsp.webp</image:loc>
+      <image:title>Sertifikasi Pupuk Tripel Super Fosfat / TSP (SNI 02-0086-2005): Persyaratan dan Alur Skema Tipe 5</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penilaistandaruji.com/produk/pupuk-npk-padat</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/products/pupuk-npk-padat.webp</image:loc>
+      <image:title>Sertifikasi Wajib Pupuk NPK Padat (SNI 2803:2024): Ruang Lingkup HS ex. 3105.20.00 dan Persyaratan SIINas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penilaistandaruji.com/produk/pupuk-amonium-sulfat-za</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/products/pupuk-amonium-sulfat-za.webp</image:loc>
+      <image:title>Sertifikasi Pupuk Amonium Sulfat / ZA (SNI 02-1760-2005): Definisi, Regulasi, dan Prosedur</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penilaistandaruji.com/produk/pupuk-urea</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/products/pupuk-urea.webp</image:loc>
+      <image:title>Sertifikasi Wajib Pupuk Urea (SNI 2801:2010): Ketentuan Permenperin No. 73 Tahun 2024 dan SPPT SNI</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penilaistandaruji.com/produk/pupuk-map</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/products/pupuk-map.webp</image:loc>
+      <image:title>Sertifikasi Pupuk Mono Amonium Fosfat (MAP) (SNI 02-2810-2005): Ruang Lingkup, Persyaratan Acuan, dan Evaluasi Kesesuaian</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penilaistandaruji.com/produk/pupuk-diamonium-fosfat</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/products/pupuk-diamonium-fosfat.webp</image:loc>
+      <image:title>Sertifikasi Pupuk Diamonium Fosfat (SNI 02-2858-2005): Ruang Lingkup, Persyaratan Acuan, dan Evaluasi Kesesuaian</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penilaistandaruji.com/produk/pupuk-urea-amonium-fosfat</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/products/pupuk-urea-amonium-fosfat.webp</image:loc>
+      <image:title>Sertifikasi Pupuk Urea Amonium Fosfat (SNI 02-2811-2005): Ruang Lingkup, Persyaratan Acuan, dan Evaluasi Kesesuaian</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penilaistandaruji.com/produk/pupuk-tripel-super-fosfat-plus-zn</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/products/pupuk-tripel-super-fosfat-plus-zn.webp</image:loc>
+      <image:title>Sertifikasi Pupuk Tripel Super Fosfat Plus-ZN (SNI 02-2800-2005): Ruang Lingkup, Persyaratan Acuan, dan Evaluasi Kesesuaian</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penilaistandaruji.com/produk/pupuk-super-fosfat-plus-zn</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/products/pupuk-super-fosfat-plus-zn.webp</image:loc>
+      <image:title>Sertifikasi Pupuk Super Fosfat Plus-ZN (SNI 02-4873-1998): Ruang Lingkup, Persyaratan Acuan, dan Evaluasi Kesesuaian</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penilaistandaruji.com/produk/pupuk-super-fosfat-tunggal</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/products/pupuk-super-fosfat-tunggal.webp</image:loc>
+      <image:title>Sertifikasi Pupuk Super Fosfat Tunggal (SNI 6246:2010): Ruang Lingkup, Persyaratan Acuan, dan Evaluasi Kesesuaian</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penilaistandaruji.com/produk/pupuk-dolomit</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/products/pupuk-dolomit.webp</image:loc>
+      <image:title>Sertifikasi Pupuk Dolomit (SNI 02-2804-2005): Ruang Lingkup, Persyaratan Acuan, dan Evaluasi Kesesuaian</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penilaistandaruji.com/produk/pupuk-borat</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/products/pupuk-borat.webp</image:loc>
+      <image:title>Sertifikasi Pupuk Borat (SNI 02-4959-1999): Ruang Lingkup, Persyaratan Acuan, dan Evaluasi Kesesuaian</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penilaistandaruji.com/produk/pupuk-amonium-klorida</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/products/pupuk-amonium-klorida.webp</image:loc>
+      <image:title>Sertifikasi Pupuk Amonium Klorida (SNI 02-2581-2005): Ruang Lingkup, Persyaratan Acuan, dan Evaluasi Kesesuaian</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penilaistandaruji.com/produk/pupuk-kiseret</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/products/pupuk-kiseret.webp</image:loc>
+      <image:title>Sertifikasi Pupuk Kiseret (SNI 02-2807-1992): Ruang Lingkup, Persyaratan Acuan, dan Evaluasi Kesesuaian</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penilaistandaruji.com/produk/pupuk-kalium-sulfat</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/products/pupuk-kalium-sulfat.webp</image:loc>
+      <image:title>Sertifikasi Pupuk Kalium Sulfat (SNI 2809:2014): Ruang Lingkup, Persyaratan Acuan, dan Evaluasi Kesesuaian</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penilaistandaruji.com/produk/pupuk-cair-haspramin</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/products/pupuk-cair-haspramin.webp</image:loc>
+      <image:title>Sertifikasi Pupuk Cair Hasil Samping Proses Asam Amino (Haspramin) (SNI 4958:2015): Ruang Lingkup, Persyaratan Acuan, dan Evaluasi Kesesuaian</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penilaistandaruji.com/produk/pasar-rakyat</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/banners/banner-jasa.webp</image:loc>
+      <image:title>Skema Sertifikasi Pasar Rakyat (SNI 8152:2025): Pedoman Penilaian Kesesuaian Sektor Jasa</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penilaistandaruji.com/produk/cookware</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/products/cookware.webp</image:loc>
+      <image:title>Sertifikasi Wajib Peralatan Masak (Cookware) dari Logam (SNI 8752:2020): Pos Tarif HS dan Ketentuan Permenperin</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penilaistandaruji.com/produk/flatware</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/products/flatware.webp</image:loc>
+      <image:title>Sertifikasi Wajib Stainless Steel Flatware (SNI 8753:2020): Ketentuan Permenperin No. 53 Tahun 2024</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://penilaistandaruji.com/produk/food-tray</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://penilaistandaruji.com/images/products/foodtray.webp</image:loc>
+      <image:title>Sertifikasi Wajib Food Tray Baja Tahan Karat (SNI 9369:2025): Kelas Material, HS, dan Ketentuan Permenperin No. 1 Tahun 2026</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://penilaistandaruji.com/artikel/kemenhub-dan-psu-perkuat-layanan-pengujian-dan-sertifikasi-publik</loc>
     <lastmod>2026-04-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://penilaistandaruji.com/images/banners/Logo_PSU_banner1.webp</image:loc>
+      <image:loc>https://penilaistandaruji.com/images/banners/logo-psu-banner1.webp</image:loc>
       <image:title>Kementerian dan Mitra Teknis Profesional Perkuat Layanan Standarisasi &amp; Keselamatan Publik</image:title>
     </image:image>
   </url>
@@ -256,7 +552,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://penilaistandaruji.com/images/banners/Logo_PSU_banner2.webp</image:loc>
+      <image:loc>https://penilaistandaruji.com/images/banners/logo-psu-banner2.webp</image:loc>
       <image:title>PT Penilai Standar Uji Perkuat Kinerja Layanan di Tengah Dinamika Industri Nasional</image:title>
     </image:image>
   </url>
@@ -266,7 +562,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://penilaistandaruji.com/images/banners/Logo_PSU_banner3.webp</image:loc>
+      <image:loc>https://penilaistandaruji.com/images/banners/logo-psu-banner3.webp</image:loc>
       <image:title>PT Penilai Standar Uji dan Universitas Mitra Perkuat Sinergi Riset Pengujian Pangan &amp; Lingkungan</image:title>
     </image:image>
   </url>
@@ -276,7 +572,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://penilaistandaruji.com/images/banners/Logo_PSU_banner4.webp</image:loc>
+      <image:loc>https://penilaistandaruji.com/images/banners/logo-psu-banner4.webp</image:loc>
       <image:title>PT Penilai Standar Uji Dorong Peningkatan Kompetensi SDM Industri Melalui Pelatihan Terpadu</image:title>
     </image:image>
   </url>
@@ -286,7 +582,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://penilaistandaruji.com/images/banners/Logo_PSU_banner5.webp</image:loc>
+      <image:loc>https://penilaistandaruji.com/images/banners/logo-psu-banner5.webp</image:loc>
       <image:title>Kredibilitas Data Pengujian dan Kalibrasi Semakin Penting untuk Akses Pasar Industri</image:title>
     </image:image>
   </url>
@@ -296,7 +592,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://penilaistandaruji.com/images/banners/Logo_PSU_banner6.webp</image:loc>
+      <image:loc>https://penilaistandaruji.com/images/banners/logo-psu-banner6.webp</image:loc>
       <image:title>PSU Perluas Layanan Sertifikasi dan Pengujian Produk Logam: Cookware, Flatware, dan Foodtray</image:title>
     </image:image>
   </url>
@@ -306,7 +602,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://penilaistandaruji.com/images/services/LSPro.webp</image:loc>
+      <image:loc>https://penilaistandaruji.com/images/services/lspro.webp</image:loc>
       <image:title>Sertifikasi SNI Pasar Rakyat: Wujudkan Pasar Tradisional yang Tertib, Bersih, dan Berdaya Saing</image:title>
     </image:image>
   </url>
@@ -316,7 +612,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://penilaistandaruji.com/images/services/lab_pengujian.webp</image:loc>
+      <image:loc>https://penilaistandaruji.com/images/services/lab-pengujian.webp</image:loc>
       <image:title>Dukung Ketahanan Pangan, PSU Perkuat Pengujian dan Sertifikasi 18 Komoditas Pupuk Pertanian</image:title>
     </image:image>
   </url>
@@ -326,7 +622,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://penilaistandaruji.com/images/services/lab_kalibrasi.webp</image:loc>
+      <image:loc>https://penilaistandaruji.com/images/services/lab-kalibrasi.webp</image:loc>
       <image:title>Memahami Perbedaan Skema Sertifikasi Produk Tipe 1B dan Tipe 5 dalam Penerapan SPPT-SNI</image:title>
     </image:image>
   </url>
@@ -336,7 +632,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://penilaistandaruji.com/images/services/_pelatihan.webp</image:loc>
+      <image:loc>https://penilaistandaruji.com/images/services/pelatihan.webp</image:loc>
       <image:title>Komite Akreditasi Nasional (KAN) Perpanjang Akreditasi LSPro PSU Hingga Tahun 2030</image:title>
     </image:image>
   </url>
@@ -346,7 +642,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://penilaistandaruji.com/images/services/sistem_manajemen_mutu.webp</image:loc>
+      <image:loc>https://penilaistandaruji.com/images/services/sistem-manajemen-mutu.webp</image:loc>
       <image:title>Peran Sertifikasi Sistem Manajemen ISO 9001, ISO 14001, dan ISO 22000 bagi Daya Saing Industri</image:title>
     </image:image>
   </url>
@@ -358,312 +654,6 @@
     <image:image>
       <image:loc>https://penilaistandaruji.com/images/banners/vision-mission-team.webp</image:loc>
       <image:title>Transformasi Resmi PT Penilai Standar Nasional Menjadi PT PENILAI STANDAR UJI (PSU)</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/beras</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/products/Beras.webp</image:loc>
-      <image:title>Sertifikasi Produk Beras (SNI 6128:2020): Ruang Lingkup, Persyaratan, dan Alur Penilaian Kesesuaian</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/biji-kakao</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/products/Biji%20Kakao.webp</image:loc>
-      <image:title>Sertifikasi Produk Biji Kakao (SNI 2323:2008 &amp; Amd 1:2010): Acuan Skema dan Tahapan Evaluasi</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/biji-kopi</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/products/Biji%20Kopi.webp</image:loc>
-      <image:title>Sertifikasi Produk Biji Kopi (SNI 2907:2008): Persyaratan Acuan dan Prosedur Penilaian Kesesuaian</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/biskuit</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/products/Biskuit.webp</image:loc>
-      <image:title>Standar dan Ketentuan Industri Biskuit (Permenperin No. 11 Tahun 2020 &amp; SNI 2973:2011)</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/gula-kristal</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/products/Gula%20kristal.webp</image:loc>
-      <image:title>Sertifikasi Produk Gula Kristal (Putih, Rafinasi, dan Mentah): Klasifikasi SNI 3140 dan Skema Evaluasi</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/kopi-instan</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/products/Kopi%20Instan.webp</image:loc>
-      <image:title>Sertifikasi Wajib Kopi Instan (SNI 2983:2024): Ruang Lingkup, Persyaratan SIINas, dan SPPT SNI</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/kopi-sangrai-dan-kopi-bubuk</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/products/kopi%20sangrai%20dan%20kopi%20bubuk.webp</image:loc>
-      <image:title>Persyaratan Acuan dan Tahapan Kritis Produksi Kopi Sangrai dan Kopi Bubuk (SNI 8964:2021)</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/kopi-gula-krimer</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/products/Kopi%20Gula%20Krimer.webp</image:loc>
-      <image:title>Sertifikasi Produk Kopi Gula Krimer Dalam Kemasan (SNI 7708:2011): Skema dan Persyaratan Pangan</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/kakao-bubuk</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/products/Kakao%20Bubuk.webp</image:loc>
-      <image:title>Sertifikasi Wajib Kakao Bubuk (SNI 3747:2024): Ruang Lingkup HS 1805.00.00 dan Skema Permenperin</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/minyak-goreng-sawit</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/products/Minyak%20Goreng%20Sawit.webp</image:loc>
-      <image:title>Sertifikasi Wajib Minyak Goreng Sawit (SNI 7709:2019): Skema Tipe 5 Sesuai Permenperin No. 14 Tahun 2026</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/minyak-goreng</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/products/Minyak%20Goreng.webp</image:loc>
-      <image:title>Sertifikasi Produk Minyak Goreng (SNI 3741:2013): Definisi, Regulasi Teknis, dan Skema Evaluasi</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/pupuk-sp-36</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/products/1.webp</image:loc>
-      <image:title>Sertifikasi Pupuk Super Fosfat SP-36 (SNI 02-3769-2005): Persyaratan, Skema Tipe 5, dan Alur Evaluasi</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/pupuk-fosfat-alam</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/products/2.webp</image:loc>
-      <image:title>Sertifikasi Pupuk Fosfat Alam untuk Pertanian (SNI 02-3776-2005): Ketentuan Skema dan Evaluasi</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/pupuk-kalium-klorida</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/products/3.webp</image:loc>
-      <image:title>Sertifikasi Pupuk Kalium Klorida / MOP (SNI 02-2805-2005): Ruang Lingkup dan Tahapan Penilaian</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/pupuk-tsp</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/products/4.webp</image:loc>
-      <image:title>Sertifikasi Pupuk Tripel Super Fosfat / TSP (SNI 02-0086-2005): Persyaratan dan Alur Skema Tipe 5</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/pupuk-npk-padat</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/products/5.webp</image:loc>
-      <image:title>Sertifikasi Wajib Pupuk NPK Padat (SNI 2803:2024): Ruang Lingkup HS ex. 3105.20.00 dan Persyaratan SIINas</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/pupuk-amonium-sulfat-za</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/products/6.webp</image:loc>
-      <image:title>Sertifikasi Pupuk Amonium Sulfat / ZA (SNI 02-1760-2005): Definisi, Regulasi, dan Prosedur</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/pupuk-urea</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/products/7.webp</image:loc>
-      <image:title>Sertifikasi Wajib Pupuk Urea (SNI 2801:2010): Ketentuan Permenperin No. 73 Tahun 2024 dan SPPT SNI</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/pupuk-map</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/products/8.webp</image:loc>
-      <image:title>Sertifikasi Pupuk Mono Amonium Fosfat (MAP) (SNI 02-2810-2005): Ruang Lingkup, Persyaratan Acuan, dan Evaluasi Kesesuaian</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/pupuk-diamonium-fosfat</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/products/9.webp</image:loc>
-      <image:title>Sertifikasi Pupuk Diamonium Fosfat (SNI 02-2858-2005): Ruang Lingkup, Persyaratan Acuan, dan Evaluasi Kesesuaian</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/pupuk-urea-amonium-fosfat</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/products/10.webp</image:loc>
-      <image:title>Sertifikasi Pupuk Urea Amonium Fosfat (SNI 02-2811-2005): Ruang Lingkup, Persyaratan Acuan, dan Evaluasi Kesesuaian</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/pupuk-tripel-super-fosfat-plus-zn</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/products/11.webp</image:loc>
-      <image:title>Sertifikasi Pupuk Tripel Super Fosfat Plus-ZN (SNI 02-2800-2005): Ruang Lingkup, Persyaratan Acuan, dan Evaluasi Kesesuaian</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/pupuk-super-fosfat-plus-zn</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/products/19.webp</image:loc>
-      <image:title>Sertifikasi Pupuk Super Fosfat Plus-ZN (SNI 02-4873-1998): Ruang Lingkup, Persyaratan Acuan, dan Evaluasi Kesesuaian</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/pupuk-super-fosfat-tunggal</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/products/12.webp</image:loc>
-      <image:title>Sertifikasi Pupuk Super Fosfat Tunggal (SNI 6246:2010): Ruang Lingkup, Persyaratan Acuan, dan Evaluasi Kesesuaian</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/pupuk-dolomit</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/products/13.webp</image:loc>
-      <image:title>Sertifikasi Pupuk Dolomit (SNI 02-2804-2005): Ruang Lingkup, Persyaratan Acuan, dan Evaluasi Kesesuaian</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/pupuk-borat</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/products/14.webp</image:loc>
-      <image:title>Sertifikasi Pupuk Borat (SNI 02-4959-1999): Ruang Lingkup, Persyaratan Acuan, dan Evaluasi Kesesuaian</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/pupuk-amonium-klorida</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/products/15.webp</image:loc>
-      <image:title>Sertifikasi Pupuk Amonium Klorida (SNI 02-2581-2005): Ruang Lingkup, Persyaratan Acuan, dan Evaluasi Kesesuaian</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/pupuk-kiseret</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/products/16.webp</image:loc>
-      <image:title>Sertifikasi Pupuk Kiseret (SNI 02-2807-1992): Ruang Lingkup, Persyaratan Acuan, dan Evaluasi Kesesuaian</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/pupuk-kalium-sulfat</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/products/17.webp</image:loc>
-      <image:title>Sertifikasi Pupuk Kalium Sulfat (SNI 2809:2014): Ruang Lingkup, Persyaratan Acuan, dan Evaluasi Kesesuaian</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/pupuk-cair-haspramin</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/products/18.webp</image:loc>
-      <image:title>Sertifikasi Pupuk Cair Hasil Samping Proses Asam Amino (Haspramin) (SNI 4958:2015): Ruang Lingkup, Persyaratan Acuan, dan Evaluasi Kesesuaian</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/pasar-rakyat</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/banners/Banner_Jasa.webp</image:loc>
-      <image:title>Skema Sertifikasi Pasar Rakyat (SNI 8152:2021 / SNI 8152:2025): Pedoman Penilaian Kesesuaian Sektor Jasa</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/cookware</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/products/Cookware.webp</image:loc>
-      <image:title>Sertifikasi Wajib Peralatan Masak (Cookware) dari Logam (SNI 8752:2020): Pos Tarif HS dan Ketentuan Permenperin</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/flatware</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/products/Flatware.webp</image:loc>
-      <image:title>Sertifikasi Wajib Stainless Steel Flatware (SNI 8753:2020): Ketentuan Permenperin No. 53 Tahun 2024</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://penilaistandaruji.com/produk/food-tray</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://penilaistandaruji.com/images/products/Foodtray.webp</image:loc>
-      <image:title>Sertifikasi Wajib Food Tray Baja Tahan Karat (SNI 9369:2025): Kelas Material, HS, dan Ketentuan Permenperin No. 1 Tahun 2026</image:title>
     </image:image>
   </url>
 </urlset>

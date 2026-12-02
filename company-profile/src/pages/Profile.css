@@ -40,7 +40,7 @@
 .profile-page__intro {
   width: 100%;
   margin: 0;
-  text-align: left;
+  text-align: justify;
   font-size: 1.0625rem;
   line-height: 1.75;
 }
@@ -216,7 +216,7 @@
 
 .sejarah__timeline-content p {
   margin: 0;
-  text-align: left;
+  text-align: justify;
   font-size: 1.0625rem;
   line-height: 1.75;
 }

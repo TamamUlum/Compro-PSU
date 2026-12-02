@@ -490,8 +490,8 @@ const INITIAL_AUTHORS_META = [
 const DEFAULT_GALLERY_ITEMS = [
   {
     title: "Banner Kantor PSU 1",
-    filename: "Logo_PSU_banner1.webp",
-    image_url: "/images/banners/Logo_PSU_banner1.webp",
+    filename: "logo-psu-banner1.webp",
+    image_url: "/images/banners/logo-psu-banner1.webp",
     category: "Banner Default",
     alt_text: "Banner Utama PT Penilai Standar Uji 1",
     mime_type: "image/webp",
@@ -499,8 +499,8 @@ const DEFAULT_GALLERY_ITEMS = [
   },
   {
     title: "Banner Kantor PSU 2",
-    filename: "Logo_PSU_banner2.webp",
-    image_url: "/images/banners/Logo_PSU_banner2.webp",
+    filename: "logo-psu-banner2.webp",
+    image_url: "/images/banners/logo-psu-banner2.webp",
     category: "Banner Default",
     alt_text: "Banner Utama PT Penilai Standar Uji 2",
     mime_type: "image/webp",
@@ -508,8 +508,8 @@ const DEFAULT_GALLERY_ITEMS = [
   },
   {
     title: "Banner Kantor PSU 3",
-    filename: "Logo_PSU_banner3.webp",
-    image_url: "/images/banners/Logo_PSU_banner3.webp",
+    filename: "logo-psu-banner3.webp",
+    image_url: "/images/banners/logo-psu-banner3.webp",
     category: "Banner Default",
     alt_text: "Banner Utama PT Penilai Standar Uji 3",
     mime_type: "image/webp",
@@ -517,8 +517,8 @@ const DEFAULT_GALLERY_ITEMS = [
   },
   {
     title: "Banner Kantor PSU 4",
-    filename: "Logo_PSU_banner4.webp",
-    image_url: "/images/banners/Logo_PSU_banner4.webp",
+    filename: "logo-psu-banner4.webp",
+    image_url: "/images/banners/logo-psu-banner4.webp",
     category: "Banner Default",
     alt_text: "Banner Utama PT Penilai Standar Uji 4",
     mime_type: "image/webp",
@@ -526,8 +526,8 @@ const DEFAULT_GALLERY_ITEMS = [
   },
   {
     title: "Banner Kantor PSU 5",
-    filename: "Logo_PSU_banner5.webp",
-    image_url: "/images/banners/Logo_PSU_banner5.webp",
+    filename: "logo-psu-banner5.webp",
+    image_url: "/images/banners/logo-psu-banner5.webp",
     category: "Banner Default",
     alt_text: "Banner Utama PT Penilai Standar Uji 5",
     mime_type: "image/webp",
@@ -535,8 +535,8 @@ const DEFAULT_GALLERY_ITEMS = [
   },
   {
     title: "Banner Kantor PSU 6",
-    filename: "Logo_PSU_banner6.webp",
-    image_url: "/images/banners/Logo_PSU_banner6.webp",
+    filename: "logo-psu-banner6.webp",
+    image_url: "/images/banners/logo-psu-banner6.webp",
     category: "Banner Default",
     alt_text: "Banner Utama PT Penilai Standar Uji 6",
     mime_type: "image/webp",
@@ -544,8 +544,8 @@ const DEFAULT_GALLERY_ITEMS = [
   },
   {
     title: "Layanan Sertifikasi Produk (LSPro)",
-    filename: "LSPro.webp",
-    image_url: "/images/services/LSPro.webp",
+    filename: "lspro.webp",
+    image_url: "/images/services/lspro.webp",
     category: "Layanan PSU",
     alt_text: "Layanan Sertifikasi Produk LSPro PSU",
     mime_type: "image/webp",
@@ -553,8 +553,8 @@ const DEFAULT_GALLERY_ITEMS = [
   },
   {
     title: "Laboratorium Pengujian PSU",
-    filename: "lab_pengujian.webp",
-    image_url: "/images/services/lab_pengujian.webp",
+    filename: "lab-pengujian.webp",
+    image_url: "/images/services/lab-pengujian.webp",
     category: "Layanan PSU",
     alt_text: "Fasilitas Laboratorium Pengujian PSU",
     mime_type: "image/webp",
@@ -562,8 +562,8 @@ const DEFAULT_GALLERY_ITEMS = [
   },
   {
     title: "Laboratorium Kalibrasi PSU",
-    filename: "lab_kalibrasi.webp",
-    image_url: "/images/services/lab_kalibrasi.webp",
+    filename: "lab-kalibrasi.webp",
+    image_url: "/images/services/lab-kalibrasi.webp",
     category: "Layanan PSU",
     alt_text: "Fasilitas Laboratorium Kalibrasi PSU",
     mime_type: "image/webp",
@@ -571,8 +571,8 @@ const DEFAULT_GALLERY_ITEMS = [
   },
   {
     title: "Lembaga Pelatihan PSU",
-    filename: "_pelatihan.webp",
-    image_url: "/images/services/_pelatihan.webp",
+    filename: "pelatihan.webp",
+    image_url: "/images/services/pelatihan.webp",
     category: "Layanan PSU",
     alt_text: "Kegiatan Pelatihan Terpadu PSU",
     mime_type: "image/webp",
@@ -580,8 +580,8 @@ const DEFAULT_GALLERY_ITEMS = [
   },
   {
     title: "Sistem Manajemen Mutu (LSSM)",
-    filename: "sistem_manajemen_mutu.webp",
-    image_url: "/images/services/sistem_manajemen_mutu.webp",
+    filename: "sistem-manajemen-mutu.webp",
+    image_url: "/images/services/sistem-manajemen-mutu.webp",
     category: "Layanan PSU",
     alt_text: "Sertifikasi Sistem Manajemen Mutu ISO",
     mime_type: "image/webp",
@@ -607,7 +607,7 @@ const INITIAL_ARTICLES = [
     excerpt_en: "Strategic collaboration with professional conformity assessment bodies continues to be strengthened to enhance safety standards, product quality, and operational governance.",
     content_id: "Jakarta — Upaya peningkatan kualitas dan keselamatan produk industri nasional terus diperkuat melalui kolaborasi bersama lembaga penilaian kesesuaian yang terakreditasi. Langkah ini dilakukan melalui berbagai program strategis yang bertujuan memperkuat pengawasan mutu, meningkatkan keselamatan konsumen, dan menerapkan tata kelola operasional yang terintegrasi.\n\nDalam pelaksanaannya, berbagai pemangku kepentingan berkolaborasi dengan lembaga teknis independen seperti PT Penilai Standar Uji (PSU), khususnya dalam penyediaan pendampingan teknis, pengujian laboratorium, serta penguatan kepatuhan terhadap Standar Nasional Indonesia (SNI).\n\nKeterlibatan ini tercermin dalam berbagai program strategis, termasuk sertifikasi produk industri strategis, pengujian parameter keselamatan di laboratorium terakreditasi, serta kalibrasi instrumen ukur presisi tinggi. Selain itu, kontribusi nyata juga diberikan dalam mengevaluasi dan memastikan konsistensi mutu melalui program surveilan berkala.\n\nMelalui kolaborasi ini, pemerintah dan pelaku industri bertujuan memastikan bahwa produk yang beredar di masyarakat semakin aman, andal, dan berdaya saing tinggi. Penguatan sistem pemantauan mutu juga diharapkan mampu menekan risiko ketidaksesuaian spesifikasi teknis di pasar.\n\nDi sisi lain, dukungan profesional dalam pendampingan sertifikasi membantu pelaku industri lokal merancang serta mengelola sistem manajemen mutu yang lebih efisien dan berorientasi pada kepuasan pelanggan.\n\nKeterlibatan PT Penilai Standar Uji (PSU) di sektor pengujian, inspeksi, sertifikasi, dan pelatihan terus berkembang melalui kerja sama dengan berbagai instansi nasional maupun pelaku industri manufaktur, agroindustri, pangan, kimia, hingga peralatan logam.\n\nKontribusi tersebut mencakup dukungan kesiapan operasional fasilitas pengujian, peningkatan standar keselamatan produk, serta pengembangan layanan penilaian kesesuaian yang ramah lingkungan dan berkelanjutan.\n\nKe depan, PT Penilai Standar Uji bersama para mitra strategis akan terus memperkuat layanan penjaminan mutu nasional melalui peningkatan kapabilitas infrastruktur laboratorium, pemanfaatan teknologi pengujian modern, dan penguatan kepatuhan regulasi.",
     content_en: "Jakarta — Efforts to enhance the quality and safety of national industrial products continue to be strengthened through collaboration with accredited conformity assessment bodies. These efforts are carried out through various strategic programs aimed at strengthening quality supervision, improving consumer safety, and implementing more integrated operational governance.\n\nIn its implementation, stakeholders collaborate with independent technical institutions such as PT Penilai Standar Uji (PSU), particularly in providing technical assistance, laboratory testing, and strengthening compliance with Indonesian National Standards (SNI).\n\nThis involvement is reflected in several strategic programs, including product certification across strategic industries, safety parameter testing in accredited laboratories, and high-precision instrument calibration. Additionally, contributions are made to evaluating and recognizing consistent product quality through periodic surveillance programs.\n\nThrough this collaboration, regulators and industry players aim to ensure that products circulating in the market become safer, more reliable, and highly competitive. Strengthening quality monitoring systems is also expected to reduce technical non-conformities and product safety risks.\n\nOn the other hand, professional support in certification assistance helps domestic manufacturers design and manage more efficient and customer-driven quality management systems.\n\nPT Penilai Standar Uji's involvement in the Testing, Inspection, Certification, and Training ecosystem continues to expand through collaborations with national agencies and manufacturers across agriculture, food, chemical, and metal sectors.\n\nThese contributions include support for operational readiness of testing facilities, enhancement of safety standards, and the development of sustainable conformity assessment services.\n\nMoving forward, PT Penilai Standar Uji, together with professional partners, will continue strengthening national quality assurance services through laboratory infrastructure improvements, technology utilization, and enhanced safety and compliance.",
-    image_url: "/images/banners/Logo_PSU_banner1.webp",
+    image_url: "/images/banners/logo-psu-banner1.webp",
     author: "Corporate Secretary PSU",
     category: "Press Release",
     tags: [
@@ -638,7 +638,7 @@ const INITIAL_ARTICLES = [
     excerpt_en: "Behind every strategic decision and quality assurance milestone, dedicated laboratory specialists and auditors work tirelessly to ensure testing accuracy and standard compliance.",
     content_id: "Jakarta — PT Penilai Standar Uji (PSU) terus mencatatkan penguatan kinerja operasional pada kuartal pertama tahun 2026 melalui optimalisasi layanan Sertifikasi Produk (LSPro), Laboratorium Pengujian, dan Laboratorium Kalibrasi. Langkah strategis ini diambil untuk merespons meningkatnya kebutuhan industri terhadap jaminan mutu yang cepat, akurat, dan transparan.\n\nMelalui sistem pelacakan sertifikat digital (SILAPP) dan perluasan ruang lingkup akreditasi KAN, klien kini dapat memantau proses pengajuan sertifikasi maupun status keaktifan sertifikat secara real-time. Transformasi digital ini memangkas waktu tunggu administrasi sekaligus menjaga ketertelusuran dokumen teknis secara akuntabel.\n\nSelain penguatan infrastruktur digital, PSU juga secara konsisten meningkatkan kapasitas sumber daya manusia melalui program pelatihan berkelanjutan bagi para auditor, petugas pengambil contoh (PPC), dan analis laboratorium agar selalu selaras dengan pembaruan regulasi SNI wajib maupun sukarela.",
     content_en: "Jakarta — PT Penilai Standar Uji (PSU) continues to record strong operational performance in the first quarter of 2026 by optimizing its Product Certification (LSPro), Testing Laboratory, and Calibration Laboratory services. This strategic step responds to the growing industrial demand for fast, accurate, and transparent quality assurance.\n\nThrough its digital certificate tracking system (SILAPP) and expanded KAN accreditation scope, clients can now monitor their certification application progress and certificate validity status in real time. This digital transformation reduces administrative turnaround times while maintaining full technical document traceability.\n\nBeyond digital infrastructure, PSU consistently invests in human capital through continuous training programs for auditors, sampling officers (PPC), and laboratory analysts to stay aligned with the latest mandatory and voluntary SNI regulations.",
-    image_url: "/images/banners/Logo_PSU_banner2.webp",
+    image_url: "/images/banners/logo-psu-banner2.webp",
     author: "Corporate Secretary PSU",
     category: "News",
     tags: [
@@ -664,7 +664,7 @@ const INITIAL_ARTICLES = [
     excerpt_en: "PT Penilai Standar Uji collaborates on applied research with universities to advance quality testing methods for food commodities and environmental sustainability.",
     content_id: "Jakarta — PT Penilai Standar Uji (PSU) bersama mitra perguruan tinggi nasional resmi meluncurkan program kolaborasi riset terapan di bidang pengujian mutu pangan, pertanian, dan lingkungan. Sinergi ini bertujuan menjembatani kebutuhan pengujian standar industri dengan inovasi akademik terkini.\n\nDalam program tersebut, para peneliti dan praktisi laboratorium PSU melakukan validasi metode uji mikrobiologi, cemaran logam berat, serta parameter kimia pada komoditas strategis seperti beras, kopi, kakao, minyak goreng sawit, dan air minum dalam kemasan.\n\nKerja sama ini juga membuka kesempatan bagi mahasiswa dan akademisi untuk mengenal lebih dekat penerapan standar SNI ISO/IEC 17025:2017 di laboratorium pengujian modern, sehingga turut mencetak talenta muda yang siap terjun ke dunia penjaminan mutu industri.",
     content_en: "Jakarta — PT Penilai Standar Uji (PSU) and partner national universities have officially launched an applied research collaboration focusing on food, agricultural, and environmental quality testing. This synergy bridges industrial standard testing needs with the latest academic innovations.\n\nUnder this program, researchers and PSU laboratory practitioners conduct method validation for microbiological testing, heavy metal contamination, and chemical parameters across strategic commodities such as rice, coffee, cocoa, palm cooking oil, and bottled drinking water.\n\nThe partnership also provides students and academics with hands-on exposure to SNI ISO/IEC 17025:2017 implementation in modern testing laboratories, nurturing future talent for Indonesia's quality assurance sector.",
-    image_url: "/images/banners/Logo_PSU_banner3.webp",
+    image_url: "/images/banners/logo-psu-banner3.webp",
     author: "Tim Redaksi & Humas PSU",
     category: "Article",
     tags: [
@@ -691,7 +691,7 @@ const INITIAL_ARTICLES = [
     excerpt_en: "Collaborative General Training and In-house Training programs aim to strengthen the capacity of laboratory personnel, internal auditors, and quality management practitioners.",
     content_id: "Jakarta — Peningkatan kompetensi sumber daya manusia merupakan kunci utama keberhasilan penerapan sistem manajemen mutu di setiap organisasi. Melalui unit Lembaga Pelatihan, PT Penilai Standar Uji (PSU) menghadirkan rangkaian program General Training dan Inhouse Training yang dirancang khusus sesuai kebutuhan industri.\n\nMateri pelatihan mencakup pemahaman dan implementasi SNI ISO 9001:2015, SNI ISO 14001:2015, SNI ISO 22000:2018, SNI ISO/IEC 17025:2017, teknik audit internal, hingga ketidakpastian pengukuran dan kalibrasi alat ukur laboratorium.\n\nDengan dibimbing oleh instruktur praktisi yang berpengalaman langsung di bidang pengujian dan sertifikasi, peserta pelatihan memperoleh wawasan aplikatif dan studi kasus nyata untuk diterapkan langsung di lingkungan kerja masing-masing.",
     content_en: "Jakarta — Enhancing human resource competency is the cornerstone of successful quality management system implementation in any organization. Through its Training Institution unit, PT Penilai Standar Uji (PSU) delivers comprehensive General Training and In-house Training programs tailored to industrial needs.\n\nTraining modules cover the understanding and implementation of SNI ISO 9001:2015, SNI ISO 14001:2015, SNI ISO 22000:2018, SNI ISO/IEC 17025:2017, internal auditing techniques, measurement uncertainty, and laboratory equipment calibration.\n\nGuided by practitioner instructors with extensive field experience in testing and certification, participants gain practical insights and real-world case studies ready for immediate application in their workplaces.",
-    image_url: "/images/banners/Logo_PSU_banner4.webp",
+    image_url: "/images/banners/logo-psu-banner4.webp",
     author: "Divisi Pelatihan PSU",
     category: "Press Release",
     tags: [
@@ -723,7 +723,7 @@ const INITIAL_ARTICLES = [
     excerpt_en: "Metrological traceability and laboratory testing accuracy form the foundation of trust for manufacturers entering national and global supply chains.",
     content_id: "Jakarta — Dalam lanskap perdagangan modern yang semakin kompetitif, kredibilitas data hasil pengujian dan kalibrasi menjadi syarat mutlak bagi pelaku industri untuk memperoleh kepercayaan pasar. Produk yang telah melalui proses pengujian di laboratorium terakreditasi KAN memiliki pengakuan internasional melalui skema ILAC MRA.\n\nPT Penilai Standar Uji (PSU) memastikan seluruh proses pengujian fisika, kimia, dan mikrobiologi didukung oleh peralatan yang terkalibrasi secara berkala serta metode uji standar yang tervalidasi. Hal ini menjamin setiap sertifikat hasil uji dan sertifikat kalibrasi yang diterbitkan memiliki akurasi dan ketertelusuran metrologi yang dapat dipertanggungjawabkan.\n\nSelain peralatan industri, layanan kalibrasi PSU juga mencakup kalibrasi alat kesehatan pada fasilitas layanan kesehatan guna menjamin keselamatan pasien dan keandalan diagnosis medis.",
     content_en: "Jakarta — In an increasingly competitive modern trade landscape, the credibility of testing and calibration data is an essential requirement for manufacturers seeking market trust. Products tested in KAN-accredited laboratories carry international recognition under the ILAC MRA framework.\n\nPT Penilai Standar Uji (PSU) ensures that all physical, chemical, and microbiological testing processes are supported by regularly calibrated instruments and validated standard test methods. This guarantees that every test report and calibration certificate issued maintains verifiable accuracy and metrological traceability.\n\nIn addition to industrial instruments, PSU's calibration services cover medical device calibration for healthcare facilities to safeguard patient safety and diagnostic reliability.",
-    image_url: "/images/banners/Logo_PSU_banner5.webp",
+    image_url: "/images/banners/logo-psu-banner5.webp",
     author: "Divisi Laboratorium Pengujian & Kalibrasi",
     category: "News",
     tags: [
@@ -752,7 +752,7 @@ const INITIAL_ARTICLES = [
     excerpt_en: "PT Penilai Standar Uji supports stainless steel cookware and food container manufacturers in meeting food-grade safety and SNI requirements.",
     content_id: "Jakarta — Keamanan peralatan makan dan masak yang bersentuhan langsung dengan pangan menjadi perhatian utama masyarakat dan regulator. PT Penilai Standar Uji (PSU) menyediakan layanan pengujian laboratorium dan sertifikasi produk untuk komoditas logam, mencakup peralatan masak (Cookware), peralatan makan baja tahan karat (Stainless Steel Flatware), serta wadah bersekat (Foodtray) dari baja tahan karat untuk makanan.\n\nPengujian dilakukan secara menyeluruh meliputi uji komposisi kimia material logam, ketahanan korosi, kekuatan mekanis, hingga uji migrasi logam berat guna memastikan wadah makanan benar-benar aman digunakan untuk program pemenuhan gizi maupun kebutuhan rumah tangga dan komersial.\n\nDengan dukungan fasilitas laboratorium yang lengkap dan tim auditor berpengalaman, PSU siap mendampingi produsen dalam negeri dalam memperoleh SPPT-SNI secara tepat waktu.",
     content_en: "Jakarta — The safety of cutlery and cookware that come into direct contact with food is a top priority for consumers and regulators alike. PT Penilai Standar Uji (PSU) provides laboratory testing and product certification services for metal commodities, covering corrosion-resistant cookware, stainless steel flatware, and compartmented stainless steel food containers (Foodtray).\n\nComprehensive testing includes chemical composition analysis of metal alloys, corrosion resistance, mechanical durability, and heavy metal migration testing to ensure food containers are completely safe for public nutrition programs as well as household and commercial use.\n\nSupported by complete laboratory facilities and experienced auditors, PSU is ready to assist domestic manufacturers in obtaining SPPT-SNI certification efficiently.",
-    image_url: "/images/banners/Logo_PSU_banner6.webp",
+    image_url: "/images/banners/logo-psu-banner6.webp",
     author: "Divisi Sertifikasi Produk (LSPro)",
     category: "Press Release",
     tags: [
@@ -784,7 +784,7 @@ const INITIAL_ARTICLES = [
     excerpt_en: "PSU's People's Market conformity assessment evaluates facilities, cleanliness, safety, comfort, and market management systems in accordance with SNI.",
     content_id: "Jakarta — Pasar Rakyat memiliki peran vital sebagai penggerak ekonomi kerakyatan dan distribusi bahan pangan pokok. Untuk meningkatkan kualitas pelayanan dan kenyamanan masyarakat saat berbelanja, penerapan Standar Nasional Indonesia (SNI) Pasar Rakyat menjadi instrumen penting bagi pemerintah daerah dan pengelola pasar.\n\nPT Penilai Standar Uji (PSU) melaksanakan penilaian kesesuaian Pasar Rakyat secara komprehensif, meliputi evaluasi persyaratan umum, ketersediaan fasilitas dan infrastruktur ruang dagang, sanitasi dan kebersihan lingkungan, sistem keamanan, hingga tata kelola manajemen pasar.\n\nMelalui sertifikasi SNI Pasar Rakyat, pasar tradisional dapat bertransformasi menjadi pusat perbelanjaan rakyat yang modern, sehat, tertib, dan mampu bersaing di era ritel modern.",
     content_en: "Jakarta — People's Markets play a vital role as drivers of the grassroots economy and primary food distribution networks. To improve service quality and shopper comfort, implementing the Indonesian National Standard (SNI) for People's Markets serves as an essential benchmark for local governments and market managers.\n\nPT Penilai Standar Uji (PSU) conducts comprehensive conformity assessments for People's Markets, evaluating general requirements, trading space facilities and infrastructure, environmental sanitation and hygiene, safety systems, and market management governance.\n\nThrough SNI People's Market certification, traditional markets transform into clean, orderly, healthy, and competitive community shopping hubs.",
-    image_url: "/images/services/LSPro.webp",
+    image_url: "/images/services/lspro.webp",
     author: "Corporate Secretary PSU",
     category: "Article",
     tags: [
@@ -811,7 +811,7 @@ const INITIAL_ARTICLES = [
     excerpt_en: "Testing macro and micro-nutrient content in SP-36, solid NPK, Urea, and Dolomite fertilizers ensures farmers receive high-quality SNI-compliant inputs.",
     content_id: "Jakarta — Produktivitas sektor pertanian nasional sangat bergantung pada ketersediaan sarana produksi pertanian, khususnya pupuk yang memenuhi standar mutu. PT Penilai Standar Uji (PSU) mendukung penuh program ketahanan pangan nasional melalui layanan pengujian laboratorium dan sertifikasi SNI untuk 18 jenis komoditas pupuk dan bahan kimia pertanian.\n\nRuang lingkup pengujian mencakup Pupuk Super Fosfat (SP-36), Pupuk Fosfat Alam, Pupuk Kalium Klorida (KCl), Pupuk Tripel Super Fosfat (TSP), Pupuk NPK Padat, Pupuk Amonium Sulfat (ZA), Pupuk Urea, MAP, DAP, Dolomit, Borat, Kiseret, hingga Pupuk Cair Haspramin.\n\nMelalui analisis kadar unsur hara yang presisi dan uji cemaran logam berat di laboratorium PSU, produsen dan distributor pupuk dapat memastikan produknya memenuhi spesifikasi teknis Kementan dan Kemenperin sebelum didistribusikan kepada petani.",
     content_en: "Jakarta — National agricultural productivity relies heavily on the availability of high-quality agricultural inputs, particularly fertilizers that meet quality standards. PT Penilai Standar Uji (PSU) actively supports national food security through laboratory testing and SNI certification across 18 fertilizer and agricultural chemical commodities.\n\nThe testing scope covers Super Phosphate (SP-36), Natural Phosphate, Potassium Chloride (KCl), Triple Super Phosphate (TSP), Solid NPK, Ammonium Sulfate (ZA), Urea, MAP, DAP, Dolomite, Borate, Kieserite, and Haspramin liquid fertilizer.\n\nThrough precise nutrient content analysis and heavy metal contamination testing at PSU's laboratories, fertilizer producers and distributors ensure their products meet Ministry of Agriculture and Ministry of Industry technical specifications before reaching farmers.",
-    image_url: "/images/services/lab_pengujian.webp",
+    image_url: "/images/services/lab-pengujian.webp",
     author: "Divisi Laboratorium Pengujian & Kalibrasi",
     category: "News",
     tags: [
@@ -841,7 +841,7 @@ const INITIAL_ARTICLES = [
     excerpt_en: "Businesses need to understand the characteristics of Type 1B (batch/lot inspection) and Type 5 (factory quality management system & periodic surveillance) certification schemes.",
     content_id: "Jakarta — Dalam mengajukan Sertifikat Produk Penggunaan Tanda SNI (SPPT-SNI), pemahaman mengenai skema sertifikasi yang tepat sangat membantu pelaku usaha dalam mempersiapkan dokumen dan fasilitas produksinya. Secara umum, terdapat dua skema utama yang paling banyak diterapkan, yakni Skema Tipe 1B dan Skema Tipe 5.\n\nSkema Sertifikasi Tipe 1B dilakukan berdasarkan pengujian dan pemeriksaan terhadap satu kelompok produksi (batch/lot) tertentu. Sertifikat yang diterbitkan pada skema ini berlaku khusus untuk jumlah produk pada batch yang diajukan dan telah dinyatakan lulus uji.\n\nSementara itu, Skema Sertifikasi Tipe 5 mencakup asesmen terhadap proses produksi dan penerapan Sistem Manajemen Mutu (seperti ISO 9001 atau HACCP/ISO 22000) di pabrik, pengambilan contoh produk untuk pengujian laboratorium, serta pelaksanaan surveilan berkala guna memastikan konsistensi mutu produk selama masa berlaku sertifikat.",
     content_en: "Jakarta — When applying for an SNI Mark Product Certificate (SPPT-SNI), selecting the appropriate certification scheme helps manufacturers prepare their documentation and production facilities effectively. Two primary schemes are most widely applied: Type 1B and Type 5.\n\nThe Type 1B Certification Scheme is based on sampling, testing, and inspection of a specific production batch or lot. The resulting certificate applies specifically to the product batch inspected and verified as compliant.\n\nMeanwhile, the Type 5 Certification Scheme encompasses a full audit of the factory's production process and Quality Management System (such as ISO 9001 or HACCP/ISO 22000), product sampling for laboratory testing, and periodic surveillance evaluations to ensure ongoing quality consistency throughout the certificate's validity period.",
-    image_url: "/images/services/lab_kalibrasi.webp",
+    image_url: "/images/services/lab-kalibrasi.webp",
     author: "Divisi Sertifikasi Produk (LSPro)",
     category: "Article",
     tags: [
@@ -867,7 +867,7 @@ const INITIAL_ARTICLES = [
     excerpt_en: "The extension of LSPr-051-IDN accreditation under SNI ISO/IEC 17065:2012 includes an expanded scope of strategic agricultural and food commodities.",
     content_id: "Jakarta — Komite Akreditasi Nasional (KAN) secara resmi memperpanjang masa berlaku akreditasi Lembaga Sertifikasi Produk PT Penilai Standar Uji (LSPr-051-IDN) untuk periode 30 Juni 2025 hingga 29 Mei 2030 berbasis standar internasional SNI ISO/IEC 17065:2012 yang diakui secara global melalui IAF MLA.\n\nCapaian ini sekaligus menandai perluasan ruang lingkup layanan sertifikasi komoditas pertanian, perkebunan, dan olahan pangan, meliputi Beras, Biji Kopi, Biji Kakao, Biskuit, Gula Kristal, Kopi Instan, hingga Minyak Goreng Sawit.\n\nKepercayaan yang diberikan oleh KAN menjadi motivasi bagi seluruh jajaran PT Penilai Standar Uji untuk terus menjaga independensi, integritas, dan profesionalisme dalam melayani industri nasional.",
     content_en: "Jakarta — The National Accreditation Committee (KAN) has officially extended the accreditation of PT Penilai Standar Uji's Product Certification Body (LSPr-051-IDN) for the period of June 30, 2025 through May 29, 2030 under SNI ISO/IEC 17065:2012, globally recognized via the IAF MLA.\n\nThis milestone also marks the expansion of PSU's certification scope across agricultural, plantation, and processed food commodities, including Rice, Coffee Beans, Cocoa Beans, Biscuits, Crystal Sugar, Instant Coffee, and Palm Cooking Oil.\n\nThis renewed trust from KAN reinforces PT Penilai Standar Uji's commitment to upholding independence, integrity, and professionalism in serving national industries.",
-    image_url: "/images/services/_pelatihan.webp",
+    image_url: "/images/services/pelatihan.webp",
     author: "Corporate Secretary PSU",
     category: "Press Release",
     tags: [
@@ -894,7 +894,7 @@ const INITIAL_ARTICLES = [
     excerpt_en: "Integrating quality, environmental, and food safety management systems helps organizations improve operational efficiency and stakeholder trust.",
     content_id: "Jakarta — Penerapan sistem manajemen berstandar internasional kini bukan lagi sekadar pemenuhan regulasi, melainkan investasi strategis bagi keberlanjutan bisnis. Lembaga Sertifikasi Sistem Manajemen (LSSM) PT Penilai Standar Uji hadir mendampingi organisasi dalam mengimplementasikan dan memperoleh sertifikasi SNI ISO 9001:2015 (Manajemen Mutu), SNI ISO 14001:2015 (Manajemen Lingkungan), serta SNI ISO 22000:2018 (Manajemen Keamanan Pangan).\n\nProses audit dilaksanakan secara objektif dan bernilai tambah oleh auditor teregistrasi, membantu perusahaan mengidentifikasi peluang perbaikan berkelanjutan di setiap lini operasional.",
     content_en: "Jakarta — Implementing international management system standards is no longer merely a regulatory requirement, but a strategic investment in business sustainability. PT Penilai Standar Uji's Management System Certification Body (LSSM) supports organizations in achieving SNI ISO 9001:2015 (Quality Management), SNI ISO 14001:2015 (Environmental Management), and SNI ISO 22000:2018 (Food Safety Management) certifications.\n\nAudits are conducted objectively by registered auditors with a value-added approach, helping organizations identify opportunities for continual improvement across all operational lines.",
-    image_url: "/images/services/sistem_manajemen_mutu.webp",
+    image_url: "/images/services/sistem-manajemen-mutu.webp",
     author: "Divisi LSSM PSU",
     category: "Article",
     tags: [
@@ -3138,11 +3138,10 @@ const STATIC_SITEMAP_ROUTES = [
   { loc: "/kontak", priority: "0.8", changefreq: "monthly" },
   { loc: "/pertanian", priority: "0.8", changefreq: "monthly" },
   { loc: "/tanaman", priority: "0.8", changefreq: "monthly" },
-  { loc: "/pangan", priority: "0.8", changefreq: "monthly" },
   { loc: "/kimia", priority: "0.8", changefreq: "monthly" },
   { loc: "/logam", priority: "0.8", changefreq: "monthly" },
   { loc: "/jasa-lainnya", priority: "0.8", changefreq: "monthly" },
-  { loc: "/client", priority: "0.7", changefreq: "weekly" },
+  { loc: "/produk", priority: "0.9", changefreq: "weekly" },
   { loc: "/client/sertifikasi-produk", priority: "0.7", changefreq: "weekly" },
   { loc: "/client/pengujian", priority: "0.7", changefreq: "weekly" },
   { loc: "/client/kalibrasi", priority: "0.7", changefreq: "weekly" },
@@ -3150,7 +3149,6 @@ const STATIC_SITEMAP_ROUTES = [
   { loc: "/artikel", priority: "0.9", changefreq: "daily" },
   // Halaman Informasi Umum Layanan (Landing Pages)
   { loc: "/lspro", priority: "0.9", changefreq: "weekly" },
-  { loc: "/layanan/sertif-produk", priority: "0.9", changefreq: "weekly" },
   { loc: "/layanan/penguji", priority: "0.9", changefreq: "weekly" },
   { loc: "/layanan/kalibrasi", priority: "0.9", changefreq: "weekly" },
   { loc: "/layanan/sertif-manajemen", priority: "0.9", changefreq: "weekly" },
@@ -3161,6 +3159,7 @@ const STATIC_SITEMAP_ROUTES = [
   { loc: "/layanan/sertif-produk/permohonan-sertifikasi", priority: "0.8", changefreq: "monthly" },
   { loc: "/layanan/sertif-produk/tipe-1b", priority: "0.8", changefreq: "monthly" },
   { loc: "/layanan/sertif-produk/tipe-5", priority: "0.8", changefreq: "monthly" },
+  { loc: "/layanan/sertif-produk/tipe-jasa-lainnya", priority: "0.8", changefreq: "monthly" },
   { loc: "/layanan/sertif-produk/penggunaan-sni", priority: "0.8", changefreq: "monthly" },
   { loc: "/layanan/sertif-produk/keluhan-banding", priority: "0.7", changefreq: "monthly" },
   { loc: "/layanan/sertif-produk/hak-kewajiban-klien", priority: "0.7", changefreq: "monthly" },
@@ -3183,39 +3182,143 @@ const STATIC_SITEMAP_ROUTES = [
   { loc: "/layanan/pelatihan/exhouse-training", priority: "0.8", changefreq: "monthly" },
 ];
 
-function generateSitemapXml(articles = []) {
+let cachedProductRoutesForSitemap = null;
+
+function escapeXml(str) {
+  return String(str || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;");
+}
+
+function getProductRoutesForSitemap() {
+  const candidates = [
+    path.join(__dirname, "..", "company-profile", "src", "data", "productArticles.js"),
+    path.join(__dirname, "data", "productArticles.js"),
+  ];
+
+  for (const filePath of candidates) {
+    if (!fs.existsSync(filePath)) continue;
+    try {
+      const raw = fs.readFileSync(filePath, "utf8");
+      const match = raw.match(/export\s+const\s+PRODUCT_ARTICLES\s*=\s*(\[[\s\S]*?\n\]);/);
+      if (match) {
+        const list = JSON.parse(match[1]);
+        if (Array.isArray(list) && list.length > 0) {
+          const parsed = list
+            .filter((p) => p && typeof p.slug === "string" && p.slug.trim())
+            .map((p) => ({
+              slug: p.slug.trim(),
+              image: p.image || "",
+              title: p.articleTitleId || p.titleId || p.slug,
+            }));
+          cachedProductRoutesForSitemap = parsed;
+          return parsed;
+        }
+      }
+    } catch (err) {
+      console.error("[SITEMAP PRODUCT PARSE ERROR]", err.message);
+    }
+  }
+
+  // Fallback aman untuk deployment terpisah cPanel: baca entri /produk/* dari sitemap.xml eksisting sebelum menulis ulang
+  const existingXmlPaths = [
+    path.join(__dirname, "..", "company-profile", "public", "sitemap.xml"),
+    path.join(__dirname, "..", "company-profile", "dist", "sitemap.xml"),
+    path.join(__dirname, "public", "sitemap.xml"),
+  ];
+  for (const xmlPath of existingXmlPaths) {
+    if (!fs.existsSync(xmlPath)) continue;
+    try {
+      const xmlRaw = fs.readFileSync(xmlPath, "utf8");
+      const urlBlocks = xmlRaw.match(/<url>[\s\S]*?<\/url>/g) || [];
+      const extracted = [];
+      for (const block of urlBlocks) {
+        const locM = block.match(/<loc>https?:\/\/[^<]+\/produk\/([^<]+)<\/loc>/);
+        if (!locM) continue;
+        const imgLocM = block.match(/<image:loc>([^<]+)<\/image:loc>/);
+        const imgTitleM = block.match(/<image:title>([^<]+)<\/image:title>/);
+        extracted.push({
+          slug: decodeURIComponent(locM[1].trim()),
+          image: imgLocM ? imgLocM[1].trim() : "",
+          title: imgTitleM
+            ? imgTitleM[1]
+                .replace(/&amp;/g, "&")
+                .replace(/&lt;/g, "<")
+                .replace(/&gt;/g, ">")
+            : locM[1].trim(),
+        });
+      }
+      if (extracted.length > 0) {
+        cachedProductRoutesForSitemap = extracted;
+        return extracted;
+      }
+    } catch {
+      // Abaikan dan lanjutkan ke kandidat berikutnya
+    }
+  }
+
+  return Array.isArray(cachedProductRoutesForSitemap) ? cachedProductRoutesForSitemap : [];
+}
+
+function generateSitemapXml(articles = [], products = null) {
   const publishedArticles = Array.isArray(articles)
     ? articles.filter((a) => a.status === "Published")
     : [];
+  const productRoutes = Array.isArray(products) ? products : getProductRoutesForSitemap();
+  const seenLocs = new Set();
 
   let xml = '<?xml version="1.0" encoding="UTF-8"?>\n';
   xml += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n';
 
   for (const route of STATIC_SITEMAP_ROUTES) {
+    const fullLoc = `${CANONICAL_BASE}${route.loc}`;
+    if (seenLocs.has(fullLoc)) continue;
+    seenLocs.add(fullLoc);
     xml += '  <url>\n';
-    xml += `    <loc>${CANONICAL_BASE}${route.loc}</loc>\n`;
+    xml += `    <loc>${fullLoc}</loc>\n`;
     xml += `    <changefreq>${route.changefreq}</changefreq>\n`;
     xml += `    <priority>${route.priority}</priority>\n`;
     xml += '  </url>\n';
   }
 
+  for (const prod of productRoutes) {
+    const fullLoc = `${CANONICAL_BASE}/produk/${encodeURIComponent(prod.slug)}`;
+    if (seenLocs.has(fullLoc)) continue;
+    seenLocs.add(fullLoc);
+    xml += '  <url>\n';
+    xml += `    <loc>${fullLoc}</loc>\n`;
+    xml += '    <changefreq>monthly</changefreq>\n';
+    xml += '    <priority>0.8</priority>\n';
+    if (prod.image) {
+      const imgLoc = prod.image.startsWith("http")
+        ? prod.image
+        : `${CANONICAL_BASE}${prod.image.startsWith("/") ? prod.image : `/${prod.image}`}`;
+      xml += '    <image:image>\n';
+      xml += `      <image:loc>${escapeXml(imgLoc)}</image:loc>\n`;
+      xml += `      <image:title>${escapeXml(prod.title || prod.slug)}</image:title>\n`;
+      xml += '    </image:image>\n';
+    }
+    xml += '  </url>\n';
+  }
+
   for (const art of publishedArticles) {
+    const fullLoc = `${CANONICAL_BASE}/artikel/${encodeURIComponent(art.slug)}`;
+    if (seenLocs.has(fullLoc)) continue;
+    seenLocs.add(fullLoc);
     const rawDate = art.published_at ? String(art.published_at).split("T")[0] : "2026-04-18";
     xml += '  <url>\n';
-    xml += `    <loc>${CANONICAL_BASE}/artikel/${encodeURIComponent(art.slug)}</loc>\n`;
+    xml += `    <loc>${fullLoc}</loc>\n`;
     xml += `    <lastmod>${rawDate}</lastmod>\n`;
-    xml += `    <changefreq>monthly</changefreq>\n`;
-    xml += `    <priority>0.8</priority>\n`;
+    xml += '    <changefreq>monthly</changefreq>\n';
+    xml += '    <priority>0.8</priority>\n';
     if (art.image_url && !art.image_url.startsWith("data:")) {
       const imgLoc = art.image_url.startsWith("http")
         ? art.image_url
         : `${CANONICAL_BASE}${art.image_url.startsWith("/") ? art.image_url : `/${art.image_url}`}`;
-      const safeTitle = (art.title_id || "Artikel PSU")
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;");
+      const safeTitle = escapeXml(art.title_id || "Artikel PSU");
       xml += '    <image:image>\n';
-      xml += `      <image:loc>${imgLoc}</image:loc>\n`;
+      xml += `      <image:loc>${escapeXml(imgLoc)}</image:loc>\n`;
       xml += `      <image:title>${safeTitle}</image:title>\n`;
       xml += '    </image:image>\n';
     }
@@ -3229,7 +3332,8 @@ function generateSitemapXml(articles = []) {
 async function syncSitemapFiles() {
   try {
     const articles = await getArticlesListRaw();
-    const xml = generateSitemapXml(articles);
+    const products = getProductRoutesForSitemap();
+    const xml = generateSitemapXml(articles, products);
     const robotsTxt = `User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /admin/\nDisallow: /dashboard-artikel\nDisallow: /dashboard-artikel/\n\nSitemap: ${CANONICAL_BASE}/sitemap.xml\n`;
 
     const publicDir = path.join(__dirname, "..", "company-profile", "public");
@@ -3251,7 +3355,8 @@ async function syncSitemapFiles() {
 app.get("/sitemap.xml", async (req, res) => {
   try {
     const articles = await getArticlesListRaw();
-    const xml = generateSitemapXml(articles);
+    const products = getProductRoutesForSitemap();
+    const xml = generateSitemapXml(articles, products);
     res.setHeader("Content-Type", "application/xml; charset=utf-8");
     res.setHeader("X-Content-Type-Options", "nosniff");
     res.status(200).send(xml);
@@ -3261,7 +3366,7 @@ app.get("/sitemap.xml", async (req, res) => {
 });
 
 app.get("/robots.txt", (req, res) => {
-  const robotsTxt = `User-agent: *\\nAllow: /\\nDisallow: /admin\\nDisallow: /admin/\\nDisallow: /dashboard-artikel\\nDisallow: /dashboard-artikel/\\n\\nSitemap: ${CANONICAL_BASE}/sitemap.xml\\n`;
+  const robotsTxt = `User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /admin/\nDisallow: /dashboard-artikel\nDisallow: /dashboard-artikel/\n\nSitemap: ${CANONICAL_BASE}/sitemap.xml\n`;
   res.setHeader("Content-Type", "text/plain; charset=utf-8");
   res.setHeader("X-Content-Type-Options", "nosniff");
   res.status(200).send(robotsTxt);
@@ -3949,7 +4054,7 @@ app.post("/api/artikel", requireAdminAuth, async (req, res) => {
     }
 
     const cleanDate = published_at || new Date().toISOString().slice(0, 10);
-    const cleanImage = image_url || "/images/banners/Logo_PSU_banner1.webp";
+    const cleanImage = image_url || "/images/banners/logo-psu-banner1.webp";
     const cleanTags =
       Array.isArray(tags) && tags.length > 0 ? tags : [cleanCategory, "PT Penilai Standar Uji"];
     const cleanExcerptId = sanitizePlainText(

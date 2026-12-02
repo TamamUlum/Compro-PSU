@@ -1,4 +1,5 @@
 import PageHeader from "../../../components/PageHeader";
+import SeoHead from "../../../components/SeoHead";
 import "./Keluhan_banding_sertif.css";
 import LocalizedText from "../../../components/LocalizedText";
 import { useLanguage } from "../../../context/useLanguage";
@@ -76,8 +77,29 @@ export default function Keluhanbandingsertif() {
 
   return (
     <>
+      <SeoHead
+        title={lang === "en" ? "Liability, Complaints & Appeals (LSPro)" : "Tanggung Gugat, Keluhan dan Banding (LSPro)"}
+        description={
+          lang === "en"
+            ? "Official complaints, liability, and independent appeals procedure for SNI product certification services at LSPro PT Penilai Standar Uji."
+            : "Prosedur penyampaian keluhan, tanggung gugat, dan pengajuan banding secara independen dan tidak berpihak di LSPro PT Penilai Standar Uji."
+        }
+        canonical="/layanan/sertif-produk/keluhan-banding"
+        type="service"
+        breadcrumbs={[
+          { label: "Layanan", href: "/lspro" },
+          { label: "Lembaga Sertifikasi Produk", href: "/lspro" },
+          { label: "Keluhan dan Banding", href: "/layanan/sertif-produk/keluhan-banding" },
+        ]}
+        serviceData={{
+          name: lang === "en" ? "Complaints & Appeals (LSPro)" : "Keluhan dan Banding LSPro",
+          serviceType: "Product Certification Complaints and Appeals",
+        }}
+        primaryImage="/images/services/lspro.webp"
+        lang={lang}
+      />
       <PageHeader
-        title="Keluhan dan Banding"
+                title="Keluhan dan Banding"
         breadcrumbs={[
           { label: "Layanan" },
           { label: "Lembaga Sertifikasi Produk" },
@@ -147,8 +169,7 @@ export default function Keluhanbandingsertif() {
             <p>
               <LocalizedText as="strong">Alamat</LocalizedText>
               <LocalizedText as="span">
-                Jalan Cipinang Muara 1 No. 21, Kelurahan Pondok Bambu, Kecamatan
-                Duren Sawit, Jakarta Timur, DKI Jakarta
+                Jl. Cipinang Muara I No.21, RT.006/RW.3, Pd. Bambu, Kec. Duren Sawit, Kota Jakarta Timur, Daerah Khusus Ibukota Jakarta 13430
               </LocalizedText>
             </p>
             <p>

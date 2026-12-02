@@ -541,7 +541,7 @@ export default function Navbar() {
           </div>
 
           <Link to="/" className="navbar__brand" onClick={closeAll}>
-            <img src="/images/brand/Logo_PSU1.webp" alt="Logo" className="navbar__logo" />
+            <img src="/images/brand/logo-psu-lanscape.webp" alt="Logo" className="navbar__logo" />
           </Link>
 
           <button

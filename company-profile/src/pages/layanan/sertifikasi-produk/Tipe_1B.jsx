@@ -1,4 +1,5 @@
 import PageHeader from "../../../components/PageHeader";
+import SeoHead from "../../../components/SeoHead";
 import { useState } from "react";
 import { useLanguage } from "../../../context/useLanguage";
 import useStickyTable from "../../../utils/useStickyTable";
@@ -259,13 +260,35 @@ const siinasSteps = [
 ];
 
 export default function Tipe1B() {
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
   useStickyTable(".tipe-1b__table");
   const [activeStage, setActiveStage] = useState(certificationStages[0]);
 
   return (
     <>
+      <SeoHead
+        title={lang === "en" ? "Product Certification Scheme Type 1B" : "Skema Sertifikasi Produk Tipe 1B"}
+        description={
+          lang === "en"
+            ? "Workflow and requirements for batch/lot Type 1B SNI product certification (voluntary and mandatory via SIINas) at LSPro PT Penilai Standar Uji."
+            : "Alur lengkap dan persyaratan skema sertifikasi produk Tipe 1B per batch/lot (sukarela & wajib SIINas) di LSPro PT Penilai Standar Uji."
+        }
+        canonical="/layanan/sertif-produk/tipe-1b"
+        type="service"
+        breadcrumbs={[
+          { label: "Layanan", href: "/lspro" },
+          { label: "Lembaga Sertifikasi Produk", href: "/lspro" },
+          { label: "Tipe 1B", href: "/layanan/sertif-produk/tipe-1b" },
+        ]}
+        serviceData={{
+          name: lang === "en" ? "Type 1B Certification Scheme" : "Skema Sertifikasi Tipe 1B",
+          serviceType: "Type 1B Batch/Lot Product Certification",
+        }}
+        primaryImage="/images/services/lspro.webp"
+        lang={lang}
+      />
       <PageHeader
+        headingAs="p"
         title="Tipe 1B"
         breadcrumbs={[
           { label: "Layanan" },

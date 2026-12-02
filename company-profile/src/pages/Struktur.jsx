@@ -94,10 +94,11 @@ export default function Struktur() {
           { label: lang === "en" ? "About Us" : "Tentang Kami", href: "/about/profile" },
           { label: lang === "en" ? "Organizational Structure" : "Struktur Organisasi", href: "/about/struktur-organisasi" },
         ]}
-        primaryImage="/images/banners/Logo_PSU_banner1.webp"
+        primaryImage="/images/banners/logo-psu-banner1.webp"
         lang={lang}
       />
       <PageHeader
+        headingAs="p"
         title="Struktur Organisasi"
         breadcrumbs={[
           { label: "Tentang Kami" },

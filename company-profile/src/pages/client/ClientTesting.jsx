@@ -92,9 +92,10 @@ export default function ClientTesting() {
           { label: "Client", href: "/client/pengujian" },
           { label: "Lembaga Pengujian", href: "/client/pengujian" },
         ]}
-        primaryImage="/images/services/lab_pengujian.webp"
+        primaryImage="/images/services/lab-pengujian.webp"
       />
       <PageHeader
+        headingAs="p"
         title="Lembaga Pengujian"
         breadcrumbs={[
           { label: "Client" },

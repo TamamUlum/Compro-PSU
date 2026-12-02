@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import PageHeader from "../../../components/PageHeader";
+import SeoHead from "../../../components/SeoHead";
 import "./Biaya_penawaran_sertif.css";
 import LocalizedText from "../../../components/LocalizedText";
 import { useLanguage } from "../../../context/useLanguage";
@@ -11,11 +12,32 @@ export default function Biayapenawaransertif() {
 
   return (
     <>
+      <SeoHead
+        title={lang === "en" ? "Product Certification Fees & Quotation" : "Biaya dan Penawaran Sertifikasi Produk"}
+        description={
+          lang === "en"
+            ? "Transparent certification fee factors and quotation inquiry procedure for SNI product certification at LSPro PT Penilai Standar Uji."
+            : "Informasi komponen biaya dan prosedur pengajuan penawaran sertifikasi produk SNI di LSPro PT Penilai Standar Uji (PSU)."
+        }
+        canonical="/layanan/sertif-produk/biaya-sertif"
+        type="service"
+        breadcrumbs={[
+          { label: "Layanan", href: "/lspro" },
+          { label: "Lembaga Sertifikasi Produk", href: "/lspro" },
+          { label: "Biaya dan Penawaran Sertifikasi", href: "/layanan/sertif-produk/biaya-sertif" },
+        ]}
+        serviceData={{
+          name: lang === "en" ? "Product Certification Fees & Quotation" : "Biaya dan Penawaran Sertifikasi Produk",
+          serviceType: "Product Certification Quotation",
+        }}
+        primaryImage="/images/services/lspro.webp"
+        lang={lang}
+      />
       <PageHeader
-        title="Biaya dan Penawaran Sertifikasi"
+                title="Biaya dan Penawaran Sertifikasi"
         breadcrumbs={[
           { label: "Layanan" },
-          { label: "Lembaga Sertifikasi Produk" },
+          { label: "Lembaga Sertifikasi Produk", href: "/lspro" },
           { label: "Biaya dan Penawaran Sertifikasi", href: "/layanan/sertif-produk/biaya-sertif" },
         ]}
       />
@@ -117,7 +139,7 @@ export default function Biayapenawaransertif() {
               </svg>
               <span>
                 {lang === "en"
-                  ? "Konsultasi Sertifikasi Produk"
+                  ? "Product Certification Consultation"
                   : "Konsultasi Sertifikasi Produk"}
               </span>
             </a>
@@ -131,7 +153,7 @@ export default function Biayapenawaransertif() {
                   : "Hubungi Admin"
               }
             >
-              <span>{lang === "en" ? "Hubungi Admin" : "Hubungi Admin"}</span>
+              <span>{lang === "en" ? "Contact Admin" : "Hubungi Admin"}</span>
             </Link>
           </div>
         </aside>

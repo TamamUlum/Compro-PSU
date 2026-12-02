@@ -1,4 +1,5 @@
 import PageHeader from "../../../components/PageHeader";
+import SeoHead from "../../../components/SeoHead";
 import { useState } from "react";
 import { useLanguage } from "../../../context/useLanguage";
 import useStickyTable from "../../../utils/useStickyTable";
@@ -450,13 +451,35 @@ const voluntaryInitialStages = [
 ];
 
 export default function Tipe5() {
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
   useStickyTable(".tipe-5__table");
   const [activeStage, setActiveStage] = useState(certificationStages[0]);
 
   return (
     <>
+      <SeoHead
+        title={lang === "en" ? "Product Certification Scheme Type 5" : "Skema Sertifikasi Produk Tipe 5"}
+        description={
+          lang === "en"
+            ? "Comprehensive Type 5 SNI product certification guide covering initial certification (voluntary & SIINas), factory audit, surveillance, and scope expansion."
+            : "Panduan lengkap skema sertifikasi produk Tipe 5 (sertifikasi awal sukarela & wajib SIINas, surveilan berkala, dan perubahan ruang lingkup) LSPro PSU."
+        }
+        canonical="/layanan/sertif-produk/tipe-5"
+        type="service"
+        breadcrumbs={[
+          { label: "Layanan", href: "/lspro" },
+          { label: "Lembaga Sertifikasi Produk", href: "/lspro" },
+          { label: "Tipe 5", href: "/layanan/sertif-produk/tipe-5" },
+        ]}
+        serviceData={{
+          name: lang === "en" ? "Type 5 Certification Scheme" : "Skema Sertifikasi Tipe 5",
+          serviceType: "Type 5 Product Certification & Surveillance",
+        }}
+        primaryImage="/images/services/lspro.webp"
+        lang={lang}
+      />
       <PageHeader
+        headingAs="p"
         title="Tipe 5"
         breadcrumbs={[
           { label: "Layanan" },

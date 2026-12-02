@@ -2,77 +2,17 @@ import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 import { useLanguage } from "../context/useLanguage";
 import { buildImageObjectSchema, BASE_SITE_URL } from "../data/imageMetadata";
+import { ORGANIZATION_SCHEMA, WEBSITE_SCHEMA } from "../data/seoSchemas";
 
-export const ORGANIZATION_SCHEMA = {
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "@id": `${BASE_SITE_URL}/#organization`,
-  name: "PT PENILAI STANDAR UJI",
-  alternateName: ["PT PSU", "PSU Indonesia"],
-  url: `${BASE_SITE_URL}/`,
-  logo: {
-    "@type": "ImageObject",
-    "@id": `${BASE_SITE_URL}/images/brand/Logo_PSU.webp#logo`,
-    url: `${BASE_SITE_URL}/images/brand/Logo_PSU.webp`,
-    contentUrl: `${BASE_SITE_URL}/images/brand/Logo_PSU.webp`,
-    name: "Logo PT PENILAI STANDAR UJI",
-    width: 512,
-    height: 512,
-    encodingFormat: "image/webp",
-  },
-  image: `${BASE_SITE_URL}/images/banners/Logo_PSU_banner1.webp`,
-  description:
-    "Lembaga Penilaian Kesesuaian (LPK) independen terakreditasi KAN untuk Sertifikasi Produk (LSPr-051-IDN), Laboratorium Pengujian (LP-1554-IDN), Kalibrasi, Pelatihan, dan Sertifikasi Sistem Manajemen.",
-  email: "psuindonesia.info@gmail.com",
-  telephone: "+62-21-8602367",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress:
-      "Jalan Cipinang Muara 1 No. 21 RT.006 / RW.03, Kel. Pondok Bambu, Kec. Duren Sawit",
-    addressLocality: "Jakarta Timur",
-    addressRegion: "DKI Jakarta",
-    postalCode: "13430",
-    addressCountry: "ID",
-  },
-  sameAs: [
-    "https://instagram.com/penilaistandaruji",
-    "https://maps.app.goo.gl/KAX2Pn4DxSPA5aiG6",
-    "https://kan.or.id",
-    "https://bsn.go.id",
-  ],
-  knowsAbout: [
-    "SNI ISO/IEC 17065",
-    "SNI ISO/IEC 17025",
-    "SNI ISO 9001",
-    "Metrologi Kalibrasi",
-    "Sertifikasi Produk SNI",
-    "Pengujian Mutu Laboratorium",
-    "Sertifikasi Sistem Manajemen",
-  ],
-  areaServed: {
-    "@type": "Country",
-    name: "Indonesia",
-  },
-  contactPoint: {
-    "@type": "ContactPoint",
-    telephone: "+62-21-8602367",
-    contactType: "customer service",
-    areaServed: "ID",
-    availableLanguage: ["Indonesian", "English"],
-  },
-};
-
-export const WEBSITE_SCHEMA = {
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "@id": `${BASE_SITE_URL}/#website`,
-  url: `${BASE_SITE_URL}/`,
-  name: "PT PENILAI STANDAR UJI",
-  publisher: {
-    "@id": `${BASE_SITE_URL}/#organization`,
-  },
-  inLanguage: ["id-ID", "en-US"],
-};
+function upsertMeta(attrName, attrValue, content) {
+  let el = document.querySelector(`meta[${attrName}="${attrValue}"]`);
+  if (!el) {
+    el = document.createElement("meta");
+    el.setAttribute(attrName, attrValue);
+    document.head.appendChild(el);
+  }
+  el.setAttribute("content", content);
+}
 
 export default function SeoHead({
   title,
@@ -83,7 +23,7 @@ export default function SeoHead({
   articleData = null,
   serviceData = null,
   faqItems = [],
-  primaryImage = "/images/banners/Logo_PSU_banner1.webp",
+  primaryImage = "/images/banners/logo-psu-banner1.webp",
   lang: propLang,
 }) {
   const { lang: contextLang, t } = useLanguage();
@@ -100,19 +40,19 @@ export default function SeoHead({
       ? t(description)
       : lang === "en"
       ? "PT Penilai Standar Uji (PSU) - Independent Conformity Assessment Body (CAB) accredited by KAN for SNI Product Certification, Laboratory Testing, Calibration, and Training."
-      : "PT Penilai Standar Uji (PSU) - Lembaga Penilaian Kesesuaian (LPK) independen untuk Sertifikasi Produk SNI, Pengujian Laboratorium, Kalibrasi, dan Pelatihan.";
+      : "PT Penilai Standar Uji (PSU) - Lembaga Penilaian Kesesuaian (LPK) independen terakreditasi KAN untuk Sertifikasi Produk SNI (LSPr-051-IDN), Pengujian Laboratorium (LP-1554-IDN), Kalibrasi, dan Pelatihan.";
 
   const imageObj = buildImageObjectSchema(primaryImage);
-  const imageUrl = imageObj ? imageObj.url : `${BASE_SITE_URL}/images/banners/Logo_PSU_banner1.webp`;
+  const imageUrl = imageObj ? imageObj.url : `${BASE_SITE_URL}/images/banners/logo-psu-banner1.webp`;
 
-  // 1. Breadcrumb Schema
+  // 1. Breadcrumb Schema (language-aware)
   let breadcrumbSchema = null;
   if (Array.isArray(breadcrumbs) && breadcrumbs.length > 0) {
     const itemListElement = [
       {
         "@type": "ListItem",
         position: 1,
-        name: "Beranda",
+        name: t("Beranda"),
         item: `${BASE_SITE_URL}/`,
       },
     ];
@@ -120,11 +60,12 @@ export default function SeoHead({
     breadcrumbs.forEach((bc, idx) => {
       const bcUrl = bc.href
         ? `${BASE_SITE_URL}${bc.href.startsWith("/") ? bc.href : `/${bc.href}`}`
-        : `${canonicalUrl}`;
+        : canonicalUrl;
+      const rawName = bc.name || bc.label || "Halaman";
       itemListElement.push({
         "@type": "ListItem",
         position: idx + 2,
-        name: bc.name || bc.label || "Halaman",
+        name: t(rawName),
         item: bcUrl,
       });
     });
@@ -145,8 +86,20 @@ export default function SeoHead({
   }
 
   if (type === "article" && articleData) {
-    const wordCount = articleData.content_id
-      ? articleData.content_id.split(/\s+/).filter(Boolean).length
+    const localizedArticleTitle =
+      lang === "en"
+        ? articleData.title_en || localizedTitle || articleData.title_id
+        : articleData.title_id || localizedTitle;
+    const localizedArticleExcerpt =
+      lang === "en"
+        ? articleData.excerpt_en || metaDescription || articleData.excerpt_id
+        : articleData.excerpt_id || metaDescription;
+    const articleBodyText =
+      lang === "en" && articleData.content_en
+        ? articleData.content_en
+        : articleData.content_id;
+    const wordCount = articleBodyText
+      ? String(articleBodyText).split(/\s+/).filter(Boolean).length
       : 0;
 
     const articleSchema = {
@@ -157,11 +110,11 @@ export default function SeoHead({
         "@type": "WebPage",
         "@id": `${canonicalUrl}#webpage`,
         url: canonicalUrl,
-        name: articleData.title_id || title,
+        name: localizedArticleTitle,
         isPartOf: { "@id": `${BASE_SITE_URL}/#website` },
       },
-      headline: articleData.title_id || title,
-      description: articleData.excerpt_id || metaDescription,
+      headline: localizedArticleTitle,
+      description: localizedArticleExcerpt,
       image: imageObj || {
         "@type": "ImageObject",
         url: imageUrl,
@@ -195,8 +148,8 @@ export default function SeoHead({
 
     graphEntities.push(articleSchema);
   } else if (type === "service") {
-    const serviceName = serviceData?.name || title;
-    const serviceDesc = serviceData?.description || metaDescription;
+    const serviceName = serviceData?.name ? t(serviceData.name) : localizedTitle || title;
+    const serviceDesc = serviceData?.description ? t(serviceData.description) : metaDescription;
     const serviceType = serviceData?.serviceType || "Conformity Assessment & Certification";
 
     const serviceSchema = {
@@ -237,7 +190,6 @@ export default function SeoHead({
     graphEntities.push(serviceSchema);
     graphEntities.push(webPageSchema);
   } else {
-    // Default WebPage / AboutPage / ContactPage
     const pageType =
       type === "about"
         ? "AboutPage"
@@ -261,7 +213,7 @@ export default function SeoHead({
     graphEntities.push(webPageSchema);
   }
 
-  // 3. FAQ Schema for AI / Answer Engine Optimization (AEO/GEO)
+  // 3. FAQ Schema (only if valid visible FAQ items provided)
   if (Array.isArray(faqItems) && faqItems.length > 0) {
     const faqSchema = {
       "@context": "https://schema.org",
@@ -279,28 +231,18 @@ export default function SeoHead({
     graphEntities.push(faqSchema);
   }
 
-  const jsonLdGraph = {
+  const jsonString = JSON.stringify({
     "@context": "https://schema.org",
     "@graph": graphEntities,
-  };
+  });
 
-  const jsonString = JSON.stringify(jsonLdGraph);
-
-  // Synchronize document.head for client-side navigation
+  // Single authoritative DOM head synchronization (prevents React 19 + static HTML tag duplicates)
   useEffect(() => {
     document.title = fullTitle;
     document.documentElement.lang = lang === "en" ? "en" : "id";
 
-    // Meta description
-    let metaDescEl = document.querySelector('meta[name="description"]');
-    if (!metaDescEl) {
-      metaDescEl = document.createElement("meta");
-      metaDescEl.setAttribute("name", "description");
-      document.head.appendChild(metaDescEl);
-    }
-    metaDescEl.setAttribute("content", metaDescription);
+    upsertMeta("name", "description", metaDescription);
 
-    // Canonical link
     let linkCanonicalEl = document.querySelector('link[rel="canonical"]');
     if (!linkCanonicalEl) {
       linkCanonicalEl = document.createElement("link");
@@ -309,27 +251,23 @@ export default function SeoHead({
     }
     linkCanonicalEl.setAttribute("href", canonicalUrl);
 
-    // OpenGraph Tags
-    const setMetaProperty = (property, content) => {
-      let el = document.querySelector(`meta[property="${property}"]`);
-      if (!el) {
-        el = document.createElement("meta");
-        el.setAttribute("property", property);
-        document.head.appendChild(el);
-      }
-      el.setAttribute("content", content);
-    };
+    // Open Graph Tags
+    upsertMeta("property", "og:title", fullTitle);
+    upsertMeta("property", "og:description", metaDescription);
+    upsertMeta("property", "og:url", canonicalUrl);
+    upsertMeta("property", "og:image", imageUrl);
+    upsertMeta("property", "og:type", type === "article" ? "article" : "website");
+    upsertMeta("property", "og:site_name", "PT PENILAI STANDAR UJI");
+    upsertMeta("property", "og:locale", lang === "en" ? "en_US" : "id_ID");
+    upsertMeta("property", "og:locale:alternate", lang === "en" ? "id_ID" : "en_US");
 
-    setMetaProperty("og:title", fullTitle);
-    setMetaProperty("og:description", metaDescription);
-    setMetaProperty("og:url", canonicalUrl);
-    setMetaProperty("og:image", imageUrl);
-    setMetaProperty("og:type", type === "article" ? "article" : "website");
-    setMetaProperty("og:site_name", "PT PENILAI STANDAR UJI");
-    setMetaProperty("og:locale", lang === "en" ? "en_US" : "id_ID");
-    setMetaProperty("og:locale:alternate", lang === "en" ? "id_ID" : "en_US");
+    // Twitter Card Tags
+    upsertMeta("name", "twitter:card", "summary_large_image");
+    upsertMeta("name", "twitter:title", fullTitle);
+    upsertMeta("name", "twitter:description", metaDescription);
+    upsertMeta("name", "twitter:image", imageUrl);
 
-    // JSON-LD Script tag in head
+    // JSON-LD Script tag in head (single node)
     let scriptEl = document.getElementById("psu-jsonld");
     if (!scriptEl) {
       scriptEl = document.createElement("script");
@@ -338,29 +276,7 @@ export default function SeoHead({
       document.head.appendChild(scriptEl);
     }
     scriptEl.textContent = jsonString;
+  }, [fullTitle, metaDescription, canonicalUrl, imageUrl, type, jsonString, lang]);
 
-    return () => {
-      // Clean up script on unmount if needed
-    };
-  }, [fullTitle, metaDescription, canonicalUrl, imageUrl, type, jsonString]);
-
-  return (
-    <>
-      <title>{fullTitle}</title>
-      <meta name="description" content={metaDescription} />
-      <link rel="canonical" href={canonicalUrl} />
-      <meta property="og:title" content={fullTitle} />
-      <meta property="og:description" content={metaDescription} />
-      <meta property="og:url" content={canonicalUrl} />
-      <meta property="og:image" content={imageUrl} />
-      <meta property="og:type" content={type === "article" ? "article" : "website"} />
-      <meta property="og:locale" content={lang === "en" ? "en_US" : "id_ID"} />
-      <meta property="og:locale:alternate" content={lang === "en" ? "id_ID" : "en_US"} />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: jsonString }}
-      />
-    </>
-  );
+  return null;
 }
-

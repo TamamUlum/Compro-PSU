@@ -1,18 +1,40 @@
 import PageHeader from "../../../components/PageHeader";
+import SeoHead from "../../../components/SeoHead";
 import "./Proses_penguji.css";
 import LocalizedText from "../../../components/LocalizedText";
 import { useLanguage } from "../../../context/useLanguage";
 
 export default function Prosespenguji() {
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
 
   return (
     <>
+      <SeoHead
+        title={lang === "en" ? "Laboratory Testing Workflow" : "Alur Proses Pengujian Laboratorium"}
+        description={
+          lang === "en"
+            ? "Step-by-step laboratory analysis workflow at PT Penilai Standar Uji (PSU), from test sample submission to verified test report issuance."
+            : "Panduan 11 tahapan alur proses pengujian laboratorium PT Penilai Standar Uji (PSU) mulai dari penerimaan sampel hingga penerbitan laporan hasil uji."
+        }
+        canonical="/layanan/penguji/proses-pengujian"
+        type="service"
+        breadcrumbs={[
+          { label: "Layanan", href: "/layanan/penguji" },
+          { label: "Lembaga Pengujian", href: "/layanan/penguji" },
+          { label: "Proses Pengujian", href: "/layanan/penguji/proses-pengujian" },
+        ]}
+        serviceData={{
+          name: lang === "en" ? "Testing Process" : "Proses Pengujian",
+          serviceType: "Laboratory Testing Process",
+        }}
+        primaryImage="/images/workflows/alur-proses-analisa.webp"
+        lang={lang}
+      />
       <PageHeader
-        title="Proses Pengujian"
+                title="Proses Pengujian"
         breadcrumbs={[
           { label: "Layanan" },
-          { label: "Lembaga Pengujian" },
+          { label: "Lembaga Pengujian", href: "/layanan/penguji" },
           { label: "Proses Pengujian", href: "/layanan/penguji/proses-pengujian" },
         ]}
       />

@@ -108,7 +108,7 @@
   font-size: 0.98rem;
   line-height: 1.6;
   color: #475569;
-  text-align: left !important;
+  text-align: justify;
 }
 
 .lssm-scope__sectors {
@@ -318,7 +318,7 @@
   }
 
   .lssm-sub__content-body p {
-    text-align: left;
+    text-align: justify;
   }
 
   .lssm-sub__cta-actions {

@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import PageHeader from "../../../components/PageHeader";
+import SeoHead from "../../../components/SeoHead";
 import "./Biaya_penawaran_penguji.css";
 import LocalizedText from "../../../components/LocalizedText";
 import { useLanguage } from "../../../context/useLanguage";
@@ -11,11 +12,33 @@ export default function Biayapenawaranpenguji() {
 
   return (
     <>
+      <SeoHead
+        title={lang === "en" ? "Testing Fees & Quotation" : "Biaya dan Penawaran Pengujian"}
+        description={
+          lang === "en"
+            ? "Information on laboratory testing fees, test parameter estimation, and formal quotation requests at PT Penilai Standar Uji."
+            : "Informasi tarif jasa pengujian laboratorium, parameter uji, estimasi waktu, dan permintaan penawaran resmi Laboratorium Pengujian PT Penilai Standar Uji."
+        }
+        canonical="/layanan/penguji/biaya-sertif"
+        type="service"
+        breadcrumbs={[
+          { label: "Layanan", href: "/layanan/penguji" },
+          { label: "Lembaga Pengujian", href: "/layanan/penguji" },
+          { label: "Biaya dan Penawaran Pengujian", href: "/layanan/penguji/biaya-sertif" },
+        ]}
+        serviceData={{
+          name: lang === "en" ? "Testing Fees & Quotation" : "Biaya dan Penawaran Pengujian",
+          serviceType: "Laboratory Testing Quotation",
+        }}
+        primaryImage="/images/services/lab-pengujian.webp"
+        lang={lang}
+      />
       <PageHeader
+        headingAs="p"
         title="Biaya dan Penawaran Pengujian"
         breadcrumbs={[
           { label: "Layanan" },
-          { label: "Lembaga Pengujian" },
+          { label: "Lembaga Pengujian", href: "/layanan/penguji" },
           { label: "Biaya dan Penawaran Pengujian", href: "/layanan/penguji/biaya-sertif" },
         ]}
       />

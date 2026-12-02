@@ -92,9 +92,10 @@ export default function ClientProductCertification() {
           { label: "Client", href: "/client/sertifikasi-produk" },
           { label: "Lembaga Sertifikasi Produk", href: "/client/sertifikasi-produk" },
         ]}
-        primaryImage="/images/services/LSPro.webp"
+        primaryImage="/images/services/lspro.webp"
       />
       <PageHeader
+        headingAs="p"
         title="Lembaga Sertifikasi Produk"
         breadcrumbs={[
           { label: "Client" },

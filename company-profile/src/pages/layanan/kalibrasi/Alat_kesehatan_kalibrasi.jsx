@@ -1,61 +1,18 @@
 import { useEffect, useRef, useState } from "react";
 import PageHeader from "../../../components/PageHeader";
+import SeoHead from "../../../components/SeoHead";
 import "./Alat_kesehatan_kalibrasi.css";
 import LocalizedText from "../../../components/LocalizedText";
 import { useLanguage } from "../../../context/useLanguage";
 import useStickyTable from "../../../utils/useStickyTable";
 
-import parameterTesterImage from "../../../assets/kalibrasi/Parameter Tester-.webp";
-import gasFlowAnalyzerImage from "../../../assets/kalibrasi/Gas Flow Analyzer.webp";
-import incubatorAnalyzerImage from "../../../assets/kalibrasi/Incubator Analyzer.webp";
-import electricalSafetyImage from "../../../assets/kalibrasi/Electrical Safety.webp";
-import patientSimulatorImage from "../../../assets/kalibrasi/Patient Simulator.webp";
-import defibrillatorImage from "../../../assets/kalibrasi/Defibrillator.webp";
-import anakTimbangF1Image from "../../../assets/kalibrasi/Anak Timbang F1.webp";
-import anakTimbangM2TwentyImage from "../../../assets/kalibrasi/Anak Timbang M2 (20 Kg).jpg";
-import anakTimbangM2TenImage from "../../../assets/kalibrasi/Anak Timbang M2 (10 Kg).jpg";
-import anakTimbangM2TwoImage from "../../../assets/kalibrasi/Anak Timbang M2 (2 Kg).jpg";
-
-const products = [
-  { name: "Parameter Tester", image: parameterTesterImage },
-  { name: "Gas Flow Analyzer", image: gasFlowAnalyzerImage },
-  { name: "Incubator Analyzer", image: incubatorAnalyzerImage },
-  { name: "Electrical Safety", image: electricalSafetyImage },
-  { name: "Patient Simulator", image: patientSimulatorImage },
-  { name: "Defibrillator", image: defibrillatorImage },
-  { name: "Anak Timbang F1", image: anakTimbangF1Image },
-  { name: "Anak Timbang M2 (20 Kg)", image: anakTimbangM2TwentyImage },
-  { name: "Anak Timbang M2 (10 Kg)", image: anakTimbangM2TenImage },
-  { name: "Anak Timbang M2 (2 Kg)", image: anakTimbangM2TwoImage },
-];
-
-const calibrationServices = [
-  ["Peralatan pernapasan", "Ventilator ICU"],
-  ["Peralatan pernapasan", "Ventilator transport"],
-  ["Peralatan pernapasan", "Ventilator neonatal"],
-  ["Peralatan pernapasan", "CPAP"],
-  ["Peralatan pernapasan", "BiPAP"],
-  ["Peralatan pernapasan", "Flowmeter oksigen medis"],
-  ["Peralatan pernapasan", "Oxygen blender (parameter aliran)"],
-  ["Peralatan neonatal", "Baby incubator"],
-  ["Peralatan neonatal", "Transport incubator"],
-  ["Peralatan diagnostik", "Electrocardiograph (ECG/EKG)"],
-  ["Peralatan monitoring", "ECG monitor"],
-  ["Peralatan monitoring", "Patient monitor"],
-  ["Peralatan monitoring", "Bedside monitor"],
-  ["Peralatan tekanan darah", "Tensimeter digital"],
-  ["Peralatan tekanan darah", "Tensimeter aneroid"],
-  ["Peralatan tekanan darah", "NIBP monitor"],
-  ["Peralatan kegawatdaruratan", "Defibrillator manual"],
-  ["Peralatan kegawatdaruratan", "Automated External Defibrillator (AED)"],
-  ["Peralatan penimbangan", "Timbangan badan digital"],
-  ["Peralatan penimbangan", "Timbangan badan mekanik"],
-  ["Peralatan penimbangan", "Timbangan bayi"],
-  ["Peralatan penimbangan", "Timbangan kursi roda"],
-];
+import {
+  CALIBRATION_PRODUCTS as products,
+  MEDICAL_CALIBRATION_SERVICES as calibrationServices,
+} from "../../../data/calibrationScopes";
 
 export default function Alatkesehatankalibrasi() {
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
   useStickyTable(".calibration-services__table");
   const [selectedProduct, setSelectedProduct] = useState(null);
   const [canScrollLeft, setCanScrollLeft] = useState(false);
@@ -104,11 +61,32 @@ export default function Alatkesehatankalibrasi() {
 
   return (
     <>
+      <SeoHead
+        title={lang === "en" ? "Medical Device Calibration Scope" : "Ruang Lingkup Kalibrasi Alat Kesehatan"}
+        description={
+          lang === "en"
+            ? `List of ${calibrationServices.length} medical equipment types served alongside ${products.length} standard calibrator instruments at PT Penilai Standar Uji (PSU).`
+            : `Daftar ${calibrationServices.length} jenis peralatan medis rumah sakit dan ${products.length} alat kalibrator standar di Laboratorium Kalibrasi PT Penilai Standar Uji (PSU).`
+        }
+        canonical="/layanan/kalibrasi/ruang-lingkup/alat-kesehatan"
+        type="service"
+        breadcrumbs={[
+          { label: "Layanan", href: "/layanan/kalibrasi" },
+          { label: "Lembaga Kalibrasi", href: "/layanan/kalibrasi" },
+          { label: "Alat Kesehatan", href: "/layanan/kalibrasi/ruang-lingkup/alat-kesehatan" },
+        ]}
+        serviceData={{
+          name: lang === "en" ? "Medical Device Calibration Scope" : "Ruang Lingkup Kalibrasi Alat Kesehatan",
+          serviceType: "Medical Device Calibration",
+        }}
+        primaryImage="/images/services/lab-kalibrasi.webp"
+        lang={lang}
+      />
       <PageHeader
-        title="Alat Kesehatan"
+                title="Alat Kesehatan"
         breadcrumbs={[
           { label: "Layanan" },
-          { label: "Lembaga Kalibrasi" },
+          { label: "Lembaga Kalibrasi", href: "/layanan/kalibrasi" },
           { label: "Ruang Lingkup" },
           { label: "Alat Kesehatan", href: "/layanan/kalibrasi/ruang-lingkup/alat-kesehatan" },
         ]}
@@ -118,7 +96,7 @@ export default function Alatkesehatankalibrasi() {
           <p className="calibration-products__eyebrow">{t("RUANG LINGKUP KALIBRASI")}</p>
           <LocalizedText as="h1">Alat Kesehatan</LocalizedText>
           <p className="calibration-products__description">
-            Kenali berbagai alat standar yang mendukung layanan kalibrasi alat kesehatan kami.
+            {t("Kenali berbagai alat standar yang mendukung layanan kalibrasi alat kesehatan kami.")}
           </p>
         </div>
 
@@ -186,7 +164,7 @@ export default function Alatkesehatankalibrasi() {
         <div className="calibration-services__table-wrap">
           <table className="calibration-services__table">
             <caption className="calibration-services__sr-only">
-              Daftar kelompok dan jenis alat kesehatan yang berpotensi dilayani PSU
+              {t("Daftar kelompok dan jenis alat kesehatan yang berpotensi dilayani PSU")}
             </caption>
             <thead>
               <tr>

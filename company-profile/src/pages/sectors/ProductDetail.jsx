@@ -1,5 +1,5 @@
 import { Link, useParams } from "react-router-dom";
-import { FaArrowLeft, FaDownload, FaFilePdf } from "react-icons/fa";
+import { FaArrowLeft, FaFilePdf } from "react-icons/fa";
 import PageHeader from "../../components/PageHeader";
 import SeoHead from "../../components/SeoHead";
 import LoadingImage from "../../components/LoadingImage";
@@ -13,7 +13,13 @@ function cleanDocumentFilename(filename) {
   return String(filename)
     .trim()
     .replace(/^\d+\.\s*/, "")
-    .replace(/\.[^/.]+$/, "");
+    .replace(/\.(?:pdf|docx?|xlsx?)(?=\s|\(|$)/gi, "")
+    .replace(
+      /^(.*?\bSNI\b.*?)\s+-\s+(?:Permenperin|PBSN|Kepka|Lamp\.?|Peraturan\s+BSN)\b.*$/i,
+      "$1"
+    )
+    .replace(/\s*-\s*(?:Permenperin|PBSN|Kepka|Lamp\.?)\s+No\.?$/i, "")
+    .trim();
 }
 
 export default function ProductDetail() {
@@ -26,8 +32,10 @@ export default function ProductDetail() {
     return (
       <section className="product-detail-page product-detail-page--not-found">
         <PageHeader
+          headingAs="p"
           title={lang === "en" ? "Product Not Found" : "Produk Tidak Ditemukan"}
           breadcrumbs={[
+            { label: lang === "en" ? "Products" : "Produk", href: "/produk" },
             { label: lang === "en" ? "Product Detail" : "Detail Produk" },
           ]}
         />
@@ -72,6 +80,14 @@ export default function ProductDetail() {
   );
 
   const buildVerticalRows = (item) => {
+    const formatTextField = (value) => {
+      if (typeof value !== "string" || !value.trim()) return "-";
+      const translated = t(value);
+      return typeof translated === "string" && translated.trim()
+        ? translated.trim()
+        : "-";
+    };
+
     const nomorList = (item.standar || [])
       .map((s) => s.nomor?.trim())
       .filter(Boolean);
@@ -81,32 +97,29 @@ export default function ProductDetail() {
 
     const rows = [
       {
-        atribut: t("Skema"),
-        keterangan: item.skema ? t(item.skema) : "-",
+        atribut: t("Jenis Produk/Proses/Jasa"),
+        keterangan: formatTextField(item.jenis),
       },
       {
         atribut: t("Kategori"),
-        keterangan: item.kategori ? t(item.kategori) : "-",
+        keterangan: formatTextField(item.kategori),
       },
       {
         atribut: t("Sub Kategori"),
-        keterangan: item.subKategori ? t(item.subKategori) : "-",
-      },
-      {
-        atribut: t("Jenis Produk/Proses/Jasa"),
-        keterangan: item.jenis ? t(item.jenis) : "-",
-      },
-      {
-        atribut: t("Nomor Acuan Standar"),
-        keterangan: nomorList.length > 0 ? nomorList.join(", ") : "-",
-        isSni: true,
+        keterangan: formatTextField(item.subKategori),
       },
       {
         atribut: t("Judul Acuan Standar"),
         keterangan: judulList.length > 0 ? judulList.join(", ") : "-",
       },
       {
-        atribut: t("Download"),
+        atribut: t("Nomor Acuan Standar"),
+        keterangan: nomorList.length > 0 ? nomorList.join(", ") : "-",
+        isSni: true,
+        sniFiles: item.sniFiles || [],
+      },
+      {
+        atribut: t("Download Skema"),
         isDownload: true,
         link: item.link,
         jenis: item.jenis,
@@ -117,23 +130,48 @@ export default function ProductDetail() {
 
   const cleanedDocName = cleanDocumentFilename(product.dokumenReferensi);
 
+  const standardDocs = [];
+  const seenDocUrls = new Set();
+  const fallbackStandardNumbers = [];
+  for (const row of scopeRows) {
+    for (const file of row.sniFiles || []) {
+      if (file?.url && !seenDocUrls.has(file.url)) {
+        seenDocUrls.add(file.url);
+        standardDocs.push(file);
+      }
+    }
+    for (const st of row.standar || []) {
+      if (st?.nomor) fallbackStandardNumbers.push(st.nomor.trim());
+    }
+  }
+  const fallbackStandardLabel = fallbackStandardNumbers.join(", ");
+  const schemaUrl = product.pdfUrl || scopeRows[0]?.link || "";
+
   return (
     <section className="product-detail-page">
       <SeoHead
         title={`${articleTitle} — ${categoryLabel}`}
         description={metaDescription}
         canonical={`/produk/${product.slug}`}
-        type="article"
+        type="service"
         breadcrumbs={[
+          { label: lang === "en" ? "Products" : "Produk", href: "/produk" },
           { label: categoryLabel, href: product.categoryPath },
           { label: title, href: `/produk/${product.slug}` },
         ]}
+        serviceData={{
+          name: articleTitle,
+          description: metaDescription,
+          serviceType: `SNI Product Certification — ${categoryLabel}`,
+        }}
         primaryImage={product.image}
         lang={lang}
       />
       <PageHeader
+        headingAs="p"
         title={title}
         breadcrumbs={[
+          { label: lang === "en" ? "Products" : "Produk", href: "/produk" },
           { label: categoryLabel, href: product.categoryPath },
           { label: title },
         ]}
@@ -194,9 +232,9 @@ export default function ProductDetail() {
                     >
                       <thead>
                         <tr>
-                          <th className="product-summary__col-no">No.</th>
-                          <th className="product-summary__col-attr">Atribut</th>
-                          <th>Keterangan</th>
+                          <th scope="col" className="product-summary__col-no">{t("No.")}</th>
+                          <th scope="col" className="product-summary__col-attr">{t("Atribut")}</th>
+                          <th scope="col">{t("Keterangan")}</th>
                         </tr>
                       </thead>
                       <tbody>
@@ -208,7 +246,11 @@ export default function ProductDetail() {
                             </td>
                             <td
                               className={
-                                vRow.isSni ? "product-summary__sni" : undefined
+                                vRow.isDownload
+                                  ? "product-summary__download-cell"
+                                  : vRow.isSni
+                                    ? "product-summary__sni"
+                                    : undefined
                               }
                             >
                               {vRow.isDownload ? (
@@ -220,23 +262,47 @@ export default function ProductDetail() {
                                     rel="noopener noreferrer"
                                     className="product-summary__download"
                                     aria-label={`${t("Download dokumen")} ${cleanedDocName || t(vRow.jenis)}`}
-                                    title={cleanedDocName || "Download Dokumen"}
+                                    title={cleanedDocName || t("Download Dokumen")}
                                   >
-                                    <span
-                                      className="product-summary__download-icon"
+                                    <FaFilePdf
+                                      className="product-summary__sni-icon"
                                       aria-hidden="true"
-                                    >
-                                      <FaDownload />
-                                    </span>
-                                    {cleanedDocName && (
-                                      <span className="product-summary__download-label">
-                                        {cleanedDocName}
-                                      </span>
-                                    )}
+                                    />
+                                    <span>{cleanedDocName || t("Unduh PDF")}</span>
                                   </a>
                                 ) : (
                                   "-"
                                 )
+                              ) : vRow.isSni && vRow.sniFiles?.length > 0 ? (
+                                <span className="product-summary__sni-links">
+                                  {vRow.sniFiles.map((file, fIdx) => (
+                                    <span
+                                      key={file.url}
+                                      className="product-summary__sni-item"
+                                    >
+                                      {fIdx > 0 && (
+                                        <span className="product-summary__sni-sep">
+                                          {lang === "en" ? " and " : " dan "}
+                                        </span>
+                                      )}
+                                      <a
+                                        href={file.url}
+                                        download
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="product-summary__sni-link"
+                                        aria-label={`${t("Download dokumen")} ${file.label}`}
+                                        title={`${t("Download dokumen")} ${file.label}`}
+                                      >
+                                        <FaFilePdf
+                                          className="product-summary__sni-icon"
+                                          aria-hidden="true"
+                                        />
+                                        <span>{file.label}</span>
+                                      </a>
+                                    </span>
+                                  ))}
+                                </span>
                               ) : (
                                 vRow.keterangan
                               )}
@@ -295,29 +361,86 @@ export default function ProductDetail() {
       </div>
 
       <footer className="product-article__footer">
-        <div className="product-article__source">
-          <FaFilePdf
-            className="product-article__source-icon"
-            aria-hidden="true"
-          />
-          <div>
-            <strong>
-              {lang === "en" ? "Official Source Document" : "Dokumen Referensi Resmi"}
+        <div
+          className="product-article__source"
+          role="region"
+          aria-label={t("Dokumen Referensi Resmi")}
+        >
+          <div className="product-article__source-header">
+            <FaFilePdf
+              className="product-article__source-icon"
+              aria-hidden="true"
+            />
+            <strong className="product-article__source-title">
+              {t("Dokumen Referensi Resmi")}
             </strong>
-            <span>{cleanedDocName}</span>
+          </div>
+
+          <div className="product-article__source-actions">
+            {standardDocs.length > 0 ? (
+              standardDocs.map((doc) => (
+                <a
+                  key={doc.url}
+                  href={doc.url}
+                  download
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="product-article__doc-btn product-article__doc-btn--standard"
+                  aria-label={`${t("Download dokumen")} ${doc.label}`}
+                  title={`${t("Download dokumen")} ${doc.label}`}
+                >
+                  <FaFilePdf
+                    className="product-article__doc-icon"
+                    aria-hidden="true"
+                  />
+                  <span>{doc.label}</span>
+                </a>
+              ))
+            ) : (
+              <span
+                className="product-article__doc-btn product-article__doc-btn--standard product-article__doc-btn--disabled"
+                aria-disabled="true"
+                title={t("Dokumen belum tersedia")}
+              >
+                <FaFilePdf
+                  className="product-article__doc-icon"
+                  aria-hidden="true"
+                />
+                <span>{fallbackStandardLabel || t("Dokumen belum tersedia")}</span>
+              </span>
+            )}
+
+            {schemaUrl ? (
+              <a
+                href={schemaUrl}
+                download
+                target="_blank"
+                rel="noopener noreferrer"
+                className="product-article__doc-btn product-article__doc-btn--schema"
+                aria-label={`${t("Download dokumen")} ${cleanedDocName || title}`}
+                title={`${t("Download dokumen")} ${cleanedDocName || title}`}
+              >
+                <FaFilePdf
+                  className="product-article__doc-icon"
+                  aria-hidden="true"
+                />
+                <span>{cleanedDocName || t("Download Skema")}</span>
+              </a>
+            ) : (
+              <span
+                className="product-article__doc-btn product-article__doc-btn--schema product-article__doc-btn--disabled"
+                aria-disabled="true"
+                title={t("Dokumen belum tersedia")}
+              >
+                <FaFilePdf
+                  className="product-article__doc-icon"
+                  aria-hidden="true"
+                />
+                <span>{t("Dokumen belum tersedia")}</span>
+              </span>
+            )}
           </div>
         </div>
-
-        <a
-          href={product.pdfUrl}
-          download
-          target="_blank"
-          rel="noopener noreferrer"
-          className="product-detail__download-btn"
-        >
-          <FaDownload aria-hidden="true" />
-          <span>Download Dokumen</span>
-        </a>
 
         <Link
           className="product-detail__back-btn"

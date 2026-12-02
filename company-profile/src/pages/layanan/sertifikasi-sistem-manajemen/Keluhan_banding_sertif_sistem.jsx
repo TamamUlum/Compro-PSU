@@ -1,5 +1,6 @@
 import { Link, useLocation } from "react-router-dom";
 import PageHeader from "../../../components/PageHeader";
+import SeoHead from "../../../components/SeoHead";
 import "./Keluhan_banding_sertif_sistem.css";
 import LocalizedText from "../../../components/LocalizedText";
 import { useLanguage } from "../../../context/useLanguage";
@@ -72,7 +73,29 @@ export default function Keluhanbandingsertifsistem() {
 
   return (
     <>
+      <SeoHead
+        title={lang === "en" ? "Complaints & Appeals (LSSM)" : "Keluhan dan Banding Sertifikasi Sistem Manajemen"}
+        description={
+          lang === "en"
+            ? "Formal complaint handling and independent appeals procedure under ISO/IEC 17021-1 at PT Penilai Standar Uji LSSM."
+            : "Mekanisme resmi penanganan keluhan dan pengajuan banding independen di Lembaga Sertifikasi Sistem Manajemen (LSSM) PT Penilai Standar Uji."
+        }
+        canonical="/layanan/sertif-manajemen/keluhan-banding"
+        type="service"
+        breadcrumbs={[
+          { label: "Layanan", href: "/layanan/sertif-manajemen" },
+          { label: "Lembaga Sertifikasi Sistem Manajemen", href: "/layanan/sertif-manajemen" },
+          { label: "Keluhan dan Banding", href: "/layanan/sertif-manajemen/keluhan-banding" },
+        ]}
+        serviceData={{
+          name: lang === "en" ? "Complaints & Appeals (LSSM)" : "Keluhan dan Banding LSSM",
+          serviceType: "Management System Complaints and Appeals",
+        }}
+        primaryImage="/images/services/sistem-manajemen-mutu.webp"
+        lang={lang}
+      />
       <PageHeader
+        headingAs="p"
         title="Keluhan dan Banding"
         breadcrumbs={[
           { label: "Layanan" },

@@ -4,7 +4,7 @@ import PageHeader from "../components/PageHeader";
 import SeoHead from "../components/SeoHead";
 import { useLanguage } from "../context/useLanguage";
 
-const ABOUT_IMAGE = "/images/banners/Logo_PSU_banner1.webp";
+const ABOUT_IMAGE = "/images/banners/logo-psu-banner1.webp";
 const VISIMISI_IMAGE = `${import.meta.env.BASE_URL}images/banners/vis-misi-2026.webp`;
 
 export default function Profile() {
@@ -72,7 +72,7 @@ export default function Profile() {
         canonical="/about/profile"
         type="about"
         breadcrumbs={[{ label: lang === "en" ? "About Us" : "Tentang Kami", href: "/about/profile" }]}
-        primaryImage="/images/banners/Logo_PSU_banner1.webp"
+        primaryImage="/images/banners/logo-psu-banner1.webp"
         lang={lang}
       />
       <PageHeader
